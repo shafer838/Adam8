@@ -1,5 +1,343 @@
 [
  {
+  "id": "mansa-gold",
+  "k": "History",
+  "added": "2026-12-26",
+  "who": "Mansa Musa in Cairo, 1324",
+  "h": "He gave away so much gold that its price fell",
+  "b": [
+   "In 1324 the ruler of Mali, a great empire in West Africa, stopped in Cairo on his way to Mecca, with loads of gold.",
+   "A scholar visited Cairo several years later and wrote down what he learned. The king had left no royal official without a gift of gold.",
+   "All that gold changed hands in the markets. Before he came, a gold coin was worth at least 25 silver ones. Afterwards, 22 or less.",
+   "The scholar wrote that the price had stayed low for about twelve years.",
+   "Gold feels valuable in itself. But a price is partly a measure of scarcity, and one generous visitor can change that."
+  ],
+  "q": "What do you value mainly because it is rare?",
+  "s": "Al-Umari, in Levtzion and Hopkins, Corpus of Early Arabic Sources for West African History, via Boston University and the University of Houston.",
+  "links": [
+   [
+    "Boston University African Studies Center",
+    "https://www.bu.edu/africa/outreach/teachingresources/history/k_o_mali/"
+   ],
+   [
+    "Digital History, University of Houston",
+    "https://www.digitalhistory.uh.edu/active_learning/explorations/1492/mansa_musa_visit.cfm"
+   ]
+  ],
+  "w": 1801,
+  "h2": 1100,
+  "deep": "#302b24",
+  "img": "img/mansa-gold.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.33,
+    0.62,
+    1.7
+   ],
+   [
+    0.55,
+    0.6,
+    1.6
+   ],
+   [
+    0.8,
+    0.35,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Leaving the Oasis, Jean-Léon Gérôme, 1880s. Cleveland Museum of Art, open access.",
+  "au": "voice/mansa-gold.mp3",
+  "cue": [
+   0,
+   11.52,
+   19.73,
+   28.61,
+   32.5
+  ]
+ },
+ {
+  "id": "secret-ballot",
+  "k": "History",
+  "added": "2026-12-26",
+  "who": "The secret ballot, 1856",
+  "h": "Voting in secret was once called “Australian”",
+  "b": [
+   "In early colonial elections, voting was done in full public view. Your boss, your landlord and an angry crowd could all see your choice.",
+   "It could turn violent. In 1843 two men were shot during voting, in Sydney and in Melbourne.",
+   "In 1856 Victoria tried something new. Henry Chapman’s plan was a printed paper with every name on it. You crossed out the ones you didn’t want.",
+   "South Australia and Tasmania adopted secret voting the same year. Britain followed in 1872, and American states after 1884.",
+   "There it was known as the “Australian ballot”. A vote is only free if nobody can make you pay for it."
+  ],
+  "q": "Where else would people choose differently if nobody was watching?",
+  "s": "National Museum of Australia, Defining Moments: Secret ballot introduced.",
+  "links": [
+   [
+    "National Museum of Australia",
+    "https://digital-classroom.nma.gov.au/defining-moments/secret-ballot-introduced"
+   ]
+  ],
+  "w": 1474,
+  "h2": 1100,
+  "deep": "#302518",
+  "img": "img/secret-ballot.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.87,
+    0.6,
+    1.6
+   ],
+   [
+    0.35,
+    0.43,
+    1.7
+   ],
+   [
+    0.6,
+    0.3,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The True American, Enoch Wood Perry, ca. 1874. The Metropolitan Museum of Art, open access.",
+  "au": "voice/secret-ballot.mp3",
+  "cue": [
+   0,
+   11.37,
+   17.81,
+   26.95,
+   36.53
+  ]
+ },
+ {
+  "id": "cairo-storeroom",
+  "k": "History",
+  "added": "2026-12-26",
+  "who": "The Cairo Genizah, 1896",
+  "h": "A storeroom of old paper held a lost world",
+  "b": [
+   "By Jewish tradition, writing that contains God’s name must not be destroyed. Worn-out pages go into a special storeroom.",
+   "In 1896 twin sisters, Agnes Lewis and Margaret Gibson, brought some old Hebrew pages back to Cambridge from their travels.",
+   "They showed the scholar Solomon Schechter. One page was from the book of Ben Sira, in a Hebrew version unknown until then.",
+   "He went to an old synagogue in Cairo and sent back sackloads. Cambridge now holds about 193,000 pieces from its storeroom.",
+   "There were prayers, but also shopping lists, love letters and children’s doodles. Scraps nobody meant to save can tell us the most."
+  ],
+  "q": "What would your scrap paper tell a historian in 1,000 years?",
+  "s": "University of Cambridge; Cambridge University Library, Discarded History; History of Information.",
+  "links": [
+   [
+    "University of Cambridge",
+    "https://cam.ac.uk/node/162782"
+   ],
+   [
+    "Cambridge University Library, Discarded History",
+    "https://exhibitions.lib.cam.ac.uk/discardedhistory/?p=19"
+   ],
+   [
+    "History of Information",
+    "https://historyofinformation.com/detail.php?id=1364"
+   ]
+  ],
+  "w": 1345,
+  "h2": 1100,
+  "deep": "#302922",
+  "img": "img/cairo-storeroom.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.5,
+    0.35,
+    1.6
+   ],
+   [
+    0.15,
+    0.65,
+    1.7
+   ],
+   [
+    0.72,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Interior of a Synagogue, Alessandro Magnasco, c. 1725–35. Cleveland Museum of Art, open access.",
+  "au": "voice/cairo-storeroom.mp3",
+  "cue": [
+   0,
+   10.69,
+   18.88,
+   26.33,
+   35.27
+  ]
+ },
+ {
+  "id": "ashoka-regret",
+  "k": "History",
+  "added": "2026-12-26",
+  "who": "Ashoka of India, about 260 BC",
+  "h": "A conqueror carved his regret into rock",
+  "b": [
+   "Kings usually carve their victories in stone. Around 260 BC the Indian emperor Ashoka conquered a neighbouring land, then carved something stranger.",
+   "His inscription counts the cost: 150,000 people deported, 100,000 killed, and many more dead from other causes.",
+   "Then it says he feels deep remorse. The best conquest, he now believes, is winning people over by living rightly.",
+   "He didn’t give up power. The same text warns forest peoples that he can still punish. And at two sites in the conquered land itself, it is missing.",
+   "His script was later forgotten, and not read again until the 19th century. A leader’s apology is rare enough to be worth decoding."
+  ],
+  "q": "Have you ever admitted a wrong when you could have called it a win?",
+  "s": "Ashoka’s Rock Edict 13, translated by Ven. S. Dhammika; World History Encyclopedia; Wikipedia’s list of edict sites.",
+  "links": [
+   [
+    "The Edicts of King Asoka, trans. Dhammika",
+    "https://www.cs.colostate.edu/~malaiya/ashoka.html?vm=r"
+   ],
+   [
+    "World History Encyclopedia",
+    "https://www.worldhistory.org/Edicts_of_Ashoka"
+   ],
+   [
+    "Major Rock Edicts, list of sites",
+    "https://en.wikipedia.org/wiki/Major_Rock_Edicts"
+   ]
+  ],
+  "w": 1559,
+  "h2": 1100,
+  "deep": "#302c1f",
+  "img": "img/ashoka-regret.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.27,
+    0.3,
+    1.6
+   ],
+   [
+    0.6,
+    0.35,
+    1.6
+   ],
+   [
+    0.58,
+    0.82,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Portrait of the Elephant ‘Alam Guman, Bichitr, ca. 1640. The Metropolitan Museum of Art, open access.",
+  "au": "voice/ashoka-regret.mp3",
+  "cue": [
+   0,
+   13.01,
+   21.89,
+   28.65,
+   37.06
+  ]
+ },
+ {
+  "id": "wall-mistake",
+  "k": "History",
+  "added": "2026-12-26",
+  "who": "Berlin, 9 November 1989",
+  "h": "The Berlin Wall opened early, by mistake",
+  "b": [
+   "On 9 November 1989, East Germany planned to ease its travel rules. They were meant to start the next day, once border guards had been told.",
+   "That evening an official, Günter Schabowski, read out the news at a press conference. Reporters asked: when does it start?",
+   "As far as he knew, he said, “immediately, without delay”. By 8 pm, television news was saying the border was open.",
+   "Huge crowds went to the crossings. The guards had no instructions. At one crossing, about half past eleven, an officer raised the barrier without orders.",
+   "Months of protest had already weakened the system. But it took one muddled answer, and thousands who acted on it, to open the gate."
+  ],
+  "q": "When has a mistake opened a door for you?",
+  "s": "Wilson Center Digital Archive, press conference transcript; Berlin.de; German Federal Agency for Civic Education.",
+  "links": [
+   [
+    "Press conference transcript, Digital Archive",
+    "https://digitalarchive.umd.edu/document/89307/download"
+   ],
+   [
+    "Berlin.de: Opening and fall of the Berlin Wall",
+    "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html"
+   ],
+   [
+    "bpb: 9 November 1989 (in German)",
+    "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/"
+   ]
+  ],
+  "w": 1356,
+  "h2": 1100,
+  "deep": "#303020",
+  "img": "img/wall-mistake.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.3,
+    0.25,
+    1.5
+   ],
+   [
+    0.4,
+    0.53,
+    1.8
+   ],
+   [
+    0.3,
+    0.63,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Porte de la Reine at Aigues-Mortes, Jean-Frédéric Bazille, 1867. The Metropolitan Museum of Art, open access.",
+  "au": "voice/wall-mistake.mp3",
+  "cue": [
+   0,
+   12.5,
+   19.76,
+   26.88,
+   36.4
+  ]
+ },
+ {
   "id": "gilgamesh-snake",
   "k": "Great books",
   "added": "2026-12-26",
