@@ -1,5 +1,339 @@
 [
  {
+  "id": "gilgamesh-snake",
+  "k": "Great books",
+  "added": "2026-12-26",
+  "who": "The Epic of Gilgamesh",
+  "h": "He found the secret of youth, then took a bath",
+  "b": [
+   "King Gilgamesh is terrified of dying. In a story from ancient Mesopotamia, he crosses the world looking for a way out.",
+   "At last he gets hold of a plant that makes the old young again. He is cautious: he’ll test it on an old man at home first.",
+   "On the way he stops to bathe in a cool pool. A snake smells the plant, slips up and carries it off. Gilgamesh sits down and weeps.",
+   "Then he reaches home and tells the boatman beside him to climb the city wall, walk along it and look at the brickwork.",
+   "He can’t live forever. But he can look at what he has built, and what he will leave to others."
+  ],
+  "q": "What are you building that could outlast you?",
+  "s": "The Epic of Gilgamesh, Tablet 11, translated by Maureen Gallery Kovacs (Stanford University Press, 1989), extract from Macmillan Learning.",
+  "links": [
+   [
+    "Epic of Gilgamesh, extract (Macmillan Learning)",
+    "https://digfir-published.macmillanusa.com/mckaywest11e/mckaywest11e_ch1_48.html"
+   ],
+   [
+    "World Mythology (Maricopa Open)",
+    "https://open.maricopa.edu/worldmythologyvolume2heroicmythology/chapter/the-epic-of-gilgamesh/"
+   ]
+  ],
+  "w": 1514,
+  "h2": 1100,
+  "deep": "#302721",
+  "img": "img/gilgamesh-snake.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.78,
+    0.25,
+    1.5
+   ],
+   [
+    0.24,
+    0.68,
+    1.7
+   ],
+   [
+    0.68,
+    0.62,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The dethroned frog Shapur seeks the help of the serpent, from a Tuti-nama (detail), India, c. 1560. Cleveland Museum of Art, open access.",
+  "au": "voice/gilgamesh-snake.mp3",
+  "cue": [
+   0,
+   10.6,
+   18.09,
+   26.03,
+   32.67
+  ]
+ },
+ {
+  "id": "genji-fiction",
+  "k": "Great books",
+  "added": "2026-12-26",
+  "who": "Murasaki Shikibu, The Tale of Genji",
+  "h": "A 1,000-year-old novel stops to defend novels",
+  "b": [
+   "About 1,000 years ago, a woman at the Japanese court wrote a story in 54 chapters. Many call it the world’s first novel.",
+   "In one chapter, Prince Genji finds a young woman lost in a pile of tales. He teases her: there’s hardly a word of truth in them.",
+   "She answers that, to her, they seem quite true. And Genji changes his mind.",
+   "Official histories, he decides, give only part of the story. It is the tales that hold the details that matter.",
+   "History can tell you what happened. A made-up story can show you what it was like to be there."
+  ],
+  "q": "Which invented story taught you something true?",
+  "s": "Gunilla Lindberg-Wada, Stockholm University, on the Fireflies chapter, quoting Royall Tyler’s translation; EBSCO Research Starters.",
+  "links": [
+   [
+    "Lindberg-Wada, Stockholm University",
+    "https://www.hum.su.se/polopoly_fs/1.77239.1329811710!/menu/standard/file/Lindberg%E2%80%90Wada.pdf"
+   ],
+   [
+    "EBSCO: Murasaki Shikibu writes The Tale of Genji",
+    "https://www.ebsco.com/research-starters/literature-and-writing/murasaki-shikibu-writes-tale-genji"
+   ]
+  ],
+  "w": 2470,
+  "h2": 1066,
+  "deep": "#302418",
+  "img": "img/genji-fiction.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.15,
+    0.25,
+    1.6
+   ],
+   [
+    0.6,
+    0.7,
+    1.7
+   ],
+   [
+    0.85,
+    0.3,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Scenes from the Tale of Genji, Tosa School, late 1700s. Cleveland Museum of Art, open access.",
+  "au": "voice/genji-fiction.mp3",
+  "cue": [
+   0,
+   11.67,
+   19.46,
+   24.47,
+   31.07
+  ]
+ },
+ {
+  "id": "aladdin-diyab",
+  "k": "Great books",
+  "added": "2026-12-26",
+  "who": "Aladdin and the Arabian Nights",
+  "h": "The man who told Aladdin was left out of the book",
+  "b": [
+   "Aladdin is the most famous of the Arabian Nights. But no version has been found that is older than a French book from the 1700s.",
+   "In Paris in 1709, the translator Antoine Galland met Hanna Diyab, a storyteller of about 20 from Aleppo in Syria.",
+   "Over several weeks Diyab told him a string of tales. Aladdin was one. Ali Baba and the forty thieves was another.",
+   "Galland published them, but never named Diyab in print. The credit sat in his private diary, and Diyab’s own memoir was identified only in 1993.",
+   "Stories pass through many hands. It is worth asking whose name fell off along the way."
+  ],
+  "q": "Whose story do you retell without saying where you heard it?",
+  "s": "AramcoWorld, The 1001 Tales of Hanna Diyab, 2021; Ruth Bottigheimer, Marvels and Tales, 2014.",
+  "links": [
+   [
+    "AramcoWorld: The 1001 Tales of Hanna Diyab",
+    "https://www.aramcoworld.com/articles/2021/the-1001-tales-of-hanna-diyab"
+   ],
+   [
+    "Marvels and Tales (Project MUSE)",
+    "https://muse.jhu.edu/article/555485"
+   ]
+  ],
+  "w": 1150,
+  "h2": 1567,
+  "deep": "#30241a",
+  "img": "img/aladdin-diyab.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.65,
+    0.2,
+    1.5
+   ],
+   [
+    0.45,
+    0.86,
+    1.7
+   ],
+   [
+    0.25,
+    0.68,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Cairo Bazaar, Adrien Dauzats, 1839. The Metropolitan Museum of Art, open access.",
+  "au": "voice/aladdin-diyab.mp3",
+  "cue": [
+   0,
+   11.35,
+   19.73,
+   26.71,
+   36.51
+  ]
+ },
+ {
+  "id": "middlemarch-tombs",
+  "k": "Great books",
+  "added": "2026-12-26",
+  "who": "George Eliot, Middlemarch",
+  "h": "A great novel that ends by praising nobodies",
+  "b": [
+   "Dorothea Brooke is young, clever and longs to do something great for the world. This is the heart of George Eliot’s Middlemarch.",
+   "By the end she is not famous. She has married for love and given up a fortune, and many people think it a pity.",
+   "Eliot disagrees. Her last lines say the world grows better partly through small acts that no history book records.",
+   "If things are not as bad as they might be, she says, thank those “who lived faithfully a hidden life” and lie in unvisited graves.",
+   "You don’t have to be remembered to have mattered. Much of what is good in your life came from people like that."
+  ],
+  "q": "Whose quiet life made yours better?",
+  "s": "George Eliot, Middlemarch (1871 to 1872), Finale.",
+  "links": [
+   [
+    "Middlemarch, Finale (Owl Eyes)",
+    "https://www.owleyes.org/text/middlemarch/read/finale"
+   ],
+   [
+    "Middlemarch (Project Gutenberg)",
+    "https://www.gutenberg.org/ebooks/145?hl=en-GB"
+   ]
+  ],
+  "w": 1398,
+  "h2": 1100,
+  "deep": "#302b1f",
+  "img": "img/middlemarch-tombs.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.65,
+    0.35,
+    1.5
+   ],
+   [
+    0.12,
+    0.6,
+    1.8
+   ],
+   [
+    0.4,
+    0.85,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Stoke-by-Nayland, John Constable, ca. 1810–11. The Metropolitan Museum of Art, open access.",
+  "au": "voice/middlemarch-tombs.mp3",
+  "cue": [
+   0,
+   10.73,
+   17.11,
+   24.17,
+   31.39
+  ]
+ },
+ {
+  "id": "brilliant-career",
+  "k": "Great books",
+  "added": "2026-12-26",
+  "who": "Miles Franklin, My Brilliant Career",
+  "h": "She took her own famous novel out of print",
+  "b": [
+   "Stella Miles Franklin wrote My Brilliant Career at 19, by night, in the New South Wales bush. Australian publishers turned it down.",
+   "She sent it to the writer Henry Lawson, who found it a publisher in Britain. It came out in 1901, when she was 21.",
+   "She hadn’t wanted readers told she was a woman. Lawson’s preface gave it away: the story, he wrote, was by a girl.",
+   "Readers loved it, but family and neighbours thought they saw themselves in it and were furious. In 1910 she withdrew it.",
+   "She said it must not be reprinted until after her death. Now a top Australian book prize bears her name. A first verdict isn’t the last."
+  ],
+  "q": "What did you give up because of what people nearby thought?",
+  "s": "National Museum of Australia; State Library of New South Wales; Australian Women’s Register.",
+  "links": [
+   [
+    "National Museum of Australia",
+    "https://www.nma.gov.au/defining-moments/resources/my-brilliant-career"
+   ],
+   [
+    "State Library of New South Wales",
+    "https://www.sl.nsw.gov.au/stories/miles-franklin"
+   ],
+   [
+    "Women Australia",
+    "https://womenaustralia.info/leaders/biogs/WLE0689b.htm"
+   ]
+  ],
+  "w": 1150,
+  "h2": 1458,
+  "deep": "#302d1e",
+  "img": "img/brilliant-career.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.47,
+    0.25,
+    1.7
+   ],
+   [
+    0.88,
+    0.45,
+    1.6
+   ],
+   [
+    0.25,
+    0.6,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Horsewoman, Théodore Géricault, 1820 or later. The Metropolitan Museum of Art, open access.",
+  "au": "voice/brilliant-career.mp3",
+  "cue": [
+   0,
+   11.45,
+   19.14,
+   26.12,
+   33.01
+  ]
+ },
+ {
   "id": "happy-fish",
   "k": "Philosophy",
   "added": "2026-12-26",
