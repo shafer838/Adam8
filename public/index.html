@@ -179,6 +179,7 @@ function order(){
   /* newest unseen news alternates with timeless ideas; stories already seen come last */
   const un=d=>!seen.includes(d.id),news=IDEAS.filter(d=>age(d)<21).sort(newest),old=IDEAS.filter(d=>!d.when);
   const a=news.filter(un),b=seen.length?shuffle(old.filter(un)):old.filter(un),out=[];
+  const first=b.findIndex(d=>d.id=='adam');if(first>0)b.unshift(...b.splice(first,1)); /* new visitors meet the name first */
   while(a.length||b.length){if(b.length)out.push(b.shift());if(a.length)out.push(a.shift())}
   return[...out,...shuffle([...news,...old].filter(d=>!un(d)))];
 }
@@ -187,7 +188,7 @@ function render(){
   halt();cur=null;
   let list=order();
   if(byId[want]){list=[byId[want],...list.filter(d=>d.id!=want)];want=''}
-  const end=tab=='Saved'&&!list.length?['Nothing saved yet','Tap Save on an idea and it will wait for you here.','Find an idea']:['You’re all caught up','Adam ate from the tree of knowledge. Now it’s your turn. That’s every story for now. Go and do something with one of them.','Start again'];
+  const end=tab=='Saved'&&!list.length?['Nothing saved yet','Tap Save on an idea and it will wait for you here.','Find an idea']:['You’re all caught up','Adam ate from the tree of knowledge. Now it’s your turn. New stories arrive each morning. Until then, go and do something with one of these.','Start again'];
   feed.innerHTML=list.map(card).join('')+`<section class="card end"><svg viewBox="10 4 80 136" aria-hidden="true"><use href="#mark"/></svg><h2>${end[0]}</h2><p>${end[1]}</p><button class="big" data-a="again">${end[2]}</button></section>`;
   feed.scrollTop=0;
   feed.querySelectorAll('.card').forEach(c=>watch.observe(c));
