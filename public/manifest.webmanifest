@@ -1,0 +1,35 @@
+{
+ "id": "/",
+ "name": "Adam8",
+ "short_name": "Adam8",
+ "description": "One idea per swipe. News, politics, science, philosophy, great books and history, told in under a minute.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f3d2e",
+ "theme_color": "#15101c",
+ "lang": "en-AU",
+ "categories": [
+  "education",
+  "news"
+ ],
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

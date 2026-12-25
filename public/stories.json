@@ -1,0 +1,1275 @@
+[
+ {
+  "id": "adam",
+  "k": "Philosophy",
+  "who": "Genesis",
+  "h": "Adam ate from the tree of knowledge",
+  "b": [
+   "In Genesis, the first people live in a garden where one tree is off limits: the tree of the knowledge of good and evil.",
+   "They eat from it. Their eyes are opened. They are sent out of the garden.",
+   "Genesis never says the fruit was an apple. That came later, perhaps helped by a Latin pun: malum can mean “apple” or “evil”.",
+   "People have argued about that bite ever since. Was it our fall, or the moment we grew up?",
+   "That is our name. Adam ate: Adam8. Take one bite of knowledge at a time."
+  ],
+  "q": "Is there anything you would rather not know?",
+  "s": "Genesis, chapters 2 and 3.",
+  "deep": "#302c27",
+  "img": "img/adam.jpg",
+  "w": 1500,
+  "h2": 1913,
+  "f": [
+   [
+    0.5,
+    0.4,
+    1
+   ],
+   [
+    0.28,
+    0.3,
+    1.6
+   ],
+   [
+    0.6,
+    0.4,
+    2.1
+   ],
+   [
+    0.76,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.4,
+    1.05
+   ]
+  ],
+  "art": "Adam and Eve, Albrecht Dürer, 1504. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "cave",
+  "k": "Philosophy",
+  "who": "Plato",
+  "h": "What if you have only ever seen shadows?",
+  "b": [
+   "Prisoners sit chained in a cave, facing a wall. Behind them, a fire throws shadows of passing objects.",
+   "They name the shadows, argue about them, even give prizes for predicting them.",
+   "One is freed. The fire hurts his eyes. The sun hurts more. Then he sees real things.",
+   "He goes back to tell the others. They think he has ruined his eyes.",
+   "Learning can hurt at first. That is not proof you are going the wrong way."
+  ],
+  "q": "Which of your firm opinions did you get only second-hand?",
+  "s": "Plato, Republic, Book VII (about 375 BC).",
+  "deep": "#301a13",
+  "img": "img/cave.jpg",
+  "w": 1500,
+  "h2": 2120,
+  "f": [
+   [
+    0.45,
+    0.4,
+    1
+   ],
+   [
+    0.72,
+    0.33,
+    1.9
+   ],
+   [
+    0.35,
+    0.2,
+    1.7
+   ],
+   [
+    0.5,
+    0.6,
+    1.4
+   ],
+   [
+    0.72,
+    0.33,
+    1.25
+   ]
+  ],
+  "art": "The Penitent Magdalen, Georges de La Tour, ca. 1640. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "erat",
+  "k": "History",
+  "who": "Eratosthenes, about 240 BC",
+  "h": "He measured the Earth with a stick",
+  "b": [
+   "At noon on midsummer in Syene, Egypt, the sun shone straight down a well. No shadow.",
+   "In Alexandria, far to the north, a stick did cast a shadow at the same hour: about 7 degrees.",
+   "Seven degrees is a fiftieth of a circle. So the Earth is fifty times the distance between the two cities.",
+   "His answer was 250,000 stadia. Depending on which stadion he used, he was off by a few per cent, or about sixteen.",
+   "He did it without leaving Egypt. Good questions travel further than people do."
+  ],
+  "q": "What could you work out this week with things you already have at home?",
+  "s": "His own book is lost. The method survives in Cleomedes, On the Circular Motions of the Heavens.",
+  "deep": "#302a21",
+  "img": "img/erat.jpg",
+  "w": 1853,
+  "h2": 1001,
+  "f": [
+   [
+    0.8,
+    0.55,
+    1.05
+   ],
+   [
+    0.5,
+    0.4,
+    1.2
+   ],
+   [
+    0.25,
+    0.5,
+    1.3
+   ],
+   [
+    0.55,
+    0.3,
+    1.4
+   ],
+   [
+    0.8,
+    0.55,
+    1.2
+   ]
+  ],
+  "art": "View on the Nile near Cairo, Thomas Seddon, ca. 1855. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "epic",
+  "k": "Philosophy",
+  "who": "Epictetus",
+  "h": "Sort everything into two piles",
+  "b": [
+   "Epictetus was born a slave. He became one of the most admired teachers in the Roman world.",
+   "His handbook opens with one distinction: some things are up to us, and some are not.",
+   "Up to us: our judgements, our choices, our effort. Not up to us: our bodies, our reputation, what others do.",
+   "Most misery, he thought, comes from mixing up the piles.",
+   "Steer the boat. Leave the weather alone."
+  ],
+  "q": "Take today’s biggest worry. Which part of it is in the first pile?",
+  "s": "Epictetus, Enchiridion, chapter 1, written down by his student Arrian.",
+  "deep": "#293028",
+  "img": "img/epic.jpg",
+  "w": 2115,
+  "h2": 1300,
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.58,
+    0.42,
+    1.7
+   ],
+   [
+    0.3,
+    0.75,
+    1.5
+   ],
+   [
+    0.12,
+    0.15,
+    1.5
+   ],
+   [
+    0.55,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "The Gulf Stream, Winslow Homer, 1899; reworked by 1906. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "siren",
+  "k": "Great books",
+  "who": "Homer, The Odyssey",
+  "h": "He knew he would be weak, so he planned for it",
+  "b": [
+   "The Sirens’ song lures every sailor who hears it to his death.",
+   "Odysseus wants to hear it anyway. So he plugs his crew’s ears with wax.",
+   "He has himself tied to the mast, with one order: if I beg to be freed, tie me tighter.",
+   "The song comes. He begs. They tighten the ropes. They sail past.",
+   "Do not count on willpower in the moment. Decide while you are still calm."
+  ],
+  "q": "What could you tie to the mast tonight so tomorrow is easier?",
+  "s": "Homer, The Odyssey, Book 12. Circe gives him the plan.",
+  "deep": "#30281f",
+  "img": "img/siren.jpg",
+  "w": 1500,
+  "h2": 1989,
+  "f": [
+   [
+    0.5,
+    0.4,
+    1
+   ],
+   [
+    0.5,
+    0.75,
+    1.6
+   ],
+   [
+    0.6,
+    0.3,
+    1.7
+   ],
+   [
+    0.35,
+    0.6,
+    1.6
+   ],
+   [
+    0.5,
+    0.4,
+    1.1
+   ]
+  ],
+  "art": "Fire at sea, Clarkson Stanfield, 1820–46. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "shark",
+  "k": "Science",
+  "who": "Deep time",
+  "h": "Sharks are older than trees",
+  "b": [
+   "The first true trees grew roughly 385 million years ago.",
+   "The earliest shark-like scales in the rocks are older still: around 420 to 450 million years.",
+   "So sharks swam past a coast with no forest on it. No wood. No leaves falling.",
+   "They have since lived through at least four mass extinctions, including the one that ended the great dinosaurs.",
+   "What looks permanent, like a forest, is often the newcomer."
+  ],
+  "q": "What do you assume has always been there?",
+  "s": "Dates are approximate, and experts still debate which early fossils count as sharks: scale fossils from the Ordovician and Silurian, and the Devonian forest at Cairo, New York.",
+  "deep": "#302111",
+  "img": "img/shark.jpg",
+  "w": 1564,
+  "h2": 1300,
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.85,
+    0.8,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1.6
+   ],
+   [
+    0.2,
+    0.2,
+    1.5
+   ],
+   [
+    0.6,
+    0.4,
+    1.05
+   ]
+  ],
+  "art": "Watson and the Shark, John Singleton Copley, ca. 1778. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "mill",
+  "k": "Philosophy",
+  "who": "John Stuart Mill",
+  "h": "Do you understand the other side?",
+  "b": [
+   "Mill had a hard test for anyone with a strong opinion.",
+   "“He who knows only his own side of the case, knows little of that.”",
+   "Hearing the other view from your own teachers is not enough. You need it from people who truly believe it.",
+   "Silence them and you lose either way: if they are right, a truth. If they are wrong, a sharper grip on your own.",
+   "Before you disagree, state their case so well they would thank you."
+  ],
+  "q": "Pick something you are sure of. What is the best argument against it?",
+  "s": "J. S. Mill, On Liberty (1859), chapter 2.",
+  "deep": "#301d12",
+  "img": "img/mill.jpg",
+  "w": 1500,
+  "h2": 1908,
+  "f": [
+   [
+    0.5,
+    0.4,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    1.8
+   ],
+   [
+    0.8,
+    0.45,
+    1.8
+   ],
+   [
+    0.2,
+    0.7,
+    1.8
+   ],
+   [
+    0.5,
+    0.4,
+    1.1
+   ]
+  ],
+  "art": "Saint Catherine Disputing and Two Donors, Cenni di Francesco di Ser Cenni, possibly ca. 1380. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "harr",
+  "k": "History",
+  "who": "John Harrison",
+  "h": "A carpenter solved what astronomers could not",
+  "b": [
+   "In the 1700s sailors could not tell how far east or west they were. Ships and crews were lost for it.",
+   "In 1714 Parliament offered £20,000. The experts looked to the stars.",
+   "Harrison, a self-taught clockmaker, thought: know the exact time at home, compare it with local noon, and you have your position.",
+   "He worked for decades. His fourth clock looked like a large pocket watch. On its 1761 test voyage to Jamaica it was judged about five seconds out.",
+   "The right answer may come from outside the profession."
+  ],
+  "q": "Which problem at work is everyone attacking from the same direction?",
+  "s": "Dava Sobel, Longitude (1995). The five seconds is the official figure, after allowing for the watch’s known daily drift; some historians question it.",
+  "deep": "#302117",
+  "img": "img/harr.jpg",
+  "w": 1972,
+  "h2": 1300,
+  "f": [
+   [
+    0.7,
+    0.55,
+    1
+   ],
+   [
+    0.5,
+    0.8,
+    1.5
+   ],
+   [
+    0.65,
+    0.35,
+    1.6
+   ],
+   [
+    0.72,
+    0.57,
+    1.8
+   ],
+   [
+    0.4,
+    0.4,
+    1.05
+   ]
+  ],
+  "art": "A Storm off the Normandy Coast, Eugène Isabey, probably 1850s. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "quix",
+  "k": "Great books",
+  "who": "Cervantes, Don Quixote",
+  "h": "He charged a windmill and became immortal",
+  "b": [
+   "An ageing gentleman reads so many tales of knights that he decides to be one.",
+   "He sees windmills and swears they are giants. Sancho tells him the truth. He charges anyway.",
+   "The sail knocks him flat, horse and all. We laugh.",
+   "But as the book goes on, the sane people start to look small, and the fool starts to look noble.",
+   "See the world as it is. Keep something worth being foolish for."
+  ],
+  "q": "Where are you Sancho, and where are you Quixote?",
+  "s": "Miguel de Cervantes, Don Quixote, Part I, chapter 8 (1605). Part II followed in 1615.",
+  "deep": "#302114",
+  "img": "img/quix.jpg",
+  "w": 2398,
+  "h2": 1296,
+  "f": [
+   [
+    0.75,
+    0.4,
+    1
+   ],
+   [
+    0.82,
+    0.3,
+    1.8
+   ],
+   [
+    0.3,
+    0.75,
+    1.6
+   ],
+   [
+    0.5,
+    0.4,
+    1.2
+   ],
+   [
+    0.82,
+    0.32,
+    1.3
+   ]
+  ],
+  "art": "Don Quixote and the Dead Mule, Honoré Daumier, after 1864. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "suny",
+  "k": "Science",
+  "who": "Light",
+  "h": "Sunlight is older than civilisation",
+  "b": [
+   "Light takes about 8 minutes and 20 seconds to cross from the Sun to you.",
+   "But the energy in it was made in the Sun’s core, which is packed so tightly that light cannot travel far.",
+   "It is absorbed and sent off in a random direction, over and over, like a drunk trying to leave a crowd.",
+   "Getting out takes many thousands of years. The best-known estimate is about 170,000.",
+   "The warmth on your face began its journey before anyone wrote a word."
+  ],
+  "q": "What in your life took a very long time to look effortless?",
+  "s": "R. Mitalas and K. R. Sills, The Astrophysical Journal (1992). Estimates vary a great deal with the method used.",
+  "deep": "#301f17",
+  "img": "img/suny.jpg",
+  "w": 2082,
+  "h2": 1300,
+  "f": [
+   [
+    0.4,
+    0.7,
+    1
+   ],
+   [
+    0.5,
+    0.25,
+    1.4
+   ],
+   [
+    0.2,
+    0.2,
+    1.5
+   ],
+   [
+    0.8,
+    0.4,
+    1.4
+   ],
+   [
+    0.4,
+    0.72,
+    1.4
+   ]
+  ],
+  "art": "Twilight in the Wilderness, Frederic Edwin Church, 1860. Cleveland Museum of Art, open access."
+ },
+ {
+  "id": "socr",
+  "k": "Philosophy",
+  "who": "Socrates",
+  "h": "The wisest man in Athens knew what he didn’t know",
+  "b": [
+   "The oracle at Delphi said no one was wiser than Socrates. He thought it must be a mistake.",
+   "So he questioned politicians, poets and craftsmen, looking for someone wiser.",
+   "Each knew something. Each also believed he knew a great deal that he did not.",
+   "Socrates decided his whole advantage was this: he did not think he knew what he did not know.",
+   "“I’m not sure” is where thinking starts."
+  ],
+  "q": "What did you explain confidently this week that you couldn’t defend for five minutes?",
+  "s": "Plato, Apology, 20e to 23b.",
+  "deep": "#302116",
+  "img": "img/socr.jpg",
+  "w": 1966,
+  "h2": 1300,
+  "f": [
+   [
+    0.55,
+    0.45,
+    1
+   ],
+   [
+    0.57,
+    0.35,
+    1.8
+   ],
+   [
+    0.8,
+    0.5,
+    1.5
+   ],
+   [
+    0.2,
+    0.55,
+    1.4
+   ],
+   [
+    0.56,
+    0.35,
+    1.25
+   ]
+  ],
+  "art": "The Death of Socrates, Jacques Louis David, 1787. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "magn",
+  "k": "History",
+  "who": "Magna Carta, 1215",
+  "h": "It failed in ten weeks. Then it lasted 800 years",
+  "b": [
+   "In June 1215, rebel barons cornered King John in a meadow at Runnymede. He sealed their list of demands.",
+   "Within about ten weeks the Pope declared it void, and England was at war with itself.",
+   "But it was reissued, again and again, by later kings who needed support.",
+   "Its promise stuck: no free man punished except by lawful judgement, and justice not sold, denied or delayed.",
+   "A principle can lose its first battle and still win."
+  ],
+  "q": "Which rule do you rely on daily that someone once had to fight for?",
+  "s": "Magna Carta (1215), clauses 39 and 40. The British Library and the UK National Archives have translations.",
+  "deep": "#30291f",
+  "img": "img/magn.jpg",
+  "w": 1650,
+  "h2": 1300,
+  "f": [
+   [
+    0.68,
+    0.4,
+    1
+   ],
+   [
+    0.72,
+    0.45,
+    1.8
+   ],
+   [
+    0.1,
+    0.7,
+    1.7
+   ],
+   [
+    0.35,
+    0.3,
+    1.3
+   ],
+   [
+    0.7,
+    0.35,
+    1.2
+   ]
+  ],
+  "art": "Salisbury Cathedral from the Bishop's Grounds, John Constable, ca. 1825. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "fran",
+  "k": "Great books",
+  "who": "Mary Shelley, Frankenstein",
+  "h": "The monster is not the villain you think",
+  "b": [
+   "In 1816, a dark, cold summer after a volcano erupted in Indonesia, some friends by Lake Geneva told ghost stories.",
+   "Mary was eighteen. Hers became Frankenstein.",
+   "Forget the grunting film creature. In the book he teaches himself to speak, and reads Milton.",
+   "His maker runs from him in horror on the first night. Only after rejection upon rejection does he turn to murder.",
+   "Making something is easy to admire. Taking responsibility for it is the hard part."
+  ],
+  "q": "What have you started and then walked away from?",
+  "s": "Mary Shelley, Frankenstein; or, The Modern Prometheus (published anonymously, 1818).",
+  "deep": "#301f17",
+  "img": "img/fran.jpg",
+  "w": 1621,
+  "h2": 1300,
+  "f": [
+   [
+    0.3,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.55,
+    1.5
+   ],
+   [
+    0.25,
+    0.48,
+    2
+   ],
+   [
+    0.7,
+    0.3,
+    1.4
+   ],
+   [
+    0.35,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "Two Men Contemplating the Moon, Caspar David Friedrich, ca. 1825–30. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "rice",
+  "k": "Science",
+  "who": "Numbers",
+  "h": "One grain of rice can bankrupt a king",
+  "b": [
+   "In an old story, an inventor shows a king the game of chess. The king offers any reward.",
+   "One grain on the first square, says the inventor, two on the next, then four, doubling to the end.",
+   "Halfway along the board, the total is about 4 billion grains. Large, but a king can manage it.",
+   "The last square alone needs over 9 quintillion. No kingdom has ever held that much rice.",
+   "Doubling looks harmless until the second half of the board."
+  ],
+  "q": "What in your life is quietly doubling?",
+  "s": "A medieval tale with many versions; Ibn Khallikan recorded one, with wheat, in 1256. The total is 2 to the power 64, minus 1.",
+  "deep": "#301711",
+  "img": "img/rice.jpg",
+  "w": 1779,
+  "h2": 1300,
+  "f": [
+   [
+    0.55,
+    0.5,
+    1
+   ],
+   [
+    0.55,
+    0.55,
+    1.9
+   ],
+   [
+    0.35,
+    0.5,
+    1.8
+   ],
+   [
+    0.75,
+    0.5,
+    1.7
+   ],
+   [
+    0.55,
+    0.5,
+    1.2
+   ]
+  ],
+  "art": "The Chess Players, Thomas Eakins, 1876. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "smith",
+  "k": "Philosophy",
+  "who": "Adam Smith",
+  "h": "How ten people made 48,000 pins a day",
+  "b": [
+   "Alone and untrained, Smith reckoned, a man might make one pin a day, and certainly not twenty.",
+   "Then he described a small workshop. One man draws the wire, another cuts it, another points it, another fits the head.",
+   "Ten people, about eighteen steps, upwards of 48,000 pins a day.",
+   "No one there was a genius. The gain came from splitting the work and practising one part.",
+   "He warned of the cost, too: a life spent on a few simple operations can dull the mind."
+  ],
+  "q": "Which part of your work should you stop doing, and which should you never hand over?",
+  "s": "Adam Smith, The Wealth of Nations (1776), Book I, chapter 1. The warning is in Book V.",
+  "deep": "#302924",
+  "img": "img/smith.jpg",
+  "w": 1881,
+  "h2": 1300,
+  "f": [
+   [
+    0.45,
+    0.55,
+    1
+   ],
+   [
+    0.35,
+    0.6,
+    1.8
+   ],
+   [
+    0.5,
+    0.65,
+    2
+   ],
+   [
+    0.75,
+    0.6,
+    1.5
+   ],
+   [
+    0.45,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "House Raising, William P. Chappel, 1870s. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "gute",
+  "k": "History",
+  "who": "Johannes Gutenberg",
+  "h": "The man who changed everything lost the business",
+  "b": [
+   "Around 1450, in Mainz, a goldsmith put small metal letters, oily ink and a screw press together.",
+   "He printed about 180 Bibles. A scribe might need a year or more for one.",
+   "Then his backer, Johann Fust, sued over the loans. In 1455 the court mostly sided with Fust, who seems to have taken over much of the workshop.",
+   "Fust carried on printing. Within fifty years, presses across Europe had turned out millions of books.",
+   "The idea outlived the balance sheet."
+  ],
+  "q": "Would you rather be remembered for the invention or own it?",
+  "s": "The Helmasperger Instrument (1455) records the lawsuit; exactly what changed hands is unclear. The British Library has digitised its Gutenberg Bibles.",
+  "deep": "#302c26",
+  "img": "img/gute.jpg",
+  "w": 1500,
+  "h2": 2037,
+  "f": [
+   [
+    0.45,
+    0.35,
+    1
+   ],
+   [
+    0.3,
+    0.2,
+    2
+   ],
+   [
+    0.65,
+    0.4,
+    1.9
+   ],
+   [
+    0.3,
+    0.6,
+    1.6
+   ],
+   [
+    0.45,
+    0.4,
+    1.1
+   ]
+  ],
+  "art": "Page from a Gutenberg Bible, Johann Gutenberg, c. 1450–1455. Cleveland Museum of Art, open access."
+ },
+ {
+  "id": "cleo",
+  "k": "History",
+  "who": "Time",
+  "h": "Cleopatra lived closer to the Moon landing than to the pyramids",
+  "b": [
+   "The Great Pyramid was finished around 2560 BC.",
+   "Cleopatra was born in 69 BC, about 2,500 years later. To her, it was already ancient.",
+   "From her death in 30 BC to Apollo 11 in 1969 is just under 2,000 years.",
+   "“Ancient Egypt” is not a moment. It is a stretch of time longer than everything since.",
+   "History is not flat. The past has its own past."
+  ],
+  "q": "What do you lump together that was really centuries apart?",
+  "s": "Great Pyramid date from the reign of Khufu; accession and death dates for Cleopatra VII are well attested.",
+  "deep": "#302216",
+  "img": "img/cleo.jpg",
+  "w": 1884,
+  "h2": 1300,
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.8,
+    0.4,
+    1.5
+   ],
+   [
+    0.55,
+    0.55,
+    1.9
+   ],
+   [
+    0.2,
+    0.6,
+    1.5
+   ],
+   [
+    0.55,
+    0.45,
+    1.1
+   ]
+  ],
+  "art": "The Meeting of Antony and Cleopatra, Giovanni Battista Tiepolo, ca. 1745–47. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "marc",
+  "k": "Great books",
+  "who": "Marcus Aurelius, Meditations",
+  "h": "The most powerful man alive wrote himself reminders",
+  "b": [
+   "Marcus ruled the Roman Empire through plague and long wars on its frontiers.",
+   "At some point he began keeping notes, in Greek. Part of the book is marked as written on campaign.",
+   "He probably never meant to publish them. They are a man arguing with himself: get up, be patient, do not be made a tyrant by power.",
+   "He tells himself to expect meddling, ungrateful people every morning, and to work with them anyway.",
+   "If an emperor needed reminding, so do the rest of us."
+  ],
+  "q": "What one line would you write to yourself tonight?",
+  "s": "Marcus Aurelius, Meditations (about AD 170 to 180). The morning passage opens Book 2.",
+  "deep": "#302b1c",
+  "img": "img/marc.jpg",
+  "w": 1681,
+  "h2": 1300,
+  "f": [
+   [
+    0.45,
+    0.5,
+    1
+   ],
+   [
+    0.5,
+    0.15,
+    1.5
+   ],
+   [
+    0.15,
+    0.75,
+    1.7
+   ],
+   [
+    0.6,
+    0.85,
+    1.7
+   ],
+   [
+    0.35,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "Ancient Rome, Giovanni Paolo Panini, 1757. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "octo",
+  "k": "Science",
+  "who": "The octopus",
+  "h": "Three hearts, blue blood, and arms that think",
+  "b": [
+   "Two of an octopus’s hearts pump blood through the gills. The third feeds the rest of the body.",
+   "Its blood is blue because it carries oxygen with copper, where ours uses iron.",
+   "It has about 500 million neurons, and most of them are not in its brain. They are in its arms.",
+   "An arm can taste, grip and react with little instruction from the centre.",
+   "We and they last shared an ancestor roughly 600 million years ago. Intelligence was built more than once."
+  ],
+  "q": "What might a mind be like if it were spread through your hands?",
+  "s": "Peter Godfrey-Smith, Other Minds (2016).",
+  "deep": "#302822",
+  "img": "img/octo.jpg",
+  "w": 1500,
+  "h2": 1620,
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.1
+   ],
+   [
+    0.45,
+    0.6,
+    1.8
+   ],
+   [
+    0.65,
+    0.55,
+    1.8
+   ],
+   [
+    0.4,
+    0.75,
+    2
+   ],
+   [
+    0.5,
+    0.55,
+    1
+   ]
+  ],
+  "art": "Terracotta stirrup jar with octopus, ca. 1200–1100 BCE. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "rose",
+  "k": "History",
+  "who": "The Rosetta Stone",
+  "h": "A dull royal decree unlocked a lost civilisation",
+  "b": [
+   "For about 1,400 years, no one alive could read Egyptian hieroglyphs.",
+   "In 1799, French soldiers in Egypt found a broken slab with one text written in three scripts. The last was Greek.",
+   "The text itself is dull: a priests’ decree from 196 BC, honouring a king and noting tax breaks for temples.",
+   "In 1822 Champollion showed that the signs recorded sounds as well as ideas. A whole civilisation began to speak again.",
+   "Value is often invisible to the person who wrote it down."
+  ],
+  "q": "Which dull record of yours might matter to someone later?",
+  "s": "The Rosetta Stone is in the British Museum, London, which publishes a translation.",
+  "deep": "#30281f",
+  "img": "img/rose.jpg",
+  "w": 1791,
+  "h2": 1300,
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.5,
+    0.6,
+    1.7
+   ],
+   [
+    0.25,
+    0.75,
+    1.8
+   ],
+   [
+    0.6,
+    0.3,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "The Temple at Dendur, Nubia, David Roberts, 1848. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "rask",
+  "k": "Great books",
+  "who": "Dostoevsky, Crime and Punishment",
+  "h": "He had a perfect argument for murder",
+  "b": [
+   "Raskolnikov is broke, clever and proud. He has a theory: great men may step over the law.",
+   "One greedy pawnbroker, he reasons, weighed against all the good her money could do. The sum seems simple.",
+   "He kills her. Her gentle sister walks in, and he kills her too. The theory had no line for that.",
+   "What follows is not triumph but fever. His own mind will not accept the proof.",
+   "When clever reasoning leads somewhere monstrous, suspect the reasoning."
+  ],
+  "q": "When did your conscience know something before your arguments did?",
+  "s": "Fyodor Dostoevsky, Crime and Punishment (1866).",
+  "deep": "#30190f",
+  "img": "img/rask.jpg",
+  "w": 1804,
+  "h2": 1300,
+  "f": [
+   [
+    0.4,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.45,
+    1.9
+   ],
+   [
+    0.2,
+    0.45,
+    1.8
+   ],
+   [
+    0.75,
+    0.75,
+    1.6
+   ],
+   [
+    0.42,
+    0.42,
+    1.3
+   ]
+  ],
+  "art": "The Third-Class Carriage, Honoré Daumier, 1864. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "n-un",
+  "k": "Politics",
+  "when": "2026-12-24",
+  "who": "United Nations",
+  "h": "The UN’s first woman leader gets 59 days",
+  "b": [
+   "The UN General Assembly has appointed Catherine Pollard of Guyana as caretaker secretary-general from 1 January.",
+   "She will be the first woman to lead the organisation since it was founded in 1945.",
+   "The reason is a deadlock. The Security Council could not agree on who should follow António Guterres.",
+   "Her term ends on 28 February, and under the resolution she cannot be considered for the permanent job.",
+   "The top job needs the Security Council’s backing first. Any one of its five permanent members can block a name."
+  ],
+  "q": "When a group is stuck, is a caretaker a solution or a delay?",
+  "s": "UN News and Channels Television, 24 December 2026.",
+  "links": [
+   [
+    "UN News",
+    "https://news.un.org/en/story/2026/12/1169065"
+   ],
+   [
+    "Channels Television",
+    "https://www.channelstv.com/2026/12/24/un-appoints-catherine-pollard-as-caretaker-secretary-general/"
+   ]
+  ],
+  "deep": "#302011",
+  "img": "img/n-un.jpg",
+  "w": 1743,
+  "h2": 1300,
+  "f": [
+   [
+    0.6,
+    0.5,
+    1
+   ],
+   [
+    0.62,
+    0.35,
+    1.9
+   ],
+   [
+    0.45,
+    0.6,
+    1.8
+   ],
+   [
+    0.12,
+    0.6,
+    1.7
+   ],
+   [
+    0.6,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "Peaceable Kingdom, Edward Hicks, ca. 1830–32. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "n-super",
+  "k": "Science",
+  "when": "2026-12-16",
+  "who": "Physics",
+  "h": "Electricity with zero resistance, near freezing point",
+  "b": [
+   "A superconductor carries electricity with nothing lost as heat. The catch is that most only work when they are extremely cold.",
+   "Three teams now report one that starts working at about minus 3 degrees Celsius. The papers came out together in Nature.",
+   "It is made of lanthanum, scandium and hydrogen, and it beats a record that had stood for seven years.",
+   "The new catch: it has to be squeezed to around two million times normal air pressure.",
+   "One result is a claim. Several teams finding the same thing is how a claim becomes knowledge."
+  ],
+  "q": "What do you believe on the strength of a single source?",
+  "s": "Nature, 16 December 2026.",
+  "links": [
+   [
+    "Nature, volume 660",
+    "https://www.nature.com/nature/volumes/660/issues/8146"
+   ]
+  ],
+  "deep": "#30221b",
+  "img": "img/n-super.jpg",
+  "w": 1960,
+  "h2": 1300,
+  "f": [
+   [
+    0.45,
+    0.5,
+    1
+   ],
+   [
+    0.75,
+    0.55,
+    1.8
+   ],
+   [
+    0.5,
+    0.55,
+    1.7
+   ],
+   [
+    0.2,
+    0.8,
+    1.5
+   ],
+   [
+    0.6,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "An Arctic Summer: Boring Through the Pack in Melville Bay, William Bradford, 1871. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "n-ukr",
+  "k": "Politics",
+  "when": "2026-12-24",
+  "who": "Russia and Ukraine",
+  "h": "Can a war stop for 48 hours?",
+  "b": [
+   "A US-brokered Christmas ceasefire between Russia and Ukraine began this week. It is the first of three planned 48-hour pauses.",
+   "Within hours, each side accused the other of breaking it, mostly near the front line.",
+   "Yet both also described a quieter day. Ukraine’s president said Russia had held off long-range strikes. Russia’s defence ministry said fighting had eased.",
+   "In December 1914, soldiers in parts of the Western Front stopped too, and met between the trenches. The war went on for almost four more years.",
+   "A pause is not peace. It does show that stopping is possible."
+  ],
+  "q": "What would have to be true for a short truce to become a long one?",
+  "s": "NPR and ABC News (US), 24 December 2026. The situation may have changed since.",
+  "links": [
+   [
+    "NPR",
+    "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+   ],
+   [
+    "ABC News (US)",
+    "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+   ]
+  ],
+  "deep": "#2f302d",
+  "img": "img/n-ukr.jpg",
+  "w": 1562,
+  "h2": 1300,
+  "f": [
+   [
+    0.3,
+    0.5,
+    1
+   ],
+   [
+    0.35,
+    0.6,
+    1.8
+   ],
+   [
+    0.6,
+    0.75,
+    1.4
+   ],
+   [
+    0.8,
+    0.5,
+    1.5
+   ],
+   [
+    0.35,
+    0.5,
+    1.1
+   ]
+  ],
+  "art": "Rue Eugène Moussoir at Moret: Winter, Alfred Sisley, 1891. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "n-glass",
+  "k": "Current affairs",
+  "when": "2026-12-24",
+  "who": "Technology and privacy",
+  "h": "A court just banned smart glasses from the shops",
+  "b": [
+   "A court in Amsterdam has ordered Meta to stop selling its camera glasses in the Netherlands.",
+   "The judge found it plausible that people are being filmed without noticing, and that the small recording light is not a reliable warning.",
+   "Meta defended its privacy protections and said it will appeal. It had argued that users are responsible for how they film.",
+   "So who should carry the duty: the maker of a tool, or the person holding it? We ask the same about cars, knives and phones.",
+   "Old privacy rules assumed you could see the camera."
+  ],
+  "q": "Would you want to be told every time a camera is pointed at you?",
+  "s": "ABC News (Australia) and TechCrunch, 24 December 2026.",
+  "links": [
+   [
+    "ABC News (Australia)",
+    "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+   ],
+   [
+    "TechCrunch",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+   ]
+  ],
+  "deep": "#301d13",
+  "img": "img/n-glass.jpg",
+  "w": 1572,
+  "h2": 1300,
+  "f": [
+   [
+    0.5,
+    0.35,
+    1
+   ],
+   [
+    0.35,
+    0.25,
+    1.8
+   ],
+   [
+    0.6,
+    0.6,
+    1.8
+   ],
+   [
+    0.8,
+    0.25,
+    1.7
+   ],
+   [
+    0.5,
+    0.35,
+    1.05
+   ]
+  ],
+  "art": "The Fortune-Teller, Georges de La Tour, probably 1630s. The Metropolitan Museum of Art, open access."
+ },
+ {
+  "id": "n-vic",
+  "k": "Politics",
+  "when": "2026-12-15",
+  "who": "Victoria, Australia",
+  "h": "More votes, fewer seats",
+  "b": [
+   "Final results from Victoria’s state election show the Coalition winning 74 of 88 lower house seats. Labor, which had governed, kept three.",
+   "Now look at two smaller parties. One Nation won about 20 per cent of first votes, and the Greens about 15.",
+   "One Nation ended up with two seats. The Greens got nine, and became the opposition.",
+   "Each seat is its own contest. Support spread thinly across a state can lose almost everywhere, while support packed into a few places wins there.",
+   "In the upper house, where each region elects five members, the same two parties won nine seats each."
+  ],
+  "q": "Should seats match votes, or should each place choose its own member?",
+  "s": "ABC News (Australia) final results; vote shares from The Conversation, December 2026.",
+  "links": [
+   [
+    "ABC News: final results",
+    "https://www.abc.net.au/news/elections/vic/2026/results"
+   ],
+   [
+    "ABC News: analysis",
+    "https://www.abc.net.au/news/2026-12-15/victoria-election-final-results-analysis-casey-briggs/107500520"
+   ]
+  ],
+  "deep": "#30291d",
+  "img": "img/n-vic.jpg",
+  "w": 1910,
+  "h2": 1300,
+  "f": [
+   [
+    0.7,
+    0.5,
+    1
+   ],
+   [
+    0.2,
+    0.2,
+    1.5
+   ],
+   [
+    0.15,
+    0.6,
+    1.6
+   ],
+   [
+    0.75,
+    0.65,
+    1.7
+   ],
+   [
+    0.6,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow, Thomas Cole, 1836. The Metropolitan Museum of Art, open access."
+ }
+]
