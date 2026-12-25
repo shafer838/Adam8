@@ -223,13 +223,9 @@ function play(n){
   cur.classList.toggle('held',held);
   if(held||(still.matches&&!sound))return show(n);
   if(!sound||!tts)return tick(n);
-  const me=run,d=byId[cur.dataset.id];
-  show(n);
-  tts.speak(d.b.slice(n).map((t,i)=>({text:n+i?t:d.h+'. '+t,voice:'buttery',id:me+':'+(n+i)})),{language:'en'}).catch(e=>{
-    if(me!=run)return;
-    if(e?.code=='not_granted'){tts=null;sound=false;paint()}
-    if(e?.code!='viewer_stopped')tick(beat);
-  });
+  const me=run,d=byId[cur.dataset.id],len=k=>((d.cue?.[k+1]??(d.cue?.[k]+8))-d.cue?.[k])*1000||span(d.b[k]);
+  show(n,len(n));
+  tts.speak(d,n,k=>{if(me==run)show(k,len(k))}).catch(()=>{if(me==run)tick(beat)}); /* no recording: captions carry on by themselves */
 }
 function enter(c){
   if(c==cur)return;
@@ -275,7 +271,7 @@ feed.addEventListener('click',e=>{
   if(a=='read')read(c.dataset.id);
   if(a=='share')share(byId[c.dataset.id],b);
   if(a=='hold'){held=!held;paint();play(beat)}
-  if(a=='sound'){halt();sound=!sound;held=false;paint();play(beat)}
+  if(a=='sound'){halt();sound=!sound;if(sound)tts.unlock();held=false;paint();play(beat)}
 });
 function pick(t){tab=t;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==t));render()}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick(b.dataset.t);b.scrollIntoView({inline:'center',block:'nearest'})}});
@@ -298,18 +294,25 @@ addEventListener('resize',()=>feed.querySelectorAll('img:not([data-src])').forEa
 feed.innerHTML='<section class="card end"><p>Loading today’s stories…</p></section>';
 fetch('/stories.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDEAS=j;byId=Object.fromEntries(j.map(i=>[i.id,i]));render()}).catch(()=>{feed.innerHTML='<section class="card end"><h2>The stories didn’t load</h2><p>Check your connection, then open Adam8 again.</p></section>'});
 
-/* narration with the device's own voice */
-if('speechSynthesis' in window){
-  const S=speechSynthesis;let onLine=()=>{},stop=null;
-  const best=()=>{const v=S.getVoices().filter(x=>/^en/i.test(x.lang));return v.find(x=>/en.AU/i.test(x.lang)&&/natural|enhanced|premium|google/i.test(x.name))||v.find(x=>/en.(AU|GB)/i.test(x.lang))||v[0]};
-  tts={stop(){stop?.();S.cancel()},onLine(f){onLine=f},speak(lines){this.stop();return new Promise((ok,no)=>{
-    let i=0,live=true;stop=()=>{if(live){live=false;no({code:'viewer_stopped'})}};
-    const next=()=>{if(!live)return;if(i>=lines.length){live=false;return ok()}
-      const l=lines[i++],u=new SpeechSynthesisUtterance(l.text),v=best();if(v)u.voice=v;u.lang=v?.lang||'en-AU';
-      u.onstart=()=>live&&onLine({id:l.id});u.onend=()=>setTimeout(next,250);u.onerror=()=>{if(live){live=false;no({code:'failed'})}};tts._u=u;S.speak(u)};
-    next()})}};
-  tts.onLine(({id})=>{const[r,n]=String(id).split(':').map(Number);if(r==run&&sound)show(n)});paint();
-}
+/* narration: one recording per story (au), with the start second of each caption (cue) */
+const audio=new Audio();audio.preload='auto';
+const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+const clips={};
+const clip=d=>d?.au?clips[d.id]??=fetch('/'+d.au).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(b)).catch(()=>{delete clips[d.id];return null}):Promise.resolve(null);
+let end=null;
+tts={
+  unlock(){audio.src=SILENT;audio.play().catch(()=>{})}, /* phones allow sound only after a tap */
+  stop(){end?.();end=null;audio.pause()},
+  async speak(d,n,onLine){
+    let live=true;end=()=>live=false;
+    const url=await clip(d);clip(byId[cur?.nextElementSibling?.dataset.id]);
+    if(!live)return;if(!url)throw 0;
+    if(audio.src!=url){audio.src=url;await new Promise((ok,no)=>{audio.onloadedmetadata=ok;audio.onerror=no;audio.load()});if(!live)return}
+    audio.currentTime=d.cue[n];let last=n;
+    audio.ontimeupdate=()=>{if(!live)return;let k=last;while(k<d.cue.length-1&&audio.currentTime>=d.cue[k+1]-.15)k++;if(k!=last)onLine(last=k)};
+    await audio.play();
+  }};
+paint();
 
 /* ---------- install guide ---------- */
 const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),android=/Android/.test(ua);

@@ -44,7 +44,15 @@
     1.05
    ]
   ],
-  "art": "Adam and Eve, Albrecht Dürer, 1504. The Metropolitan Museum of Art, open access."
+  "art": "Adam and Eve, Albrecht Dürer, 1504. The Metropolitan Museum of Art, open access.",
+  "au": "voice/adam.mp3",
+  "cue": [
+   0,
+   8.98,
+   13.31,
+   21.38,
+   26.76
+  ]
  },
  {
   "id": "cave",
@@ -91,7 +99,15 @@
     1.25
    ]
   ],
-  "art": "The Penitent Magdalen, Georges de La Tour, ca. 1640. The Metropolitan Museum of Art, open access."
+  "art": "The Penitent Magdalen, Georges de La Tour, ca. 1640. The Metropolitan Museum of Art, open access.",
+  "au": "voice/cave.mp3",
+  "cue": [
+   0,
+   9.04,
+   13.65,
+   18.95,
+   22.98
+  ]
  },
  {
   "id": "erat",
@@ -138,7 +154,15 @@
     1.2
    ]
   ],
-  "art": "View on the Nile near Cairo, Thomas Seddon, ca. 1855. The Metropolitan Museum of Art, open access."
+  "art": "View on the Nile near Cairo, Thomas Seddon, ca. 1855. The Metropolitan Museum of Art, open access.",
+  "au": "voice/erat.mp3",
+  "cue": [
+   0,
+   8.25,
+   14.46,
+   20.93,
+   29.32
+  ]
  },
  {
   "id": "epic",
@@ -185,7 +209,15 @@
     1.1
    ]
   ],
-  "art": "The Gulf Stream, Winslow Homer, 1899; reworked by 1906. The Metropolitan Museum of Art, open access."
+  "art": "The Gulf Stream, Winslow Homer, 1899; reworked by 1906. The Metropolitan Museum of Art, open access.",
+  "au": "voice/epic.mp3",
+  "cue": [
+   0,
+   8.49,
+   13.57,
+   20.25,
+   23.71
+  ]
  },
  {
   "id": "siren",
@@ -232,7 +264,15 @@
     1.1
    ]
   ],
-  "art": "Fire at sea, Clarkson Stanfield, 1820–46. The Metropolitan Museum of Art, open access."
+  "art": "Fire at sea, Clarkson Stanfield, 1820–46. The Metropolitan Museum of Art, open access.",
+  "au": "voice/siren.mp3",
+  "cue": [
+   0,
+   6.55,
+   11.29,
+   16.75,
+   20.68
+  ]
  },
  {
   "id": "shark",
@@ -279,7 +319,15 @@
     1.05
    ]
   ],
-  "art": "Watson and the Shark, John Singleton Copley, ca. 1778. The Metropolitan Museum of Art, open access."
+  "art": "Watson and the Shark, John Singleton Copley, ca. 1778. The Metropolitan Museum of Art, open access.",
+  "au": "voice/shark.mp3",
+  "cue": [
+   0,
+   6.97,
+   14.36,
+   19.76,
+   25.73
+  ]
  },
  {
   "id": "mill",
@@ -326,7 +374,15 @@
     1.1
    ]
   ],
-  "art": "Saint Catherine Disputing and Two Donors, Cenni di Francesco di Ser Cenni, possibly ca. 1380. The Metropolitan Museum of Art, open access."
+  "art": "Saint Catherine Disputing and Two Donors, Cenni di Francesco di Ser Cenni, possibly ca. 1380. The Metropolitan Museum of Art, open access.",
+  "au": "voice/mill.mp3",
+  "cue": [
+   0,
+   5.59,
+   9.49,
+   15.58,
+   21.89
+  ]
  },
  {
   "id": "harr",
@@ -373,7 +429,15 @@
     1.05
    ]
   ],
-  "art": "A Storm off the Normandy Coast, Eugène Isabey, probably 1850s. The Metropolitan Museum of Art, open access."
+  "art": "A Storm off the Normandy Coast, Eugène Isabey, probably 1850s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/harr.mp3",
+  "cue": [
+   0,
+   9.88,
+   15.89,
+   23.28,
+   33.37
+  ]
  },
  {
   "id": "quix",
@@ -420,7 +484,15 @@
     1.3
    ]
   ],
-  "art": "Don Quixote and the Dead Mule, Honoré Daumier, after 1864. The Metropolitan Museum of Art, open access."
+  "art": "Don Quixote and the Dead Mule, Honoré Daumier, after 1864. The Metropolitan Museum of Art, open access.",
+  "au": "voice/quix.mp3",
+  "cue": [
+   0,
+   7.57,
+   13.63,
+   16.94,
+   22.64
+  ]
  },
  {
   "id": "suny",
@@ -467,7 +539,15 @@
     1.4
    ]
   ],
-  "art": "Twilight in the Wilderness, Frederic Edwin Church, 1860. Cleveland Museum of Art, open access."
+  "art": "Twilight in the Wilderness, Frederic Edwin Church, 1860. Cleveland Museum of Art, open access.",
+  "au": "voice/suny.mp3",
+  "cue": [
+   0,
+   7.27,
+   13.29,
+   19.57,
+   26.35
+  ]
  },
  {
   "id": "socr",
@@ -514,7 +594,15 @@
     1.25
    ]
   ],
-  "art": "The Death of Socrates, Jacques Louis David, 1787. The Metropolitan Museum of Art, open access."
+  "art": "The Death of Socrates, Jacques Louis David, 1787. The Metropolitan Museum of Art, open access.",
+  "au": "voice/socr.mp3",
+  "cue": [
+   0,
+   8.92,
+   13.85,
+   18.67,
+   24.41
+  ]
  },
  {
   "id": "magn",
@@ -561,7 +649,15 @@
     1.2
    ]
   ],
-  "art": "Salisbury Cathedral from the Bishop's Grounds, John Constable, ca. 1825. The Metropolitan Museum of Art, open access."
+  "art": "Salisbury Cathedral from the Bishop's Grounds, John Constable, ca. 1825. The Metropolitan Museum of Art, open access.",
+  "au": "voice/magn.mp3",
+  "cue": [
+   0,
+   11.05,
+   15.98,
+   20.36,
+   27.53
+  ]
  },
  {
   "id": "fran",
@@ -608,7 +704,15 @@
     1.1
    ]
   ],
-  "art": "Two Men Contemplating the Moon, Caspar David Friedrich, ca. 1825–30. The Metropolitan Museum of Art, open access."
+  "art": "Two Men Contemplating the Moon, Caspar David Friedrich, ca. 1825–30. The Metropolitan Museum of Art, open access.",
+  "au": "voice/fran.mp3",
+  "cue": [
+   0,
+   11.01,
+   14.46,
+   20.01,
+   27.12
+  ]
  },
  {
   "id": "rice",
@@ -655,7 +759,15 @@
     1.2
    ]
   ],
-  "art": "The Chess Players, Thomas Eakins, 1876. The Metropolitan Museum of Art, open access."
+  "art": "The Chess Players, Thomas Eakins, 1876. The Metropolitan Museum of Art, open access.",
+  "au": "voice/rice.mp3",
+  "cue": [
+   0,
+   8.28,
+   13.93,
+   19.99,
+   25.97
+  ]
  },
  {
   "id": "smith",
@@ -702,7 +814,15 @@
     1.05
    ]
   ],
-  "art": "House Raising, William P. Chappel, 1870s. The Metropolitan Museum of Art, open access."
+  "art": "House Raising, William P. Chappel, 1870s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/smith.mp3",
+  "cue": [
+   0,
+   9.17,
+   16.3,
+   21.14,
+   26.69
+  ]
  },
  {
   "id": "gute",
@@ -749,7 +869,15 @@
     1.1
    ]
   ],
-  "art": "Page from a Gutenberg Bible, Johann Gutenberg, c. 1450–1455. Cleveland Museum of Art, open access."
+  "art": "Page from a Gutenberg Bible, Johann Gutenberg, c. 1450–1455. Cleveland Museum of Art, open access.",
+  "au": "voice/gute.mp3",
+  "cue": [
+   0,
+   9.58,
+   15.21,
+   24.88,
+   30.92
+  ]
  },
  {
   "id": "cleo",
@@ -796,7 +924,15 @@
     1.1
    ]
   ],
-  "art": "The Meeting of Antony and Cleopatra, Giovanni Battista Tiepolo, ca. 1745–47. The Metropolitan Museum of Art, open access."
+  "art": "The Meeting of Antony and Cleopatra, Giovanni Battista Tiepolo, ca. 1745–47. The Metropolitan Museum of Art, open access.",
+  "au": "voice/cleo.mp3",
+  "cue": [
+   0,
+   7.93,
+   15.55,
+   22.42,
+   27.87
+  ]
  },
  {
   "id": "marc",
@@ -843,7 +979,15 @@
     1.1
    ]
   ],
-  "art": "Ancient Rome, Giovanni Paolo Panini, 1757. The Metropolitan Museum of Art, open access."
+  "art": "Ancient Rome, Giovanni Paolo Panini, 1757. The Metropolitan Museum of Art, open access.",
+  "au": "voice/marc.mp3",
+  "cue": [
+   0,
+   8.36,
+   14.21,
+   21.96,
+   28.0
+  ]
  },
  {
   "id": "octo",
@@ -890,7 +1034,15 @@
     1
    ]
   ],
-  "art": "Terracotta stirrup jar with octopus, ca. 1200–1100 BCE. The Metropolitan Museum of Art, open access."
+  "art": "Terracotta stirrup jar with octopus, ca. 1200–1100 BCE. The Metropolitan Museum of Art, open access.",
+  "au": "voice/octo.mp3",
+  "cue": [
+   0,
+   8.4,
+   13.23,
+   19.76,
+   24.16
+  ]
  },
  {
   "id": "rose",
@@ -937,7 +1089,15 @@
     1.1
    ]
   ],
-  "art": "The Temple at Dendur, Nubia, David Roberts, 1848. The Metropolitan Museum of Art, open access."
+  "art": "The Temple at Dendur, Nubia, David Roberts, 1848. The Metropolitan Museum of Art, open access.",
+  "au": "voice/rose.mp3",
+  "cue": [
+   0,
+   9.09,
+   17.54,
+   25.84,
+   34.61
+  ]
  },
  {
   "id": "rask",
@@ -984,7 +1144,15 @@
     1.3
    ]
   ],
-  "art": "The Third-Class Carriage, Honoré Daumier, 1864. The Metropolitan Museum of Art, open access."
+  "art": "The Third-Class Carriage, Honoré Daumier, 1864. The Metropolitan Museum of Art, open access.",
+  "au": "voice/rask.mp3",
+  "cue": [
+   0,
+   8.68,
+   14.87,
+   20.8,
+   25.9
+  ]
  },
  {
   "id": "n-un",
@@ -1042,7 +1210,15 @@
     1.1
    ]
   ],
-  "art": "Peaceable Kingdom, Edward Hicks, ca. 1830–32. The Metropolitan Museum of Art, open access."
+  "art": "Peaceable Kingdom, Edward Hicks, ca. 1830–32. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-un.mp3",
+  "cue": [
+   0,
+   11.54,
+   17.15,
+   23.49,
+   30.11
+  ]
  },
  {
   "id": "n-super",
@@ -1096,7 +1272,15 @@
     1.1
    ]
   ],
-  "art": "An Arctic Summer: Boring Through the Pack in Melville Bay, William Bradford, 1871. The Metropolitan Museum of Art, open access."
+  "art": "An Arctic Summer: Boring Through the Pack in Melville Bay, William Bradford, 1871. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-super.mp3",
+  "cue": [
+   0,
+   11.11,
+   18.65,
+   24.88,
+   29.77
+  ]
  },
  {
   "id": "n-ukr",
@@ -1154,7 +1338,15 @@
     1.1
    ]
   ],
-  "art": "Rue Eugène Moussoir at Moret: Winter, Alfred Sisley, 1891. The Metropolitan Museum of Art, open access."
+  "art": "Rue Eugène Moussoir at Moret: Winter, Alfred Sisley, 1891. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-ukr.mp3",
+  "cue": [
+   0,
+   10.86,
+   15.92,
+   25.39,
+   34.69
+  ]
  },
  {
   "id": "n-glass",
@@ -1212,7 +1404,15 @@
     1.05
    ]
   ],
-  "art": "The Fortune-Teller, Georges de La Tour, probably 1630s. The Metropolitan Museum of Art, open access."
+  "art": "The Fortune-Teller, Georges de La Tour, probably 1630s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-glass.mp3",
+  "cue": [
+   0,
+   8.79,
+   16.41,
+   23.75,
+   31.2
+  ]
  },
  {
   "id": "n-vic",
@@ -1270,6 +1470,14 @@
     1.05
    ]
   ],
-  "art": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow, Thomas Cole, 1836. The Metropolitan Museum of Art, open access."
+  "art": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow, Thomas Cole, 1836. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-vic.mp3",
+  "cue": [
+   0,
+   11.43,
+   18.52,
+   23.92,
+   32.73
+  ]
  }
 ]

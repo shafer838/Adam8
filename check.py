@@ -14,6 +14,7 @@ for x in S:
     need(all(len(c)<=230 for c in x.get('b',[])),'caption too long'); need(len(x.get('h',''))<=75,'headline too long')
     need(re.fullmatch(r'#[0-9a-f]{6}',x.get('deep','')),'bad colour'); need(isinstance(x.get('w'),int) and isinstance(x.get('h2'),int),'missing picture size')
     need(os.path.exists('public/'+x.get('img','')),'picture missing')
+    if x.get('au'): need(os.path.exists('public/'+x['au']) and len(x.get('cue',[]))==5 and x['cue']==sorted(x['cue']),'narration incomplete')
     if 'when' in x:
         d=datetime.date.fromisoformat(x['when']); need(d<=datetime.date.today()+datetime.timedelta(days=1),'date in future')
         need(x.get('links') and all(l[1].startswith('https://') for l in x['links']),'news needs source links')
