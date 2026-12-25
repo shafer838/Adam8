@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Adam8: one idea per swipe</title>
-<meta name="description" content="One idea per swipe. News, politics, science, philosophy, great books and history, told in under a minute.">
+<meta name="description" content="Bite-size learning, refreshed daily. 5 new bites in each topic, every day: news, politics, science, philosophy, great books and history.">
 <link rel="canonical" href="https://adam8.app/">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
@@ -11,10 +11,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#15101c">
 <meta property="og:title" content="Adam8: one idea per swipe">
-<meta property="og:description" content="One idea per swipe. News, politics, science, philosophy, great books and history, told in under a minute.">
+<meta property="og:description" content="Bite-size learning, refreshed daily. 5 new bites in each topic, every day: news, politics, science, philosophy, great books and history.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://adam8.app/">
-<meta property="og:image" content="https://adam8.app/icons/share.png">
+<meta property="og:image" content="https://adam8.app/icons/share.png?2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap">
@@ -79,7 +79,7 @@ nav button[aria-pressed=true]{color:#fff;box-shadow:inset 0 -3px var(--red)}
 .big{background:var(--red);color:#fff;font-weight:700;border-radius:24px;padding:0 24px}
 @media(max-height:640px){.txt h2{font-size:28px}.caps p{font-size:16px}.rail{gap:2px}}
 </style>
-<div id="invite" hidden role="region" aria-label="Get the app"><img src="/icons/icon-192.png" alt=""><b>Enjoying Adam8?</b><span>Put it on your home screen. It takes about ten seconds.</span><div><button id="invno">Not now</button><button id="invyes">Show me how</button></div></div>
+<div id="invite" hidden role="region" aria-label="Get the app"><img src="/icons/icon-192.png" alt=""><b>5 new bites in each topic, every day</b><span>Put Adam8 on your home screen so you don’t miss them.</span><div><button id="invno">Not now</button><button id="invyes">Show me how</button></div></div>
 <main id="feed" tabindex="0" aria-label="Idea feed"></main>
 </div>
 
@@ -123,7 +123,7 @@ dialog button#oneclick{background:var(--red);font-size:18px;min-height:54px;bord
 </style>
 <dialog id="install" aria-labelledby="ins-title"><div>
 <div class="top"><img src="/icons/icon-192.png" alt=""><h2 id="ins-title" tabindex="-1" autofocus style="outline:0">Put Adam8 on your home screen</h2></div>
-<p>It opens full screen, like any other app. It’s free, and there’s nothing to download from an app store.</p>
+<p>You’ll get 5 new bites in each topic, every day. It’s free, and there’s nothing to download from an app store.</p>
 <p id="inapp" hidden>You’re inside another app’s browser. Open <b>adam8.app</b> in Safari or Chrome first, then follow these steps.</p>
 <button id="oneclick" hidden>Install Adam8</button>
 <div id="manual"><div id="os"></div><ol id="steps"></ol></div>
@@ -133,7 +133,7 @@ dialog button#oneclick{background:var(--red);font-size:18px;min-height:54px;bord
 <p><b>Say it out loud: Adam ate.</b></p>
 <p>In the Book of Genesis, Adam is the first man. He and Eve live in a garden where one tree is off limits: the tree of the knowledge of good and evil. They eat from it, and their eyes are opened.</p>
 <p>People have argued about that bite ever since. We like to think of it as the moment people started wanting to know things. That’s why our 8 is a fruit with a bite taken out.</p>
-<p>Adam8 gives you one idea per swipe, from the news, politics, science, philosophy, great books and history. Every story lists its source. One bite at a time.</p>
+<p><b>Fresh every day: 5 new bites in each topic.</b> News, politics, science, philosophy, great books and history. Each one takes under a minute, and every story lists its source.</p>
 <button id="abclose">Take a bite</button></div></dialog>
 <script>
 {
@@ -154,11 +154,13 @@ const TABS=['For you','News','Politics','Science','Philosophy','Great books','Hi
 $('tabs').innerHTML=TABS.map(t=>`<button data-t="${t}" aria-pressed="${t==tab}">${t}</button>`).join('');
 const DAY=864e5,at=d=>{const[y,m,n]=d.split('-').map(Number);return new Date(y,m-1,n)};
 const age=d=>d.when?Math.floor((Date.now()-at(d.when))/DAY):1e9;
+const stamp=d=>d.when||d.added||'';
+const isNew=d=>!d.when&&d.added&&(Date.now()-at(d.added))/DAY<1;
 const day=d=>age(d)<1?'Today':age(d)<2?'Yesterday':at(d.when).toLocaleDateString('en-AU',{day:'numeric',month:'long'});
 const card=d=>`<section class="card" data-id="${esc(d.id)}" style="--deep:${/^#[0-9a-f]{6}$/i.test(d.deep)?d.deep:'#1c1712'}" aria-label="${esc(d.h)}">
 <div class="stage"><img alt="" width="${+d.w}" height="${+d.h2}" data-src="${esc(d.img)}"></div><div class="shade"></div>
 <div class="tap"><button data-a="back" aria-label="Previous line"></button><button data-a="fwd" aria-label="Next line"></button></div>
-<div class="txt"><p class="who">${d.when?esc(day(d))+' · ':''}${esc(d.who)}</p><h2>${esc(d.h)}</h2><div class="seg">${d.b.map(()=>'<i></i>').join('')}</div><div class="caps">${d.b.map(x=>`<p>${esc(x)}</p>`).join('')}</div></div>
+<div class="txt"><p class="who">${d.when?esc(day(d))+' · ':isNew(d)?'New today · ':''}${esc(d.who)}</p><h2>${esc(d.h)}</h2><div class="seg">${d.b.map(()=>'<i></i>').join('')}</div><div class="caps">${d.b.map(x=>`<p>${esc(x)}</p>`).join('')}</div></div>
 <div class="rail"><button data-a="save" aria-pressed="${saved.includes(d.id)}">${ico('save')}<span>${saved.includes(d.id)?'Saved':'Save'}</span></button><button data-a="read">${ico('read')}<span>Read</span></button><button data-a="share">${ico('share')}<span>Share</span></button><button data-a="sound" ${tts?'':'hidden'}></button><button data-a="hold"></button></div></section>`;
 /* the camera: each caption has a focus point [x, y, zoom] on the painting */
 const PATH=[[.5,.45,1],[.3,.4,1.35],[.7,.4,1.4],[.5,.6,1.5],[.5,.45,1.08]];
@@ -172,13 +174,13 @@ function shot(c,n,ms){
 function load(c){const im=c?.querySelector?.('img[data-src]');if(!im)return;im.onload=()=>im.classList.add('ok');im.src=im.dataset.src;im.removeAttribute('data-src');shot(c,0,0)}
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 function order(){
-  const newest=(a,b)=>age(a)-age(b);
+  const newest=(a,b)=>stamp(b).localeCompare(stamp(a));
   if(tab=='Saved')return saved.map(i=>byId[i]).filter(Boolean).reverse();
   if(tab=='News')return IDEAS.filter(d=>d.when).sort(newest);
   if(tab!='For you')return IDEAS.filter(d=>d.k==tab).sort(newest);
   /* newest unseen news alternates with timeless ideas; stories already seen come last */
   const un=d=>!seen.includes(d.id),news=IDEAS.filter(d=>age(d)<21).sort(newest),old=IDEAS.filter(d=>!d.when);
-  const a=news.filter(un),b=seen.length?shuffle(old.filter(un)):old.filter(un),out=[];
+  const a=news.filter(un),b=(seen.length?shuffle(old.filter(un)):old.filter(un)).sort(newest),out=[];
   const first=b.findIndex(d=>d.id=='adam');if(first>0)b.unshift(...b.splice(first,1)); /* new visitors meet the name first */
   while(a.length||b.length){if(b.length)out.push(b.shift());if(a.length)out.push(a.shift())}
   return[...out,...shuffle([...news,...old].filter(d=>!un(d)))];
@@ -188,7 +190,7 @@ function render(){
   halt();cur=null;
   let list=order();
   if(byId[want]){list=[byId[want],...list.filter(d=>d.id!=want)];want=''}
-  const end=tab=='Saved'&&!list.length?['Nothing saved yet','Tap Save on an idea and it will wait for you here.','Find an idea']:['You’re all caught up','Adam ate from the tree of knowledge. Now it’s your turn. New stories arrive each morning. Until then, go and do something with one of these.','Start again'];
+  const end=tab=='Saved'&&!list.length?['Nothing saved yet','Tap Save on an idea and it will wait for you here.','Find an idea']:['You’re all caught up','Adam ate from the tree of knowledge. Now it’s your turn. Come back tomorrow for 5 new bites in each topic. Until then, go and do something with one of these.','Start again'];
   feed.innerHTML=list.map(card).join('')+`<section class="card end"><svg viewBox="10 4 80 136" aria-hidden="true"><use href="#mark"/></svg><h2>${end[0]}</h2><p>${end[1]}</p><button class="big" data-a="again">${end[2]}</button></section>`;
   feed.scrollTop=0;
   feed.querySelectorAll('.card').forEach(c=>watch.observe(c));
