@@ -1,5 +1,327 @@
 [
  {
+  "id": "happy-fish",
+  "k": "Philosophy",
+  "added": "2026-12-26",
+  "who": "Zhuangzi",
+  "h": "How do you know the fish are happy?",
+  "b": [
+   "Two friends stroll across a river bridge in ancient China. One, a Daoist thinker, watches the fish dart about and says: that is what makes fish happy.",
+   "His friend, a sharp debater, pounces. You are not a fish. How could you know what makes fish happy?",
+   "The first man replies: you are not me. So how do you know that I don’t know?",
+   "The debater thinks he has won: exactly, nobody can know another mind. But the other says he knew it simply by standing there, on the bridge.",
+   "We can’t prove what others feel. Yet we read joy and pain every day, by being there and paying attention."
+  ],
+  "q": "When did you last feel sure you knew what someone else was feeling?",
+  "s": "The Zhuangzi, translated by David K. Jordan, University of California San Diego; The Metropolitan Museum of Art.",
+  "links": [
+   [
+    "Zhuangzi, The Joy of Fish (UC San Diego)",
+    "https://pages.ucsd.edu/~dkjordan/chin/LaoJuang/JoyOfFish.html"
+   ],
+   [
+    "The Met: The Pleasures of Fishes",
+    "https://www.metmuseum.org/art/collection/search/40393"
+   ]
+  ],
+  "w": 2041,
+  "h2": 1100,
+  "deep": "#302720",
+  "img": "img/happy-fish.jpg",
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.6,
+    0.35,
+    1.6
+   ],
+   [
+    0.93,
+    0.55,
+    1.5
+   ],
+   [
+    0.45,
+    0.7,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Pleasures of Fishes (detail), Zhou Dongqing, 1291. The Metropolitan Museum of Art, open access.",
+  "au": "voice/happy-fish.mp3",
+  "cue": [
+   0,
+   11.22,
+   17.13,
+   21.61,
+   29.94
+  ]
+ },
+ {
+  "id": "eight-gifts",
+  "k": "Philosophy",
+  "added": "2026-12-26",
+  "who": "Maimonides, the Rambam",
+  "h": "The best gift is one that ends the need for gifts",
+  "b": [
+   "The medieval Jewish thinker known as the Rambam ranked charity like a ladder, with eight rungs. The size of the gift is not what sorts them.",
+   "On the bottom rung, you give, but grudgingly. One step up, you give less than you should, but with a kind face.",
+   "Higher up, you give before you are asked. Higher still, giver and receiver never learn each other’s names, so nobody is shamed.",
+   "The top rung may not look like charity at all: a loan, a partnership or a job, so the person no longer has to ask.",
+   "The highest kindness is not making someone grateful. It is helping them stand on their own feet."
+  ],
+  "q": "Who once helped you in a way that meant you didn’t need help again?",
+  "s": "Maimonides, Mishneh Torah, Gifts to the Poor 10:7 to 14, on Sefaria; My Jewish Learning.",
+  "links": [
+   [
+    "Maimonides’ eight levels (Sefaria)",
+    "https://voices.sefaria.org/sheets/53040"
+   ],
+   [
+    "My Jewish Learning",
+    "https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/"
+   ]
+  ],
+  "w": 1150,
+  "h2": 1692,
+  "deep": "#30291c",
+  "img": "img/eight-gifts.jpg",
+  "f": [
+   [
+    0.5,
+    0.35,
+    1
+   ],
+   [
+    0.42,
+    0.2,
+    1.6
+   ],
+   [
+    0.8,
+    0.36,
+    1.6
+   ],
+   [
+    0.8,
+    0.54,
+    1.5
+   ],
+   [
+    0.5,
+    0.4,
+    1
+   ]
+  ],
+  "art": "The Tired Gleaner, Jules Breton, 1880. Cleveland Museum of Art, open access.",
+  "au": "voice/eight-gifts.mp3",
+  "cue": [
+   0,
+   11.48,
+   17.56,
+   24.64,
+   31.81
+  ]
+ },
+ {
+  "id": "floating-man",
+  "k": "Philosophy",
+  "added": "2026-12-26",
+  "who": "Avicenna (Ibn Sina)",
+  "h": "If you could feel nothing, would you still be you?",
+  "b": [
+   "The medieval Persian philosopher Ibn Sina asks you to imagine being created in an instant, fully grown, floating in empty air.",
+   "You can’t see. Nothing touches you. Even your arms and legs are spread apart, so you can’t feel your own body.",
+   "Would you know anything at all? Ibn Sina says yes: you would still know that you exist.",
+   "He took this as a pointer that the soul is not the body. Critics reply that how things seem to us may not show what they are.",
+   "Take away every sight, sound and touch, and something still seems to be there. Working out what it is remains an open question."
+  ],
+  "q": "What is left of you when everything around you goes quiet?",
+  "s": "Peter Adamson and Fedor Benevich, The Thought Experimental Method, Journal of the American Philosophical Association, 2018.",
+  "links": [
+   [
+    "Adamson and Benevich (LMU Munich)",
+    "https://epub.ub.uni-muenchen.de/66014/1/66014.pdf"
+   ],
+   [
+    "Cambridge University Press",
+    "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/thought-experimental-method-avicennas-flying-man-argument/19FFB52F1C61C24FCAA3CE4BEBFCDBC4"
+   ]
+  ],
+  "w": 1239,
+  "h2": 1100,
+  "deep": "#302e29",
+  "img": "img/floating-man.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.52,
+    0.28,
+    1.6
+   ],
+   [
+    0.42,
+    0.5,
+    1.5
+   ],
+   [
+    0.45,
+    0.85,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Cloud Study (Early Evening), Simon Denis, ca. 1786–1806. The Metropolitan Museum of Art, open access.",
+  "au": "voice/floating-man.mp3",
+  "cue": [
+   0,
+   11.05,
+   17.6,
+   22.55,
+   29.77
+  ]
+ },
+ {
+  "id": "princess-question",
+  "k": "Philosophy",
+  "added": "2026-12-26",
+  "who": "Elisabeth of Bohemia and René Descartes, 1643",
+  "h": "A princess asked the question he couldn’t answer",
+  "b": [
+   "One of the most famous philosophers in Europe taught that mind and body are different things. The mind takes up no space. The body is pure matter.",
+   "In 1643 Princess Elisabeth of Bohemia, aged 24, wrote to him with a question. How can a mind that isn’t physical make a body move?",
+   "He offered a comparison with the way weight pulls things down. She pointed out that he himself had rejected that idea of weight.",
+   "They kept writing until he died in 1650. He dedicated one book to her and wrote another, on the emotions, at her request.",
+   "Her question is still argued over today. One good question can outlast a whole system of answers."
+  ],
+  "q": "Whose ideas do you admire so much that you’ve stopped questioning them?",
+  "s": "Stanford Encyclopedia of Philosophy, Elisabeth, Princess of Bohemia, by Lisa Shapiro.",
+  "links": [
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/archives/win2020/entries/elisabeth-bohemia/"
+   ]
+  ],
+  "w": 1150,
+  "h2": 1422,
+  "deep": "#302922",
+  "img": "img/princess-question.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.58,
+    0.52,
+    1.7
+   ],
+   [
+    0.3,
+    0.42,
+    1.6
+   ],
+   [
+    0.65,
+    0.7,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Curiosity, Gerard ter Borch the Younger, ca. 1660–62. The Metropolitan Museum of Art, open access.",
+  "au": "voice/princess-question.mp3",
+  "cue": [
+   0,
+   11.69,
+   21.18,
+   28.68,
+   36.59
+  ]
+ },
+ {
+  "id": "grindstone-wisdom",
+  "k": "Philosophy",
+  "added": "2026-12-26",
+  "who": "The Teaching of Ptahhotep, ancient Egypt",
+  "h": "Look for wisdom at the grindstone",
+  "b": [
+   "One of the oldest books of advice we have is Egyptian. It is presented as the wisdom of Ptahhotep, the king’s highest official.",
+   "He is growing old and wants to train his son to replace him. You might expect lessons in power.",
+   "Instead he begins with humility. Don’t be proud of what you know. Talk with the ignorant as well as with the wise.",
+   "No artist ever reaches perfection, he says. And fine words are rarer than precious green stone, yet women grinding grain may have them.",
+   "Good sense does not follow rank. If you only listen upwards, you will miss most of it."
+  ],
+  "q": "Who do you rarely ask for advice, and what might they know?",
+  "s": "The Teaching of Ptahhotep, Digital Egypt, University College London.",
+  "links": [
+   [
+    "Digital Egypt, University College London",
+    "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/ptahhotep.html"
+   ]
+  ],
+  "w": 2439,
+  "h2": 1020,
+  "deep": "#30271f",
+  "img": "img/grindstone-wisdom.jpg",
+  "f": [
+   [
+    0.35,
+    0.3,
+    1
+   ],
+   [
+    0.24,
+    0.75,
+    1.5
+   ],
+   [
+    0.68,
+    0.75,
+    1.6
+   ],
+   [
+    0.75,
+    0.25,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Harvest Scenes, Tomb of Menna, copy by Charles K. Wilkinson; original ca. 1396–1347 BCE. The Metropolitan Museum of Art, open access.",
+  "au": "voice/grindstone-wisdom.mp3",
+  "cue": [
+   0,
+   10.17,
+   16.11,
+   22.92,
+   31.3
+  ]
+ },
+ {
   "id": "adam",
   "k": "Philosophy",
   "who": "Genesis",
