@@ -1,5 +1,325 @@
 [
  {
+  "id": "n-1226-baboons",
+  "k": "Science",
+  "when": "2026-12-24",
+  "added": "2026-12-26",
+  "who": "Animal minds",
+  "h": "Two baboons kept choosing the harder puzzle",
+  "b": [
+   "Researchers in France let 22 baboons choose their own puzzles on a touchscreen.",
+   "Some puzzles were easy and some were hard. Most of the baboons picked the easiest one about two times in three.",
+   "But two of them, named Mako and Lome, preferred harder puzzles, even though easier ones were there for the taking.",
+   "That fits the idea that learning can feel rewarding in itself. The team is careful to say it is not proof. It was only two animals.",
+   "If they are right, curiosity is not just a human habit. Sometimes the harder thing is simply the more interesting thing."
+  ],
+  "q": "What do you do the hard way because you enjoy it?",
+  "s": "PLOS ONE, 9 December 2026, reported by ScienceDaily, 24 December 2026, and Neuroscience News, 9 December 2026.",
+  "links": [
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+   ],
+   [
+    "Neuroscience News",
+    "https://neurosciencenews.com/baboon-learning-enjoyment-neuroscience-32470/"
+   ]
+  ],
+  "deep": "#302923",
+  "img": "img/n-1226-baboons.jpg",
+  "w": 1150,
+  "h2": 1495,
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.25,
+    0.38,
+    1.8
+   ],
+   [
+    0.6,
+    0.2,
+    1.7
+   ],
+   [
+    0.45,
+    0.62,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Monkey Hanging from Grapevines, Kawanabe Kyōsai, ca. 1887. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1226-baboons.mp3",
+  "cue": [
+   0,
+   7.93,
+   14.53,
+   21.06,
+   29.04
+  ]
+ },
+ {
+  "id": "n-1226-trackway",
+  "k": "Science",
+  "when": "2026-12-23",
+  "added": "2026-12-26",
+  "who": "Dinosaurs",
+  "h": "Was it limping? Look at the whole trail",
+  "b": [
+   "About 110 million years ago, a meat-eating dinosaur walked across what is now Texas. Its trail of footprints runs for 158 metres.",
+   "A University of Queensland scientist has measured it step by step without visiting. He used detailed public maps of the site.",
+   "Along one stretch of 26 metres, left and right steps differ by about 11 centimetres. Seen alone, that could look like a limp.",
+   "Look at the longer trail and the pattern is not there. The animal was walking, not running, with no clear sign of a lasting limp.",
+   "A small sample can tell a confident story that the full record doesn’t support. Before you judge, look at more of the trail."
+  ],
+  "q": "Who have you judged from a very short stretch of the trail?",
+  "s": "Geosciences, December 2026, reported by Sci.News, 15 December 2026, and SciTechDaily, 23 December 2026.",
+  "links": [
+   [
+    "SciTechDaily",
+    "https://scitechdaily.com/dinosaurs-519-foot-trail-reveals-secrets-hidden-for-110-million-years/"
+   ],
+   [
+    "Sci.News",
+    "https://www.sci.news/paleontology/lone-ranger-trackway-15266.html"
+   ]
+  ],
+  "deep": "#1f2c30",
+  "img": "img/n-1226-trackway.jpg",
+  "w": 1490,
+  "h2": 1100,
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.55,
+    1.8
+   ],
+   [
+    0.35,
+    0.6,
+    1.6
+   ],
+   [
+    0.75,
+    0.45,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Low Tide at Pourville, near Dieppe, 1882, Claude Monet, 1882. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1226-trackway.mp3",
+  "cue": [
+   0,
+   12.61,
+   20.44,
+   28.8,
+   36.21
+  ]
+ },
+ {
+  "id": "doppler-trumpets",
+  "k": "Science",
+  "added": "2026-12-26",
+  "who": "Christophorus Buys Ballot",
+  "h": "He tested a law of physics with trumpets on a train",
+  "b": [
+   "In 1845 a Dutch scientist put trumpet players on an open railway car and asked them to hold one steady note.",
+   "The first try, in February, was ruined by hail and snow. In June they tried again, near the city of Utrecht.",
+   "People beside the track heard the note half a tone too high as the train came, and half a tone too low as it left.",
+   "The players never changed the note. Movement bunches sound waves up in front and stretches them out behind. It is called the Doppler effect.",
+   "He had shown it was true for sound, yet he would not accept it for light. You can run the right test and still resist where it points."
+  ],
+  "q": "Have you ever proved something to yourself and still not believed it?",
+  "s": "David D. Nolte, “The fall and rise of the Doppler effect”, Physics Today, March 2020.",
+  "links": [
+   [
+    "Physics Today",
+    "https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect"
+   ]
+  ],
+  "deep": "#302512",
+  "img": "img/doppler-trumpets.jpg",
+  "w": 1150,
+  "h2": 1801,
+  "f": [
+   [
+    0.4,
+    0.6,
+    1.1
+   ],
+   [
+    0.25,
+    0.42,
+    1.8
+   ],
+   [
+    0.45,
+    0.68,
+    1.7
+   ],
+   [
+    0.78,
+    0.62,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Street Scene in Seville, Thomas Eakins, 1870. The Metropolitan Museum of Art, open access.",
+  "au": "voice/doppler-trumpets.mp3",
+  "cue": [
+   0,
+   11.18,
+   17.88,
+   24.58,
+   33.03
+  ]
+ },
+ {
+  "id": "dark-night",
+  "k": "Science",
+  "added": "2026-12-26",
+  "who": "Olbers’ paradox",
+  "h": "Why is the night sky dark?",
+  "b": [
+   "Why is the night sky dark? It sounds like a child’s question, but it is a serious puzzle in astronomy.",
+   "If space went on forever, filled with stars that had always shone, every line of sight would end on a star. The whole sky would blaze.",
+   "Distance doesn’t solve it. Faraway stars look fainter, but there are more of them, and the two effects cancel out.",
+   "The answer is time. The universe is not infinitely old, so light from the most distant stars has not had time to reach us.",
+   "So the dark is evidence. On any clear night, you can look up and see that the universe has not been here forever."
+  ],
+  "q": "What simple question have you stopped asking?",
+  "s": "Penn State University, Astronomy 801, on Olbers’ paradox.",
+  "links": [
+   [
+    "Penn State University",
+    "https://courses.ems.psu.edu/astro801/content/l10_p2.html"
+   ]
+  ],
+  "deep": "#302e28",
+  "img": "img/dark-night.jpg",
+  "w": 1978,
+  "h2": 1100,
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.58,
+    0.2,
+    1.8
+   ],
+   [
+    0.35,
+    0.3,
+    1.7
+   ],
+   [
+    0.57,
+    0.65,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Point Judith, Rhode Island, Martin Johnson Heade, 1867–68. Cleveland Museum of Art, open access.",
+  "au": "voice/dark-night.mp3",
+  "cue": [
+   0,
+   8.51,
+   16.36,
+   23.06,
+   30.77
+  ]
+ },
+ {
+  "id": "monarch-relay",
+  "k": "Science",
+  "added": "2026-12-26",
+  "who": "Monarch butterflies",
+  "h": "No butterfly makes this round trip alone",
+  "b": [
+   "Each autumn, monarch butterflies in North America can fly more than 4,800 kilometres to Mexico. None of them has made the trip before.",
+   "In spring and summer, each generation goes through its life in about a month. They spread north in stages, like a relay.",
+   "Then the days shorten and the air cools, and a different generation appears. It delays breeding, stores fat and can live for up to eight months.",
+   "That one generation travels about ten times further than its parents did, using the sun as a guide.",
+   "The full loop takes several generations. Some journeys are too long for one life, and they get finished anyway."
+  ],
+  "q": "What are you carrying that someone else will finish?",
+  "s": "U.S. Fish and Wildlife Service, updated September 2024.",
+  "links": [
+   [
+    "U.S. Fish and Wildlife Service",
+    "https://www.fws.gov/story/phenomenal-monarch-migration"
+   ]
+  ],
+  "deep": "#302720",
+  "img": "img/monarch-relay.jpg",
+  "w": 1150,
+  "h2": 1374,
+  "f": [
+   [
+    0.5,
+    0.45,
+    1.05
+   ],
+   [
+    0.12,
+    0.8,
+    1.8
+   ],
+   [
+    0.4,
+    0.86,
+    1.8
+   ],
+   [
+    0.6,
+    0.2,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Flowers in a Glass, Ambrosius Bosschaert, 1606. Cleveland Museum of Art, open access.",
+  "au": "voice/monarch-relay.mp3",
+  "cue": [
+   0,
+   12.26,
+   19.52,
+   27.59,
+   33.65
+  ]
+ },
+ {
   "id": "n-1226-upperhouse",
   "k": "Politics",
   "when": "2026-12-24",
