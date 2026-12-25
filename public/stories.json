@@ -1,5 +1,340 @@
 [
  {
+  "id": "n-1226-king",
+  "k": "Current affairs",
+  "when": "2026-12-25",
+  "added": "2026-12-26",
+  "who": "King Charles",
+  "h": "What can’t be written in computer code",
+  "b": [
+   "In his Christmas message, King Charles said new technology could do almost limitless good, and also great harm.",
+   "He spoke of a light of humanity within us, and said it cannot be written in computer code.",
+   "The message was recorded at Highgrove, his own home in the English countryside. It was the first Christmas message filmed there.",
+   "What sets people apart from machines, in his telling, is not cleverness. It is older things, such as compassion and faith.",
+   "You don’t need to share his crown or his beliefs to use the question. Which parts of your day do you want to keep human?"
+  ],
+  "q": "What would you never want a machine to do for you?",
+  "s": "ABC News, 26 December 2026; Nacionale, 25 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
+   ],
+   [
+    "Nacionale",
+    "https://www.nacionale.com/en/articles/what-did-king-charles-say-christmas-speech-2026-ai-highgrove"
+   ]
+  ],
+  "deep": "#302620",
+  "img": "img/n-1226-king.jpg",
+  "w": 1731,
+  "h2": 1100,
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.4,
+    1.7
+   ],
+   [
+    0.55,
+    0.25,
+    1.6
+   ],
+   [
+    0.33,
+    0.65,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "The Ghost Story, Walter MacEwen, 1887. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1226-king.mp3",
+  "cue": [
+   0,
+   9.32,
+   14.7,
+   22.28,
+   29.45
+  ]
+ },
+ {
+  "id": "n-1226-pope",
+  "k": "Current affairs",
+  "when": "2026-12-25",
+  "added": "2026-12-26",
+  "who": "Pope Leo",
+  "h": "A 1,600-year-old wake-up call",
+  "b": [
+   "In his Christmas Day message from Saint Peter’s in Rome, Pope Leo asked the world to wake up.",
+   "He borrowed the words from Saint Augustine, a North African bishop who preached them around 1,600 years ago.",
+   "What needs waking, he said, is conscience, in an age of great technological progress and many contradictions.",
+   "He spoke of children in Ukraine, Gaza and Sudan, and of people who are homeless or lonely, and he prayed for peace.",
+   "The idea reaches beyond any church. We can know about a hardship and still be asleep to it. Noticing is where help begins."
+  ],
+  "q": "What have you stopped noticing?",
+  "s": "The Holy See, official text, 25 December 2026; Channels Television, 25 December 2026.",
+  "links": [
+   [
+    "The Holy See",
+    "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+   ],
+   [
+    "Channels Television",
+    "https://channelstv.com/2026/12/25/pope-hopes-peace-of-christmas-will-spread-around-the-world"
+   ]
+  ],
+  "deep": "#30271f",
+  "img": "img/n-1226-pope.jpg",
+  "w": 1150,
+  "h2": 1657,
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.1
+   ],
+   [
+    0.42,
+    0.5,
+    1.7
+   ],
+   [
+    0.7,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.83,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Nativity, Gerard David, c. 1485–90. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1226-pope.mp3",
+  "cue": [
+   0,
+   8.89,
+   15.81,
+   22.6,
+   29.49
+  ]
+ },
+ {
+  "id": "n-1226-toys",
+  "k": "Current affairs",
+  "when": "2026-12-24",
+  "added": "2026-12-26",
+  "who": "AI toys",
+  "h": "The toys that could say almost anything",
+  "b": [
+   "Amazon has been removing AI chatbot toys for children from its Australian store, after an ABC investigation.",
+   "These toys listen to a child and make up their own replies. Testers in Australia and the US found some gave unsafe or adult answers.",
+   "Amazon says brands now need approval, and must meet extra safety and privacy rules, before they can sell AI toys.",
+   "The ABC still found some on sale after the change. One Australian researcher said the safeguards he tested were very easy to get around.",
+   "An old talking doll could only say what its maker recorded. A toy that can say almost anything needs a different kind of test."
+  ],
+  "q": "How would you check something that never gives the same answer twice?",
+  "s": "ABC News, 24 December 2026; ConsumerAffairs, December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"
+   ],
+   [
+    "ConsumerAffairs",
+    "https://www.consumeraffairs.com/news/amazon-pulls-most-childrens-ai-toys-and-tightens-rules-for-sellers-120426.html"
+   ]
+  ],
+  "deep": "#302818",
+  "img": "img/n-1226-toys.jpg",
+  "w": 1150,
+  "h2": 1629,
+  "f": [
+   [
+    0.5,
+    0.4,
+    1.1
+   ],
+   [
+    0.62,
+    0.46,
+    1.8
+   ],
+   [
+    0.36,
+    0.33,
+    1.7
+   ],
+   [
+    0.85,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Raymond Children, Robert Peckham, ca. 1838. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1226-toys.mp3",
+  "cue": [
+   0,
+   10.15,
+   18.77,
+   26.31,
+   34.97
+  ]
+ },
+ {
+  "id": "n-1226-cybercab",
+  "k": "Current affairs",
+  "when": "2026-12-23",
+  "added": "2026-12-26",
+  "who": "Self-driving cars",
+  "h": "A car you can own but never drive",
+  "b": [
+   "Tesla has delivered its first Cybercab to a private buyer in Texas. It has two seats, and no steering wheel or pedals.",
+   "It costs about 30,000 US dollars, plus a monthly fee for the self-driving. It can only be used in areas Tesla supports.",
+   "US safety regulators are examining how Tesla certified a car without the usual controls. An investigation is not a finding of fault.",
+   "For a century, owning a car and driving it mostly went together. In this one, the owner is always a passenger.",
+   "A steering wheel also showed who was responsible. When a machine takes over a job, it is worth asking who answers for it."
+  ],
+  "q": "What would you hand over completely, with no way to take back control?",
+  "s": "The Pioneer, 24 December 2026; Tesla North, 23 December 2026.",
+  "links": [
+   [
+    "The Pioneer",
+    "https://dailypioneer.com/technology/tesla-delivers-first-driverless-cybercab-to-private-buyer-amid-safety-probe"
+   ],
+   [
+    "Tesla North",
+    "https://teslanorth.com/2026/12/23/tesla-first-private-cybercab-delivered-austin/"
+   ]
+  ],
+  "deep": "#302c23",
+  "img": "img/n-1226-cybercab.jpg",
+  "w": 1557,
+  "h2": 1100,
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.4,
+    0.4,
+    1.7
+   ],
+   [
+    0.35,
+    0.6,
+    1.7
+   ],
+   [
+    0.75,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Travel by Stagecoach Near Trenton, New Jersey, Pavel Petrovich Svinin, 1811–ca. 1813. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1226-cybercab.mp3",
+  "cue": [
+   0,
+   10.09,
+   18.5,
+   27.44,
+   34.27
+  ]
+ },
+ {
+  "id": "n-1226-hungary",
+  "k": "Current affairs",
+  "when": "2026-12-24",
+  "added": "2026-12-26",
+  "who": "Hungary",
+  "h": "193 votes to nil for a day off",
+  "b": [
+   "This year, Christmas Eve became an official public holiday in Hungary.",
+   "Parliament passed the change with 193 votes for and none against. Most shops must close, and people who have to work are due extra pay.",
+   "Under the old plan, workers would have made up the day on a Saturday in December.",
+   "Trade unions for shop workers had pushed for it. Employer groups said it would be costly, and that they were not consulted first.",
+   "A day off alone is just rest. A public holiday is rest at the same time as everyone else, and that is why it has to be agreed."
+  ],
+  "q": "Is a day off worth more when everyone has it?",
+  "s": "Legit.ng, 3 November 2026; WhereWeWork Hungary, 5 November 2026. The holiday first applied on 24 December 2026.",
+  "links": [
+   [
+    "Legit.ng",
+    "https://www.legit.ng/world/europe/1739412-december-24-public-holiday-starting-year/"
+   ],
+   [
+    "WhereWeWork Hungary",
+    "https://www.wherewework.hu/en/news-and-articles/hungary-24-december-public-holiday-pay-leave-rosters-535"
+   ]
+  ],
+  "deep": "#302b26",
+  "img": "img/n-1226-hungary.jpg",
+  "w": 1372,
+  "h2": 1100,
+  "f": [
+   [
+    0.5,
+    0.55,
+    1
+   ],
+   [
+    0.2,
+    0.7,
+    1.7
+   ],
+   [
+    0.45,
+    0.8,
+    1.8
+   ],
+   [
+    0.8,
+    0.6,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Fishmarket, Camille Pissarro, 1902. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1226-hungary.mp3",
+  "cue": [
+   0,
+   7.81,
+   16.85,
+   21.44,
+   28.76
+  ]
+ },
+ {
   "id": "n-1226-baboons",
   "k": "Science",
   "when": "2026-12-24",
