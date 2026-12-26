@@ -1,5 +1,327 @@
 [
  {
+  "id": "jonah-question",
+  "k": "Great books",
+  "added": "2026-12-27",
+  "who": "The Book of Jonah",
+  "h": "The Bible book that ends with a question",
+  "b": [
+   "Most people know the fish. Fewer know the ending, where Jonah is furious because his mission worked.",
+   "God had sent him to warn the city of Nineveh. The people changed, and the city was spared. Jonah had fled at first because he feared just that: mercy.",
+   "He sulks outside the city. God grows a plant to shade him, then a worm kills it. Now Jonah is angry about the plant.",
+   "God replies: you pity a plant you didn’t grow. Shouldn’t I pity a city of more than 120,000 people, and much cattle too?",
+   "The book stops there. We never hear Jonah’s answer. Perhaps the question is left for us: can we bear mercy for people we don’t like?"
+  ],
+  "q": "Is there someone whose second chance you would find hard to accept?",
+  "s": "The Book of Jonah, chapter 4, Jewish Publication Society translation, 1917.",
+  "links": [
+   [
+    "Jonah 4, JPS 1917 (Bible Hub)",
+    "https://biblehub.com/jps/jonah/4.htm"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.17,
+    0.22,
+    1.6
+   ],
+   [
+    0.85,
+    0.75,
+    1.7
+   ],
+   [
+    0.55,
+    0.22,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Jonah and the Whale, probably from a Jami al-Tavarikh, ca. 1400. The Metropolitan Museum of Art, open access.",
+  "img": "img/jonah-question.jpg",
+  "w": 1611,
+  "h2": 1100,
+  "deep": "#302922",
+  "au": "voice/jonah-question.mp3",
+  "cue": [
+   0,
+   8.64,
+   17.41,
+   24.88,
+   33.12
+  ]
+ },
+ {
+  "id": "attar-birds",
+  "k": "Great books",
+  "added": "2026-12-27",
+  "who": "Attar, The Conference of the Birds",
+  "h": "They crossed the world to find a king",
+  "b": [
+   "In a Persian poem from the 1100s, the birds of the world decide to seek their king, the Simurgh. A hoopoe offers to lead them.",
+   "The road is long and frightening. Thousands set out. Only thirty reach the end.",
+   "There they look for the great Simurgh, and find a mirror. What they see is themselves.",
+   "It is also a play on words. In Persian, si murgh means thirty birds. The answer was in the name all along.",
+   "Attar was writing about the soul’s search for God. But anyone may know the feeling: the long road can show you what you carried from the start."
+  ],
+  "q": "What have you searched for far away that turned out to be close by?",
+  "s": "The Metropolitan Museum of Art, two essays on The Conference of the Birds and its illustrated manuscript.",
+  "links": [
+   [
+    "The Met: Seeking unity with the divine",
+    "https://www.metmuseum.org/perspectives/conference-birds-seeking-unity-with-divine"
+   ],
+   [
+    "The Met: Concourse of the Birds",
+    "https://www.metmuseum.org/perspectives/concourse-of-the-birds"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.55,
+    1
+   ],
+   [
+    0.45,
+    0.55,
+    1.8
+   ],
+   [
+    0.65,
+    0.75,
+    1.7
+   ],
+   [
+    0.35,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.55,
+    1.05
+   ]
+  ],
+  "art": "The Concourse of the Birds, Habiballah of Sava, ca. 1600. The Metropolitan Museum of Art, open access.",
+  "img": "img/attar-birds.jpg",
+  "w": 1150,
+  "h2": 2119,
+  "deep": "#302b22",
+  "au": "voice/attar-birds.mp3",
+  "cue": [
+   0,
+   10.43,
+   15.72,
+   20.68,
+   27.42
+  ]
+ },
+ {
+  "id": "douglass-bread",
+  "k": "Great books",
+  "added": "2026-12-27",
+  "who": "Frederick Douglass, his Narrative, 1845",
+  "h": "He traded bread for reading lessons",
+  "b": [
+   "As an enslaved boy in Baltimore, Frederick Douglass was taught the alphabet by Sophia Auld, the wife of the man he was sent to serve.",
+   "Her husband stopped it. Teaching a slave to read was unlawful and unsafe, he said. It would “forever unfit him to be a slave”.",
+   "Douglass was listening. In that warning he heard directions. He later wrote that he now understood “the pathway from slavery to freedom”.",
+   "So he carried bread through the streets and gave it to hungry local boys, who paid him in reading lessons. He practised writing on fences and pavements.",
+   "He escaped, and told the story in his own book. When someone is afraid of what you might learn, it is worth asking why."
+  ],
+  "q": "What did learning to read open up for you?",
+  "s": "Frederick Douglass, Narrative of the Life of Frederick Douglass, 1845, chapters 6 and 7.",
+  "links": [
+   [
+    "Narrative, chapters 6 and 7",
+    "https://pressbooks.pub/writingtextbook/chapter/chapters-vi-and-vii-of-narrative-of-the-life-of-frederick-douglass/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.52,
+    0.32,
+    1.7
+   ],
+   [
+    0.43,
+    0.62,
+    1.8
+   ],
+   [
+    0.2,
+    0.45,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Reading the Scriptures, Thomas Waterman Wood, 1874. The Metropolitan Museum of Art, open access.",
+  "img": "img/douglass-bread.jpg",
+  "w": 1150,
+  "h2": 1605,
+  "deep": "#302822",
+  "au": "voice/douglass-bread.mp3",
+  "cue": [
+   0,
+   10.77,
+   18.52,
+   26.41,
+   35.36
+  ]
+ },
+ {
+  "id": "egg-war",
+  "k": "Great books",
+  "added": "2026-12-27",
+  "who": "Jonathan Swift, Gulliver’s Travels",
+  "h": "A war over which end of an egg to crack",
+  "b": [
+   "In tiny Lilliput, Gulliver learns why two empires are at war. It began at breakfast, with a boiled egg.",
+   "Everyone used to break eggs at the big end. Then a young prince cut his finger, and his father ordered the whole empire to use the small end.",
+   "Six rebellions followed. Eleven thousand people chose to die rather than crack the small end. Hundreds of large books argued the point.",
+   "And the holy text behind it all? It says only that believers should break their eggs “at the convenient end”.",
+   "Swift was mocking the bitter quarrels of his own age. Before you join a fight, check whether the rule everyone is defending actually says so."
+  ],
+  "q": "Which argument in your life is really about which end of the egg?",
+  "s": "Jonathan Swift, Gulliver’s Travels, Part 1, chapter 4.",
+  "links": [
+   [
+    "Gulliver’s Travels, Part 1, chapter 4 (Lumen Learning)",
+    "https://courses.lumenlearning.com/suny-britlit1/chapter/part-1-chapter-4/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.55,
+    1
+   ],
+   [
+    0.7,
+    0.66,
+    1.8
+   ],
+   [
+    0.42,
+    0.5,
+    1.5
+   ],
+   [
+    0.2,
+    0.68,
+    1.6
+   ],
+   [
+    0.5,
+    0.55,
+    1.05
+   ]
+  ],
+  "art": "Kitchen Utensils with Leeks, Fish, and Eggs, Jean-Siméon Chardin, c. 1734. Cleveland Museum of Art, open access.",
+  "img": "img/egg-war.jpg",
+  "w": 1397,
+  "h2": 1100,
+  "deep": "#302219",
+  "au": "voice/egg-war.mp3",
+  "cue": [
+   0,
+   9.36,
+   17.43,
+   25.99,
+   32.2
+  ]
+ },
+ {
+  "id": "austen-tenpounds",
+  "k": "Great books",
+  "added": "2026-12-27",
+  "who": "Jane Austen, Northanger Abbey",
+  "h": "A publisher bought her novel, then sat on it",
+  "b": [
+   "In 1803 Jane Austen sold a novel called Susan to the publisher Crosby for £10. Then nothing happened.",
+   "Six years later she wrote to ask where it was, using the name Mrs Ashton Dennis. She signed the letter with the initials M.A.D.",
+   "The book stayed in the drawer. In 1816 it was bought back. By then she was the author of Pride and Prejudice, published without her name.",
+   "Her nephew told the rest. One of her brothers made the deal. Only once the money was paid did he reveal whose work the publisher had let go.",
+   "We know it as Northanger Abbey. It came out after her death. A long silence from others is not a verdict on your work."
+  ],
+  "q": "What have you made that deserves another try?",
+  "s": "Jane Austen’s Fiction Manuscripts, head note on Susan; Austen’s 1809 letter, Historical Association; J. E. Austen-Leigh, A Memoir of Jane Austen.",
+  "links": [
+   [
+    "Jane Austen’s Fiction Manuscripts",
+    "https://janeausten.ac.uk/edition/ms/SusanHeadNote.html"
+   ],
+   [
+    "Austen’s letter to Crosby (Historical Association)",
+    "https://www.history.org.uk/files/download/30157/1752489972/Jane_Austen_letter_to_Crosby__Co.pdf"
+   ],
+   [
+    "A Memoir of Jane Austen (Project Gutenberg)",
+    "https://gutenberg.org/files/17797/17797-h/17797-h.htm"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.55,
+    0.3,
+    1.8
+   ],
+   [
+    0.35,
+    0.48,
+    1.6
+   ],
+   [
+    0.35,
+    0.22,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Marie Joséphine Charlotte du Val d’Ognes, Marie Denise Villers, 1801. The Metropolitan Museum of Art, open access.",
+  "img": "img/austen-tenpounds.jpg",
+  "w": 1150,
+  "h2": 1437,
+  "deep": "#302720",
+  "au": "voice/austen-tenpounds.mp3",
+  "cue": [
+   0,
+   10.34,
+   18.48,
+   26.63,
+   34.95
+  ]
+ },
+ {
   "id": "mencius-well",
   "k": "Philosophy",
   "added": "2026-12-27",
