@@ -1,5 +1,351 @@
 [
  {
+  "id": "ward-backfire",
+  "k": "History",
+  "added": "2026-12-27",
+  "who": "South Australia, 1894",
+  "h": "He tried to sink votes for women, and it backfired",
+  "b": [
+   "In 1894 South Australia’s parliament was debating votes for women. More than 11,600 people had put their names to a petition for it.",
+   "The bill gave women the vote but barred them from sitting in parliament. Ebenezer Ward, a firm opponent, moved to strike out that bar.",
+   "He wasn’t being generous. He expected that the idea of women as members would seem so absurd that the whole bill would fail.",
+   "It passed, 31 votes to 14, on 18 December. The National Museum of Australia calls it a world first: the right both to vote and to stand.",
+   "The law covered Aboriginal women too. Be careful with a clever trap: other people may simply walk through it as a door."
+  ],
+  "q": "When has an obstacle someone set for you turned out to help?",
+  "s": "National Museum of Australia, 2019; Parliament of South Australia, Women and Politics in South Australia.",
+  "links": [
+   [
+    "National Museum of Australia",
+    "https://nma.gov.au/explore/blog/suffrage-south-australia"
+   ],
+   [
+    "Parliament of South Australia",
+    "https://parliament.sa.gov.au/en/About-Parliament/Women-in-Politics"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.5,
+    0.3,
+    1.7
+   ],
+   [
+    0.82,
+    0.35,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1.4
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Two Girls with Parasols, John Singer Sargent, 1888 or 1889. The Metropolitan Museum of Art, open access.",
+  "img": "img/ward-backfire.jpg",
+  "w": 1150,
+  "h2": 1378,
+  "deep": "#2d3028",
+  "au": "voice/ward-backfire.mp3",
+  "cue": [
+   0,
+   12.93,
+   20.59,
+   27.78,
+   37.68
+  ]
+ },
+ {
+  "id": "wuchale-word",
+  "k": "History",
+  "added": "2026-12-27",
+  "who": "Ethiopia and Italy, 1889 to 1896",
+  "h": "One word in a treaty helped start a war",
+  "b": [
+   "In 1889 Menelik the Second of Ethiopia signed a treaty of friendship with Italy. It was written in two languages, Amharic and Italian.",
+   "In the Amharic, the emperor may use Italy to deal with other powers. In the Italian, he agrees to do so. It is a small gap, with a huge effect.",
+   "Italy told Europe that Ethiopia was now under its protection. Menelik rejected that, and then the treaty itself.",
+   "War followed. At Adwa, on 1 March 1896, Ethiopia’s army crushed the Italians. That October, Italy recognised Ethiopia’s independence.",
+   "Was the mismatch a slip or a trick? Historians have argued over it. Either way, an agreement is only as good as what both sides think it says."
+  ],
+  "q": "Have you ever agreed to something, then found the other person heard it differently?",
+  "s": "World History Encyclopedia; Sven Rubenson, Journal of African History, 1964 (abstract, African Union Library); The Collector; Wikipedia.",
+  "links": [
+   [
+    "World History Encyclopedia",
+    "https://www.worldhistory.org/Italo-Ethiopian_Wars/"
+   ],
+   [
+    "Rubenson abstract (African Union Library)",
+    "https://library.au.int/node/259935"
+   ],
+   [
+    "The Collector",
+    "https://www.thecollector.com/treaty-wuchale-bad-translation-caused-war/"
+   ],
+   [
+    "Wikipedia: Treaty of Addis Ababa",
+    "https://en.wikipedia.org/wiki/Treaty_of_Addis_Ababa"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.6,
+    0.15,
+    1.7
+   ],
+   [
+    0.68,
+    0.5,
+    1.6
+   ],
+   [
+    0.22,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "An East African King Receives Three Emissaries, from a Khamsa of Amir Khusrau Dihlavi, c. 1450. Cleveland Museum of Art, open access.",
+  "img": "img/wuchale-word.jpg",
+  "w": 1150,
+  "h2": 1158,
+  "deep": "#301f17",
+  "au": "voice/wuchale-word.mp3",
+  "cue": [
+   0,
+   12.03,
+   20.72,
+   27.99,
+   38.38
+  ]
+ },
+ {
+  "id": "sejong-letters",
+  "k": "History",
+  "added": "2026-12-27",
+  "who": "King Sejong of Korea, 1446",
+  "h": "A king made an alphabet for ordinary people",
+  "b": [
+   "In the early 1400s, writing in Korea relied on Chinese characters, which did not suit the sounds of Korean speech.",
+   "King Sejong was troubled that many ordinary people had things to say and no way to write them down. So he created 28 new letters.",
+   "Court records credit the king himself. The new letters appear in the royal annals for the winter of 1443.",
+   "In 1444 a senior scholar, Choe Malli, sent a protest: it broke with Chinese tradition, he said. Sejong published the letters anyway, in 1446.",
+   "Koreans still write with a form of that alphabet, known in South Korea as Hangul. Making a thing easier to learn can be a way of sharing power."
+  ],
+  "q": "What do you know that you could make easier for someone else to learn?",
+  "s": "The Annals of King Sejong and his preface, Indiana University; Oregon State University; Language Log, University of Pennsylvania.",
+  "links": [
+   [
+    "Sejong’s preface (Indiana University)",
+    "https://korean.indiana.edu/E305/prefaceHMJU.html"
+   ],
+   [
+    "Opposition to the Korean Alphabet (Oregon State)",
+    "https://open.oregonstate.education/middleearlymodernages/chapter/opposition-to-korean-alphabet/"
+   ],
+   [
+    "Language Log",
+    "https://languagelog.ldc.upenn.edu/nll/?p=69269"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.2,
+    0.3,
+    1.7
+   ],
+   [
+    0.52,
+    0.4,
+    1.8
+   ],
+   [
+    0.8,
+    0.65,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Books and Scholars’ Accoutrements, Yi Taek-gyun, late 1800s. Cleveland Museum of Art, open access.",
+  "img": "img/sejong-letters.jpg",
+  "w": 2446,
+  "h2": 1097,
+  "deep": "#302018",
+  "au": "voice/sejong-letters.mp3",
+  "cue": [
+   0,
+   10.79,
+   19.52,
+   26.5,
+   37.13
+  ]
+ },
+ {
+  "id": "mytilene-ship",
+  "k": "History",
+  "added": "2026-12-27",
+  "who": "Athens and Mytilene, 427 BC",
+  "h": "A city’s life hung on a second ship",
+  "b": [
+   "In 427 BC the city of Mytilene surrendered after a failed revolt against Athens. The furious Athenians voted to kill all its men and enslave the rest.",
+   "A ship left with the order. By the next morning many Athenians were appalled at what they had done, and the question was argued again.",
+   "The new vote was close, but mercy won. A second ship set out, about a day and a night behind the first.",
+   "Its crew ate barley cakes at the oars and slept in turns. The first ship, with its grim errand, did not hurry. The order had just been read when help arrived.",
+   "The city was saved, though about a thousand leaders of the revolt were put to death. Changing your mind only helps if you move fast enough."
+  ],
+  "q": "Is there a decision you regret that you could still catch in time?",
+  "s": "Thucydides, History of the Peloponnesian War, Book 3, chapters 36 to 50.",
+  "links": [
+   [
+    "Thucydides 3.36 (Perseids)",
+    "https://fgh.perseids.org/read/greekLit/tlg0003/tlg001/perseus-eng6/3.36.1-3.36.6"
+   ],
+   [
+    "Thucydides 3.49 (Perseids)",
+    "https://cts.perseids.org/read/greekLit/tlg0003/tlg001/1st1K-eng2/3.49.1-3.50.1"
+   ],
+   [
+    "The Mytilenian Debate (Fordham University)",
+    "https://sourcebooks.web.fordham.edu/ancient/thuc-mitylene.asp"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.33,
+    0.55,
+    1.6
+   ],
+   [
+    0.84,
+    0.7,
+    1.8
+   ],
+   [
+    0.45,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Ships in a Stormy Sea, Ludolf Backhuysen, mid-17th–early 18th century. The Metropolitan Museum of Art, open access.",
+  "img": "img/mytilene-ship.jpg",
+  "w": 1578,
+  "h2": 1100,
+  "deep": "#302b24",
+  "au": "voice/mytilene-ship.mp3",
+  "cue": [
+   0,
+   13.89,
+   21.33,
+   27.67,
+   36.51
+  ]
+ },
+ {
+  "id": "tulip-myth",
+  "k": "History",
+  "added": "2026-12-27",
+  "who": "Dutch tulip mania, 1637",
+  "h": "The tulip crash that didn’t ruin a nation",
+  "b": [
+   "You may have heard it: in the 1600s the Dutch went mad for tulips, prices crashed, and ruined buyers threw themselves into canals.",
+   "Prices did soar, then collapsed early in 1637. But the historian Anne Goldgar went through the archives and found a much smaller story.",
+   "She identified only 37 people who spent more than 300 guilders on bulbs, about a year’s pay for a master craftsman.",
+   "She found no one bankrupted by tulips, and no drownings. The wild tales came largely from mocking songs and pamphlets, repeated in a hit book of 1841.",
+   "Some writers still call it a true bubble. But a tidy moral can keep a story alive long after anyone has checked it."
+  ],
+  "q": "Which story do you repeat because it fits so well?",
+  "s": "Anne Goldgar, The Conversation, 2018; for the other view, Douglas French, Foundation for Economic Education, 2018.",
+  "links": [
+   [
+    "Anne Goldgar, The Conversation",
+    "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413"
+   ],
+   [
+    "Douglas French, FEE",
+    "https://fee.org/articles/tulip-mania-not-a-myth/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.35,
+    0.27,
+    1.7
+   ],
+   [
+    0.27,
+    0.6,
+    1.8
+   ],
+   [
+    0.8,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Four Tulips, Jacob Marrel, ca. 1635–45. The Metropolitan Museum of Art, open access.",
+  "img": "img/tulip-myth.jpg",
+  "w": 1447,
+  "h2": 1100,
+  "deep": "#302b27",
+  "au": "voice/tulip-myth.mp3",
+  "cue": [
+   0,
+   10.73,
+   19.56,
+   27.69,
+   37.81
+  ]
+ },
+ {
   "id": "jonah-question",
   "k": "Great books",
   "added": "2026-12-27",
