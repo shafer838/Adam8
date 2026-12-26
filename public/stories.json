@@ -1,5 +1,336 @@
 [
  {
+  "id": "n-1227-spacewalk",
+  "k": "Science",
+  "when": "2026-12-24",
+  "who": "International Space Station",
+  "h": "The big job stopped by the smallest pipe",
+  "b": [
+   "On Christmas Eve, two astronauts went outside the International Space Station to replace a broken cooling pump.",
+   "The pump weighs about 350 kilograms on Earth. It pushes ammonia through pipes to carry heat away from the station.",
+   "The trouble came from the thinnest pipe, about 13 millimetres wide. Its connector would not let go, even with a wrench and a crowbar.",
+   "After hours of trying, mission control told them to leave it for another day. The station has a second cooling loop to lean on.",
+   "Two lessons from orbit. The smallest part can stop the biggest job, and a good backup buys you time to stop and think."
+  ],
+  "q": "Where in your life do you have a backup, and where don’t you?",
+  "s": "Spaceflight Now, 24 December 2026; NASA, 24 December 2026; Latin Times, 25 December 2026.",
+  "links": [
+   [
+    "Spaceflight Now",
+    "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+   ],
+   [
+    "NASA",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+   ],
+   [
+    "Latin Times",
+    "https://www.latintimes.com/space-station-pump-repair-delayed-stuck-line-603430"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-spacewalk.jpg",
+  "w": 1608,
+  "h2": 1100,
+  "deep": "#30271a",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.4,
+    0.5,
+    1.8
+   ],
+   [
+    0.75,
+    0.85,
+    1.7
+   ],
+   [
+    0.3,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Construction of an Elevated Railway: Bridge over the Cours de Vincennes, Paul Désiré Trouillebert, 1888. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-spacewalk.mp3",
+  "cue": [
+   0,
+   9.6,
+   17.26,
+   25.56,
+   33.2
+  ]
+ },
+ {
+  "id": "leavitt-stars",
+  "k": "Science",
+  "who": "Henrietta Leavitt, 1912",
+  "h": "She found a ruler for the universe in blinking stars",
+  "b": [
+   "How far away is a star? A faint one might be small and near, or huge and distant. From Earth they can look the same.",
+   "At Harvard’s observatory, Henrietta Leavitt studied stars that brighten and dim in a steady rhythm, called Cepheids.",
+   "She compared 25 of them in one small galaxy, all about the same distance from us. The brighter the star, the slower its rhythm.",
+   "So the rhythm tells you how bright a star really is. Compare that with how bright it looks, and you can work out how far away it is.",
+   "In 1924, Edwin Hubble used one of these stars to show that Andromeda lies beyond our galaxy. A patient pattern had measured the sky."
+  ],
+  "q": "What pattern have you noticed that others walk past?",
+  "s": "PBS, A Science Odyssey; STRUCTURES, Heidelberg University, 8 March 2024.",
+  "links": [
+   [
+    "PBS, A Science Odyssey",
+    "https://www.pbs.org/wgbh/aso/databank/entries/dp12le.html"
+   ],
+   [
+    "Heidelberg University",
+    "https://structures.uni-heidelberg.de/blog/posts/2024_03_womens_day/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/leavitt-stars.jpg",
+  "w": 1698,
+  "h2": 1100,
+  "deep": "#302623",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.43,
+    0.48,
+    1.8
+   ],
+   [
+    0.55,
+    0.3,
+    1.6
+   ],
+   [
+    0.4,
+    0.8,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Copenhagen Harbor by Moonlight, Johan Christian Dahl, 1846. The Metropolitan Museum of Art, open access.",
+  "au": "voice/leavitt-stars.mp3",
+  "cue": [
+   0,
+   10.22,
+   17.13,
+   25.16,
+   32.43
+  ]
+ },
+ {
+  "id": "foote-sunlight",
+  "k": "Science",
+  "who": "Eunice Foote, 1856",
+  "h": "A jar, a thermometer and a warning about air",
+  "b": [
+   "In 1856, an American named Eunice Foote reported a simple test. She put thermometers inside glass cylinders and set them in the sun.",
+   "She filled them with different gases. Moist air got hotter than dry air, and the one with carbon dioxide got hottest of all.",
+   "She drew a bold conclusion. If the air held more of that gas, the whole Earth would be warmer.",
+   "Her paper was presented to other scientists, but by a man, not by her. Her test couldn’t show how the warming works. Later research did.",
+   "A simple experiment can point the right way long before the full answer arrives. It helps if someone is listening."
+  ],
+  "q": "Whose good idea might be going unheard around you?",
+  "s": "NOAA Climate.gov; The Public Domain Review, 3 October 2019.",
+  "links": [
+   [
+    "NOAA Climate.gov",
+    "https://www.climate.gov/print/834347"
+   ],
+   [
+    "The Public Domain Review",
+    "https://publicdomainreview.org/collection/first-paper-to-link-co2-and-global-warming-by-eunice-foote-1856/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/foote-sunlight.jpg",
+  "w": 1150,
+  "h2": 1628,
+  "deep": "#302213",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.35,
+    0.35,
+    1.7
+   ],
+   [
+    0.6,
+    0.27,
+    1.8
+   ],
+   [
+    0.4,
+    0.6,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Sunlight, Ture Nikolaus Cederström, 1890s. Cleveland Museum of Art, open access.",
+  "au": "voice/foote-sunlight.mp3",
+  "cue": [
+   0,
+   12.37,
+   19.82,
+   25.2,
+   33.41
+  ]
+ },
+ {
+  "id": "cold-metal",
+  "k": "Science",
+  "who": "Heat and touch",
+  "h": "The metal spoon isn’t colder than the wooden one",
+  "b": [
+   "Leave a metal spoon and a wooden spoon on the bench overnight, then touch them both. The metal feels much colder.",
+   "But it isn’t. Both have been sitting in the same room, so both are at the same temperature.",
+   "Your hand is warmer than either of them. Metal carries heat away from your skin quickly, and wood does it slowly.",
+   "It works the other way too. If both were hotter than your hand, the metal would feel hotter, because it passes heat to you faster.",
+   "So your skin is not really a thermometer. It notices how fast heat is moving. A feeling can be real and still mislead you."
+  ],
+  "q": "When has a strong feeling given you the wrong reading?",
+  "s": "HyperPhysics, Georgia State University; Physics Van, University of Illinois.",
+  "links": [
+   [
+    "HyperPhysics, Georgia State University",
+    "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html"
+   ],
+   [
+    "Physics Van, University of Illinois",
+    "https://van.physics.illinois.edu/ask/listing/1829"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/cold-metal.jpg",
+  "w": 1536,
+  "h2": 1100,
+  "deep": "#302818",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.92,
+    0.4,
+    1.8
+   ],
+   [
+    0.65,
+    0.25,
+    1.6
+   ],
+   [
+    0.7,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Still Life with Fish, Bread, and Kettle, Luis Meléndez, c. 1772. Cleveland Museum of Art, open access.",
+  "au": "voice/cold-metal.mp3",
+  "cue": [
+   0,
+   9.88,
+   15.08,
+   21.74,
+   29.02
+  ]
+ },
+ {
+  "id": "wegener-drift",
+  "k": "Science",
+  "who": "Alfred Wegener, 1912",
+  "h": "He was right that continents move, but not why",
+  "b": [
+   "In 1912, a 32-year-old weather scientist named Alfred Wegener made a bold claim. The continents were once joined, and had drifted apart.",
+   "He had good clues. South America and Africa fit together like a puzzle, and the same fossils turn up on both sides of the ocean.",
+   "But he couldn’t say what was strong enough to move a continent. He suggested they ploughed through the sea floor. Critics said that was impossible.",
+   "They were right about that. He died in Greenland in 1930, before studies of the ocean floor brought his idea back to life.",
+   "It grew into plate tectonics, which now explains much of how the Earth works. A wrong explanation doesn’t always mean a wrong idea."
+  ],
+  "q": "Have you ever thrown out a good idea because of one weak part?",
+  "s": "US Geological Survey, This Dynamic Earth.",
+  "links": [
+   [
+    "US Geological Survey",
+    "https://pubs.usgs.gov/gip/dynamic/historical.html"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/wegener-drift.jpg",
+  "w": 1850,
+  "h2": 1100,
+  "deep": "#30281d",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.45,
+    0.72,
+    1.7
+   ],
+   [
+    0.5,
+    0.88,
+    1.8
+   ],
+   [
+    0.75,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Labrador Coast, William Bradford, c. 1860. Cleveland Museum of Art, open access.",
+  "au": "voice/wegener-drift.mp3",
+  "cue": [
+   0,
+   12.61,
+   20.65,
+   28.42,
+   36.12
+  ]
+ },
+ {
   "id": "n-1227-boxingday",
   "k": "Current affairs",
   "when": "2026-12-26",
