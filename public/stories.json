@@ -1,5 +1,344 @@
 [
  {
+  "id": "n-1227-windfarm",
+  "k": "Politics",
+  "when": "2026-12-24",
+  "who": "Western Australia",
+  "h": "92 turbines, next door to coal country",
+  "b": [
+   "A wind and battery project worth $2 billion, near Darkan in Western Australia, has won state planning approval, with conditions.",
+   "It could have up to 92 turbines, about 40 kilometres from the coal-fired power stations near Collie.",
+   "One farmer who will host up to 25 turbines says it was a tough decision but the right one, after low sheep prices and costly fertiliser.",
+   "A farmer next door had asked for a delay. She worries the project could limit what she can do with her own farm later.",
+   "Both are thinking about the future of a farm. Big projects are decided for a region, but they are lived with one fence at a time."
+  ],
+  "q": "How much say should the neighbours of a big project have?",
+  "s": "ABC News, 24 December 2026; Bloomberg via Energy Connects, 22 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054"
+   ],
+   [
+    "Bloomberg via Energy Connects",
+    "https://www.energyconnects.com/news/renewables/2026/december/australia-clears-13-billion-wind-project-in-renewables-push/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-windfarm.jpg",
+  "w": 1525,
+  "h2": 1100,
+  "deep": "#302f28",
+  "f": [
+   [
+    0.6,
+    0.5,
+    1.1
+   ],
+   [
+    0.78,
+    0.3,
+    1.7
+   ],
+   [
+    0.2,
+    0.72,
+    1.8
+   ],
+   [
+    0.5,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Landscape with a Windmill, Jacob van Ruisdael, 1646. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-windfarm.mp3",
+  "cue": [
+   0,
+   11.58,
+   18.09,
+   26.93,
+   33.69
+  ]
+ },
+ {
+  "id": "n-1227-cyprus",
+  "k": "Politics",
+  "when": "2026-12-25",
+  "who": "Cyprus",
+  "h": "One island, two ideas of how to share it",
+  "b": [
+   "Parties that want to reunite Cyprus have agreed to form a government in the island’s breakaway Turkish Cypriot north.",
+   "Cyprus has been divided since 1974, when Turkey invaded after a coup that aimed to join the island to Greece. Only Turkey recognises the north as a state.",
+   "The incoming side favours one country with two parts, a federation. It says the north should move forward by consensus, not conflict.",
+   "The outgoing nationalist government backed two separate states instead. Formal reunification talks last collapsed in 2017.",
+   "Peace talks are often about a shape before they are about details. Is this one house with two rooms, or two houses side by side?"
+  ],
+  "q": "When is it better to share one house, and when to build two?",
+  "s": "Al Jazeera via Yahoo News, 25 December 2026; Euronews, 26 December 2026.",
+  "links": [
+   [
+    "Al Jazeera via Yahoo News",
+    "https://www.yahoo.com/news/world/articles/pro-unification-parties-agree-form-235058993.html"
+   ],
+   [
+    "Euronews",
+    "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-cyprus.jpg",
+  "w": 1236,
+  "h2": 1100,
+  "deep": "#302c2e",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.37,
+    0.65,
+    1.7
+   ],
+   [
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.8,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Pink Cloud, Henri-Edmond Cross, c. 1896. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-cyprus.mp3",
+  "cue": [
+   0,
+   9.96,
+   20.4,
+   28.8,
+   37.19
+  ]
+ },
+ {
+  "id": "n-1227-briefing",
+  "k": "Politics",
+  "when": "2026-12-25",
+  "who": "Israel",
+  "h": "Why brief the person trying to replace you?",
+  "b": [
+   "Israel’s new prime minister, Gadi Eisenkot, says he will bring back regular briefings for the opposition leader, Benjamin Netanyahu.",
+   "Al Jazeera reports that the law calls for an update at least once a month, but that this was not always followed while Netanyahu was in office.",
+   "The two are fierce rivals. Netanyahu calls the government illegitimate because it relies on Arab lawmakers outside the coalition.",
+   "Eisenkot has sharply criticised his rival in return. Yet he briefed him on Friday, and says what was said will stay confidential.",
+   "An opposition leader may one day have to govern. Some information belongs to the office and the country, not to whoever is winning."
+  ],
+  "q": "What would you share with a rival for the good of the group?",
+  "s": "Al Jazeera via Yahoo News, 26 December 2026; Israel Hayom, 25 December 2026.",
+  "links": [
+   [
+    "Al Jazeera via Yahoo News",
+    "https://www.yahoo.com/news/politics/articles/eisenkot-restore-regular-briefings-opposition-045351815.html"
+   ],
+   [
+    "Israel Hayom",
+    "https://www.israelhayom.com/2026/12/25/eisenkot-urges-protesters-prevent-violence-reinstates-opposition-briefings/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-briefing.jpg",
+  "w": 1399,
+  "h2": 1100,
+  "deep": "#30281c",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.62,
+    0.6,
+    1.8
+   ],
+   [
+    0.36,
+    0.48,
+    1.6
+   ],
+   [
+    0.2,
+    0.65,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Nanda and the Elders in Council with the Cowherds, artist unknown, c. 1690–1700. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-briefing.mp3",
+  "cue": [
+   0,
+   11.03,
+   19.41,
+   27.44,
+   35.27
+  ]
+ },
+ {
+  "id": "n-1227-hosting",
+  "k": "Politics",
+  "when": "2026-12-25",
+  "who": "Japan and the US",
+  "h": "What does it cost to host an ally’s army?",
+  "b": [
+   "Japan has agreed to spend a record 1.66 trillion yen over five years to help support American forces based there.",
+   "That is about 10 billion US dollars, up by more than half. It helps pay for power, upkeep and the Japanese staff who work on the bases.",
+   "Japan’s foreign minister says the region is growing more dangerous, and that a stable American presence helps deter attack.",
+   "Opponents of the bases have criticised the payments. Washington had wanted even more, and has pressed its allies to carry more of the cost.",
+   "An alliance is a promise, but it is also a budget. Who pays, and how much, shows what each side thinks the promise is worth."
+  ],
+  "q": "How would you work out a fair share of a shared cost?",
+  "s": "Al Jazeera, 25 December 2026; Jiji Press via Nippon.com, 25 December 2026; The Defense Post, 25 December 2026.",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn"
+   ],
+   [
+    "Jiji Press via Nippon.com",
+    "https://www.nippon.com/en/articles/-/59535"
+   ],
+   [
+    "The Defense Post",
+    "https://thedefensepost.com/2026/12/25/japan-agrees-to-record-10-25-billion-payment-for-hosting-us-troops/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-hosting.jpg",
+  "w": 1150,
+  "h2": 1420,
+  "deep": "#30302b",
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.1
+   ],
+   [
+    0.8,
+    0.7,
+    1.7
+   ],
+   [
+    0.35,
+    0.75,
+    1.7
+   ],
+   [
+    0.55,
+    0.82,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Dock of Deauville, Eugène Boudin, 1891. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-hosting.mp3",
+  "cue": [
+   0,
+   10.69,
+   19.14,
+   26.71,
+   34.72
+  ]
+ },
+ {
+  "id": "n-1227-chips",
+  "k": "Politics",
+  "when": "2026-12-25",
+  "who": "US and China",
+  "h": "Not one vote against, and still a dilemma",
+  "b": [
+   "The US Congress has unanimously passed a bill to stop the most advanced computer chips being sold to China.",
+   "It would also require tracking, to stop chips being smuggled in. That same week, the two countries extended their trade truce by six months.",
+   "China’s commerce ministry says the law would badly disrupt global supply chains, and it has promised countermeasures.",
+   "President Trump warned the bill could set off a large trade war. On 24 December he said he would sign it all the same.",
+   "Trade ties two rivals together, and each can pull on the rope. Cutting it may feel safer, but it also gives up something to hold."
+  ],
+  "q": "Does depending on a rival make you safer, or weaker?",
+  "s": "Reuters via Yahoo Finance, 24 December 2026; Axios, 25 December 2026.",
+  "links": [
+   [
+    "Reuters via Yahoo Finance",
+    "https://finance.yahoo.com/news/trump-said-bill-passed-congress-050608829.html"
+   ],
+   [
+    "Axios",
+    "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-chips.jpg",
+  "w": 1150,
+  "h2": 1337,
+  "deep": "#301b13",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.8,
+    0.4,
+    1.7
+   ],
+   [
+    0.55,
+    0.45,
+    1.7
+   ],
+   [
+    0.25,
+    0.3,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Goldsmith in his Shop, Petrus Christus, 1449. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1227-chips.mp3",
+  "cue": [
+   0,
+   9.56,
+   17.94,
+   25.01,
+   32.54
+  ]
+ },
+ {
   "id": "ward-backfire",
   "k": "History",
   "added": "2026-12-27",
