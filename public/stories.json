@@ -1,5 +1,343 @@
 [
  {
+  "id": "mencius-well",
+  "k": "Philosophy",
+  "added": "2026-12-27",
+  "who": "Mencius, ancient China",
+  "h": "What you feel when a child nears a well",
+  "b": [
+   "In China, in the fourth century BC, the philosopher Mencius asked people to picture a small child about to fall into a well.",
+   "Anyone who saw it, he said, would feel sudden alarm. Not to please the parents, not to impress the neighbours, not to dodge blame.",
+   "For Mencius, that jolt was evidence. Before we work out what we might gain, some part of us already cares about a stranger.",
+   "He didn’t say people always act well. He called the feeling a sprout: real, but small, and it has to be grown. Another thinker, Xunzi, argued that human nature is bad.",
+   "Kindness may not need to be installed from outside. It may need what any seedling needs: noticing, room and daily care."
+  ],
+  "q": "When did you last feel that jolt of concern for a stranger, and what did you do next?",
+  "s": "Mencius 2A6, translated excerpts hosted by the Wabash Center; “Mencius”, Stanford Encyclopedia of Philosophy.",
+  "links": [
+   [
+    "Mencius, selections (Wabash Center)",
+    "https://www.wabashcenter.wabash.edu/syllabi/g/gier/308/menselect.htm"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/archives/spr2013/entries/mencius/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.22,
+    0.57,
+    1.8
+   ],
+   [
+    0.58,
+    0.3,
+    1.7
+   ],
+   [
+    0.68,
+    0.62,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "One Hundred Children at Play, tradition of Su Hanchen, 1100s–1200s. Cleveland Museum of Art, open access.",
+  "img": "img/mencius-well.jpg",
+  "w": 1299,
+  "h2": 1100,
+  "deep": "#302419",
+  "au": "voice/mencius-well.mp3",
+  "cue": [
+   0,
+   9.81,
+   17.11,
+   24.32,
+   34.44
+  ]
+ },
+ {
+  "id": "ghazali-dream",
+  "k": "Philosophy",
+  "added": "2026-12-27",
+  "who": "Al-Ghazali",
+  "h": "He doubted everything, for about two months",
+  "b": [
+   "About 900 years ago the Persian scholar al-Ghazali went looking for knowledge that could not be doubted. First he tested his own eyes.",
+   "A shadow looks still, yet it creeps. A star looks as small as a coin, yet astronomy showed it to be larger than the Earth.",
+   "So he turned to reason. But in a dream everything seems certain too, until you wake. What if there is a waking beyond this one?",
+   "The doubt lasted about two months. No proof cured it, he wrote. Trust in reason came back as a light that God cast into his heart.",
+   "Centuries later, Descartes used dreams to raise doubts too. Every chain of reasons starts with something you trust before you can prove it."
+  ],
+  "q": "What do you trust completely, without being able to prove it?",
+  "s": "Al-Ghazali, Deliverance from Error, excerpt at Hanover College; Internet Encyclopedia of Philosophy; 1000-Word Philosophy.",
+  "links": [
+   [
+    "Deliverance from Error (Hanover College)",
+    "https://history.hanover.edu/courses/excerpts/261ghaz.html"
+   ],
+   [
+    "Internet Encyclopedia of Philosophy",
+    "https://iep.utm.edu/al-ghazali/"
+   ],
+   [
+    "1000-Word Philosophy",
+    "https://1000wordphilosophy.com/2020/07/25/al-ghazalis-dream-argument/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.7,
+    0.32,
+    1.7
+   ],
+   [
+    0.3,
+    0.3,
+    1.5
+   ],
+   [
+    0.3,
+    0.73,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Virgil’s Tomb by Moonlight, with Silius Italicus Declaiming, Joseph Wright of Derby, 1779. The Metropolitan Museum of Art, open access.",
+  "img": "img/ghazali-dream.jpg",
+  "w": 1365,
+  "h2": 1100,
+  "deep": "#302219",
+  "au": "voice/ghazali-dream.mp3",
+  "cue": [
+   0,
+   11.18,
+   18.2,
+   25.62,
+   33.54
+  ]
+ },
+ {
+  "id": "amo-mind",
+  "k": "Philosophy",
+  "added": "2026-12-27",
+  "who": "Anton Wilhelm Amo, 1734",
+  "h": "Does your mind feel pain, or only your body?",
+  "b": [
+   "Anton Wilhelm Amo was born around 1700 in what is now Ghana. As a small child he was taken to Europe and given to a German duke.",
+   "He grew up to study at Halle and Wittenberg, and is described as the first African to earn a doctorate in philosophy at a German university.",
+   "In 1734 he defended a bold claim: the mind does not feel. Sensing happens to living bodies, and the mind is not that kind of thing.",
+   "He turned this against Descartes, who had joined mind and body closely. The mind can understand a pain, Amo argued, without suffering it.",
+   "You may not agree with him. But it helps to ask which part of a pain is the sensation, and which part is your understanding of it."
+  ],
+  "q": "When something hurts, how much is the feeling and how much is what you think about it?",
+  "s": "University of Bristol; Dwight K. Lewis Jr., Encyclopedia of Early Modern Philosophy and the Sciences, and his essay on Amo.",
+  "links": [
+   [
+    "University of Bristol",
+    "https://www.bristol.ac.uk/history/public-engagement/blackhistory/snapshots/nzimaantoniuswilhelmamoafer"
+   ],
+   [
+    "Encyclopedia of Early Modern Philosophy",
+    "https://rd.springer.com/referenceworkentry/10.1007/978-3-319-20791-9_549-1"
+   ],
+   [
+    "Dwight Lewis, essay on Amo",
+    "https://philarchive.org/archive/LEWAWA"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.8,
+    1.6
+   ],
+   [
+    0.6,
+    0.38,
+    1.6
+   ],
+   [
+    0.2,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Still Life with a Skull and a Writing Quill, Pieter Claesz, 1628. The Metropolitan Museum of Art, open access.",
+  "img": "img/amo-mind.jpg",
+  "w": 1620,
+  "h2": 1100,
+  "deep": "#302013",
+  "au": "voice/amo-mind.mp3",
+  "cue": [
+   0,
+   12.52,
+   20.8,
+   29.85,
+   38.24
+  ]
+ },
+ {
+  "id": "pascal-room",
+  "k": "Philosophy",
+  "added": "2026-12-27",
+  "who": "Blaise Pascal, Pensées",
+  "h": "Why is it so hard to sit alone in a room?",
+  "b": [
+   "Blaise Pascal, a French mathematician, left behind a pile of notes when he died in 1662. They were published in 1670 as the Pensées.",
+   "In one he traced our unhappiness to a single fact: people “cannot stay quietly in their own chamber”.",
+   "Think of a hunter, he said. He wouldn’t want the hare as a gift. It is the chase he is after, because the chase fills his mind.",
+   "Even a king left alone with nothing to distract him would be wretched. Quiet lets in the thoughts we would rather outrun.",
+   "Pascal wrote long before screens. The pull to be busy is old, and sometimes what we are chasing matters less than what we are avoiding."
+  ],
+  "q": "What comes to mind when you sit in a quiet room for ten minutes?",
+  "s": "Blaise Pascal, Pensées, on diversion; “Blaise Pascal”, Stanford Encyclopedia of Philosophy.",
+  "links": [
+   [
+    "Pascal on diversion (text)",
+    "https://gregoryblotnick.com/posts/diversion"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/pascal/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.78,
+    0.5,
+    1.5
+   ],
+   [
+    0.43,
+    0.32,
+    1.7
+   ],
+   [
+    0.43,
+    0.85,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Moonlight, Strandgade 30, Vilhelm Hammershøi, 1900–1906. The Metropolitan Museum of Art, open access.",
+  "img": "img/pascal-room.jpg",
+  "w": 1377,
+  "h2": 1100,
+  "deep": "#30231f",
+  "au": "voice/pascal-room.mp3",
+  "cue": [
+   0,
+   12.33,
+   18.54,
+   25.75,
+   32.73
+  ]
+ },
+ {
+  "id": "milinda-chariot",
+  "k": "Philosophy",
+  "added": "2026-12-27",
+  "who": "The Questions of King Milinda",
+  "h": "A monk asked a king: where is your chariot?",
+  "b": [
+   "An old Buddhist dialogue pairs a monk, Nagasena, with King Milinda, usually identified as Menander, a Greek king whose lands covered much of today’s Afghanistan and Pakistan.",
+   "Asked who he is, the monk says Nagasena is only a name. No fixed person stands behind it. The king is baffled. Then who is talking?",
+   "So the monk asks about the king’s chariot. Is it the pole? The axle? The wheels? Is it something apart from all of these? Each time: no.",
+   "The king sees where this leads. “Chariot” is what we call those parts when they come together. The monk says the same is true of him.",
+   "On this view, you are less like a thing and more like an arrangement. And an arrangement can change."
+  ],
+  "q": "If you are always changing, what makes you the same person as last year?",
+  "s": "The Questions of King Milinda, translated in Buddhist Scriptures at Sacred Texts; EBSCO Research Starters, “Menander”.",
+  "links": [
+   [
+    "Sacred Texts",
+    "https://sacred-texts.com/bud/busc/busc25.htm"
+   ],
+   [
+    "EBSCO: Menander",
+    "https://www.ebsco.com/research-starters/military-history-and-science/menander-greco-bactrian-king"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.33,
+    0.3,
+    1.6
+   ],
+   [
+    0.53,
+    0.72,
+    1.7
+   ],
+   [
+    0.68,
+    0.3,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Disputations on a Chariot, artist unknown, 1650–60. The Metropolitan Museum of Art, open access.",
+  "img": "img/milinda-chariot.jpg",
+  "w": 2394,
+  "h2": 1094,
+  "deep": "#30241d",
+  "au": "voice/milinda-chariot.mp3",
+  "cue": [
+   0,
+   13.97,
+   22.06,
+   30.21,
+   37.57
+  ]
+ },
+ {
   "id": "n-1226-king",
   "k": "Current affairs",
   "when": "2026-12-25",
