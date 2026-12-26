@@ -1,5 +1,344 @@
 [
  {
+  "id": "n-1227-boxingday",
+  "k": "Current affairs",
+  "when": "2026-12-26",
+  "who": "Boxing Day sales",
+  "h": "Spending goes up. Shopping goes down.",
+  "b": [
+   "Australians were forecast to spend about $1.64 billion in the Boxing Day sales this year, 3.6 per cent more than last year.",
+   "That sounds like growth. But prices rose faster. Annual inflation was running at 4.9 per cent.",
+   "Think of a basket that cost $100 last year. At that rate it costs almost $105 now, but spending has only grown to about $104.",
+   "So the total can hit a new high while people carry home a little less. Economists call the first number nominal and the second real.",
+   "Whenever you hear that a dollar figure is a record, ask one question. Is it more stuff, or just higher prices?"
+  ],
+  "q": "Is your pay rising faster than the things you buy?",
+  "s": "Australian Retail Council, 24 December 2026; ABC News, 24 December 2026.",
+  "links": [
+   [
+    "Australian Retail Council",
+    "https://www.retail.org.au/media/retailers-count-on-a-strong-boxing-day-turnout"
+   ],
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-boxingday.jpg",
+  "w": 1150,
+  "h2": 1399,
+  "deep": "#2c2d30",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.25,
+    0.35,
+    1.7
+   ],
+   [
+    0.25,
+    0.68,
+    1.8
+   ],
+   [
+    0.6,
+    0.5,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Apple Seller, Pierre-Auguste Renoir, c. 1890. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-boxingday.mp3",
+  "cue": [
+   0,
+   11.45,
+   18.3,
+   29.04,
+   36.76
+  ]
+ },
+ {
+  "id": "n-1227-bees",
+  "k": "Current affairs",
+  "when": "2026-12-25",
+  "who": "Sant’Angelo Limosano, Italy",
+  "h": "A tiny town asks what we owe to bees",
+  "b": [
+   "A small town in southern Italy, home to a few hundred people, is due to vote on whether to give legal rights to bees.",
+   "The proposal would recognise bees as sentient, which means able to feel. Reports say it would be a first for a town in Europe.",
+   "It includes practical steps too, such as protecting habitat, planting for pollinators and putting up bee hotels.",
+   "The idea has travelled a long way. Several towns in Peru have already granted legal rights to bees.",
+   "Laws usually protect nature because it is useful to us. This one asks a different question. Does a bee matter for its own sake?"
+  ],
+  "q": "Which living things should count, even if they are no use to us?",
+  "s": "The Guardian, republished by Organic Consumers, 25 December 2026; The Animal Reader, 26 December 2026.",
+  "links": [
+   [
+    "The Guardian, republished by Organic Consumers",
+    "https://organicconsumers.org/italian-town-votes-on-granting-rights-to-bees-as-sentient-beings-in-european-first/"
+   ],
+   [
+    "The Animal Reader",
+    "https://www.theanimalreader.com/2026/12/26/italian-town-to-vote-on-recognising-bees-as-sentient-beings/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-bees.jpg",
+  "w": 1150,
+  "h2": 1510,
+  "deep": "#30251b",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.65,
+    0.5,
+    1.7
+   ],
+   [
+    0.8,
+    0.62,
+    1.8
+   ],
+   [
+    0.35,
+    0.15,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Spring Flowers, Claude Monet, 1864. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-bees.mp3",
+  "cue": [
+   0,
+   9.98,
+   17.73,
+   24.62,
+   31.0
+  ]
+ },
+ {
+  "id": "n-1227-cash",
+  "k": "Current affairs",
+  "when": "2026-12-24",
+  "who": "Canada",
+  "h": "Told to keep a little cash, many went at once",
+  "b": [
+   "Canada’s government has published a checklist for digital disruptions. One tip is to keep a small amount of cash at home.",
+   "Prime Minister Mark Carney said a modest amount, and stressed that the advice did not mean an attack was about to happen.",
+   "Then some bank branches ran short. Global News reported that one in Ottawa was out of 5 and 10 dollar notes.",
+   "No one had to panic for that to happen. A branch holds enough for a normal day, not for many people taking out a bit extra.",
+   "Good advice for one person can strain a system when everyone follows it in the same week. Being ready works best done early and slowly."
+  ],
+  "q": "What could you prepare now, while nobody else is rushing?",
+  "s": "Quartz, 18 and 24 December 2026; Trending Topics, 25 December 2026, both citing Global News on the branches.",
+  "links": [
+   [
+    "Quartz, on the branches",
+    "https://qz.com/canadian-bank-branches-run-out-cash-cyberattack-warning-122426"
+   ],
+   [
+    "Quartz, on the checklist",
+    "https://qz.com/canada-recommendations-to-prepare-for-a-digital-disruption"
+   ],
+   [
+    "Trending Topics",
+    "https://www.trendingtopics.eu/canada-ai-cyberattacks-banks-cash/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-cash.jpg",
+  "w": 1580,
+  "h2": 1100,
+  "deep": "#302a2c",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.68,
+    0.75,
+    1.8
+   ],
+   [
+    0.5,
+    0.85,
+    1.8
+   ],
+   [
+    0.25,
+    0.45,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Pie Wagon, Carl Gaertner, c. 1926. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-cash.mp3",
+  "cue": [
+   0,
+   10.2,
+   16.94,
+   23.94,
+   31.49
+  ]
+ },
+ {
+  "id": "n-1227-hobart",
+  "k": "Current affairs",
+  "when": "2026-12-26",
+  "who": "Sydney to Hobart",
+  "h": "The race where first isn’t the only winner",
+  "b": [
+   "Ninety-one yachts left Sydney Harbour on Boxing Day, bound for Hobart. It is the 81st running of the race.",
+   "The course is 628 nautical miles, or 1,163 kilometres, and it crosses Bass Strait. The first race, in 1945, had just nine boats.",
+   "The first boat to finish takes line honours. That usually suits the giants, which are about 30 metres long.",
+   "But there is a second prize for the overall winner. Each boat’s time is adjusted by a handicap, so a small crew can beat a giant.",
+   "Many sailors see that one as the truer test. It asks not who was fastest, but who did the most with what they had."
+  ],
+  "q": "Where in life would a handicap show you a different winner?",
+  "s": "ABC News, 26 December 2026; Associated Press via Click2Houston, 26 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+   ],
+   [
+    "Associated Press via Click2Houston",
+    "https://www.click2houston.com/sports/2026/12/26/tribeca-loyal-first-out-of-the-harbor-in-the-annual-sydney-to-hobart-yacht-race/"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-hobart.jpg",
+  "w": 2292,
+  "h2": 1100,
+  "deep": "#302f2e",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.1,
+    0.55,
+    1.6
+   ],
+   [
+    0.57,
+    0.5,
+    1.8
+   ],
+   [
+    0.25,
+    0.75,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Finish—First International Race for America’s Cup, August 8, 1870, Samuel Colman, 1870. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1227-hobart.mp3",
+  "cue": [
+   0,
+   9.77,
+   21.97,
+   28.4,
+   36.34
+  ]
+ },
+ {
+  "id": "n-1227-rav4",
+  "k": "Current affairs",
+  "when": "2026-12-24",
+  "who": "Queensland Police",
+  "h": "Five seats, but only two people allowed",
+  "b": [
+   "Queensland Police have told officers to carry no more than two people in their Toyota RAV4 patrol cars, unless a senior officer approves it.",
+   "The problem is weight. With all the police gear fitted, each car has 341 kilograms to spare before it goes over its limit.",
+   "Officers, their equipment and anyone in custody all have to fit inside that number. It goes faster than you would think.",
+   "The police union says it raised safety concerns before the cars were bought. Police leaders say they take such concerns very seriously.",
+   "Every vehicle has two limits, the seats you can count and the weight you can’t see. The hidden limit is often the one that matters."
+  ],
+  "q": "What hidden limit are you closest to reaching?",
+  "s": "ABC News, 24 December 2026; NCA NewsWire via Yahoo News Australia, 24 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-24/queensland-police-rav4-weight-issues/107534130"
+   ],
+   [
+    "NCA NewsWire via Yahoo News Australia",
+    "https://au.news.yahoo.com/insane-two-person-ban-cop-044526357.html"
+   ]
+  ],
+  "added": "2026-12-27",
+  "img": "img/n-1227-rav4.jpg",
+  "w": 2134,
+  "h2": 1100,
+  "deep": "#302921",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.62,
+    0.8,
+    1.8
+   ],
+   [
+    0.35,
+    0.75,
+    1.7
+   ],
+   [
+    0.85,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Landscape with Haywain, Worthington Whittredge, 1861. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1227-rav4.mp3",
+  "cue": [
+   0,
+   11.69,
+   20.14,
+   27.03,
+   35.33
+  ]
+ },
+ {
   "id": "n-1227-windfarm",
   "k": "Politics",
   "when": "2026-12-24",
