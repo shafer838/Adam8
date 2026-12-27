@@ -1,5 +1,325 @@
 [
  {
+  "id": "n-1228-supermoon",
+  "k": "Science",
+  "when": "2026-12-24",
+  "who": "The Moon",
+  "h": "The closest full moon since 2018",
+  "b": [
+   "The full moon on Christmas Eve was the closest of 2026. It was about 356,700 kilometres away, the nearest full moon since January 2018.",
+   "The Moon’s path around us is not a perfect circle. It is a slight oval, so its distance swings between about 356,000 and 406,000 kilometres.",
+   "When a full moon falls near the closest point, people call it a supermoon. That is a popular name, not an official term in astronomy.",
+   "This one looked about 14 per cent wider than the farthest full moon of the year. Side by side you would notice. Alone in the sky, it is hard to tell.",
+   "And the giant moon you see near the horizon? That is your brain. A photo shows it is no wider there. Sometimes the biggest change is in the viewer."
+  ],
+  "q": "What else looks bigger to you because of what is next to it?",
+  "s": "The Watchers, 4 December 2026; Astrometrik, guide to the 24 December 2026 supermoon.",
+  "links": [
+   [
+    "The Watchers",
+    "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/"
+   ],
+   [
+    "Astrometrik",
+    "https://astrometrik.com/space-news/supermoon-2026-12-24/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-supermoon.jpg",
+  "w": 2042,
+  "h2": 1100,
+  "deep": "#30271d",
+  "f": [
+   [
+    0.47,
+    0.45,
+    1.2
+   ],
+   [
+    0.46,
+    0.45,
+    1.8
+   ],
+   [
+    0.55,
+    0.3,
+    1.6
+   ],
+   [
+    0.47,
+    0.9,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Moonrise, Henri-Joseph Harpignies, 1885. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-supermoon.mp3",
+  "cue": [
+   0,
+   14.5,
+   25.84,
+   33.82,
+   42.78
+  ]
+ },
+ {
+  "id": "n-1228-elnino",
+  "k": "Science",
+  "when": "2026-12-27",
+  "who": "Climate and chance",
+  "h": "El Niño loads the dice. It doesn’t pick the number",
+  "b": [
+   "El Niño is a warming of the Pacific Ocean that often brings dry weather to eastern Australia. A strong one was forecast for this year.",
+   "Many farmers in South Australia braced for a very dry finish to 2026. It did not come.",
+   "A climate scientist in Adelaide checked the rainfall for every El Niño on record. Many of them were wet there, and a lot were about average.",
+   "The link is stronger in the east. The Bureau of Meteorology also warns that no two of these events are the same.",
+   "A pattern can be real and still not tell you what happens next, or what happens where you live. It shifts the odds. It does not make a promise."
+  ],
+  "q": "When did you last treat a likely thing as a certain one?",
+  "s": "ABC News, 27 December 2026; Bureau of Meteorology, updated 17 September 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252"
+   ],
+   [
+    "Bureau of Meteorology",
+    "https://www.bom.gov.au/news-and-media/el-nino-what-it-means-for-australias-climate"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-elnino.jpg",
+  "w": 1664,
+  "h2": 1100,
+  "deep": "#302413",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.45,
+    0.88,
+    1.8
+   ],
+   [
+    0.5,
+    0.25,
+    1.6
+   ],
+   [
+    0.65,
+    0.6,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Wheat Field, George Inness, c. 1875–77. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1228-elnino.mp3",
+  "cue": [
+   0,
+   11.71,
+   18.28,
+   26.86,
+   33.78
+  ]
+ },
+ {
+  "id": "stone-flower",
+  "k": "Science",
+  "who": "A flower from the age of dinosaurs",
+  "h": "The flower that waited inside a museum rock",
+  "b": [
+   "In the late 1800s, a rock full of plant fossils from Kansas went into a museum collection. For more than 130 years, nobody knew what else was inside.",
+   "Then a scientist borrowed it to study a different fossil flower. He scanned the rock with X-rays, and by chance saw a tiny flower shape hidden within.",
+   "There was no flower left, only a flower-shaped gap about 100 million years old. The sediment had hardened around it before it rotted away.",
+   "By flipping the scan inside out, the team rebuilt it. It is smaller than a grain of rice, with three petals. They think it was probably a kind of palm.",
+   "The discovery was not in a jungle. It was already in a museum. Sometimes you don’t need a new thing to look at, just a new way to look."
+  ],
+  "q": "What do you already own that might reward a second look?",
+  "s": "Royal Botanic Gardens, Kew, via ScienceDaily, 25 December 2026; study in the American Journal of Botany, 2026.",
+  "links": [
+   [
+    "ScienceDaily, from Kew",
+    "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/stone-flower.jpg",
+  "w": 1380,
+  "h2": 1100,
+  "deep": "#302619",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.6,
+    0.25,
+    1.7
+   ],
+   [
+    0.52,
+    0.6,
+    1.8
+   ],
+   [
+    0.25,
+    0.45,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Study of Palm Trees, Jean-Léon Gérôme, 1855/56. The Metropolitan Museum of Art, open access.",
+  "au": "voice/stone-flower.mp3",
+  "cue": [
+   0,
+   13.59,
+   22.29,
+   30.81,
+   39.28
+  ]
+ },
+ {
+  "id": "ice-nursery",
+  "k": "Science",
+  "who": "Under the Arctic sea ice",
+  "h": "The dark, frozen place that works as a nursery",
+  "b": [
+   "In the Arctic winter the sun does not rise for months. Under the sea ice there is almost no plant food. It sounds like a place to leave.",
+   "Scientists on a ship frozen into the ice sent a robot vehicle beneath it, towing a fine net. They sampled the water there for eight months.",
+   "You might expect little life in the dark. But the tiny drifting animals called zooplankton stayed almost as common in winter as they were in autumn.",
+   "Many slow their bodies down and live on stored energy. Some even swim up from the deep, because in the dark fewer hunters can see them.",
+   "So the ice is a pantry in autumn, a shelter in winter and a nursery in spring. A place that looks empty may just be busy in a way you can’t see."
+  ],
+  "q": "What have you written off as empty without really checking?",
+  "s": "Alfred Wegener Institute, via ScienceDaily, 26 December 2026; study in Nature Ecology and Evolution, 2026.",
+  "links": [
+   [
+    "ScienceDaily, from the Alfred Wegener Institute",
+    "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/ice-nursery.jpg",
+  "w": 1776,
+  "h2": 1100,
+  "deep": "#302113",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.36,
+    0.5,
+    1.8
+   ],
+   [
+    0.4,
+    0.85,
+    1.8
+   ],
+   [
+    0.8,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "An Incident of Whaling, William Bradford, 1880s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/ice-nursery.mp3",
+  "cue": [
+   0,
+   11.07,
+   19.5,
+   28.18,
+   36.08
+  ]
+ },
+ {
+  "id": "faint-supernova",
+  "k": "Science",
+  "who": "Supernova 2024vjm",
+  "h": "The star explosion too weak to fade fast",
+  "b": [
+   "Some stars end in a huge explosion called a supernova. For more than 30 years there has been a handy rule: the fainter the blast, the faster it fades.",
+   "Then a telescope in Chile caught one of the faintest ever seen, about 30 million light years away. It should have vanished quickly. It kept glowing.",
+   "The answer was in the debris. It crept out at about 3,000 kilometres a second. In a normal blast of this type it goes about three times faster.",
+   "Because the cloud spread so slowly, it stayed thick, and the light was trapped inside. It took more than 70 days to leak out properly.",
+   "The rule was not useless. It worked for the stars it was built from. The odd case is how you find out where a rule stops."
+  ],
+  "q": "Which of your rules of thumb has never met an odd case?",
+  "s": "Weizmann Institute of Science, via SciTechDaily, 23 December 2026; study in Nature Astronomy, 26 November 2026.",
+  "links": [
+   [
+    "SciTechDaily, from the Weizmann Institute",
+    "https://scitechdaily.com/the-faintest-supernova-ever-seen-just-broke-a-30-year-cosmic-rule/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/faint-supernova.jpg",
+  "w": 1561,
+  "h2": 1100,
+  "deep": "#30211f",
+  "f": [
+   [
+    0.4,
+    0.4,
+    1.1
+   ],
+   [
+    0.3,
+    0.25,
+    1.8
+   ],
+   [
+    0.45,
+    0.45,
+    1.7
+   ],
+   [
+    0.42,
+    0.8,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Mount Vesuvius at Midnight, Albert Bierstadt, 1868. Cleveland Museum of Art, open access.",
+  "au": "voice/faint-supernova.mp3",
+  "cue": [
+   0,
+   12.39,
+   21.18,
+   30.34,
+   38.56
+  ]
+ },
+ {
   "id": "n-1228-stadium",
   "k": "Politics",
   "when": "2026-12-27",
