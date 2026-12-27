@@ -1,5 +1,339 @@
 [
  {
+  "id": "popol-pots",
+  "k": "Great books",
+  "added": "2026-12-28",
+  "who": "The Popol Vuh, a Maya sacred book",
+  "h": "The day the pots and pans fought back",
+  "b": [
+   "The Popol Vuh is a sacred book of the Maya people of Guatemala. It tells how the gods kept failing in their attempts to make human beings.",
+   "People made of mud went soft and fell apart. People carved from wood looked and talked like us, but they had no understanding and forgot who had made them.",
+   "So everything turned on them. You ate us, said their dogs, and now we will eat you. Their grinding stones and cooking pots attacked them too.",
+   "A flood destroyed them. All that is left of them, the book says, are the monkeys in the forest. Later the gods made people again, this time from maize.",
+   "The wooden people could speak, but they never remembered their makers or cared for what served them. In this story, being human takes more than looking the part."
+  ],
+  "q": "What do you use every day without a thought of thanks?",
+  "s": "Popol Vuh, translated by Allen Christenson; Penn Museum, Expedition magazine; Lewis Spence, The Popol Vuh, 1908.",
+  "links": [
+   [
+    "Popol Vuh, literal translation (Mesoweb)",
+    "https://www.mesoweb.com/publications/Christenson/PV-Literal.pdf"
+   ],
+   [
+    "The Popol Vuh (Penn Museum)",
+    "https://www.penn.museum/sites/expedition/the-popol-vuh/"
+   ],
+   [
+    "The Popol Vuh, Lewis Spence (Project Gutenberg)",
+    "https://gutenberg.org/cache/epub/56550/pg56550-images.html"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.4,
+    1
+   ],
+   [
+    0.5,
+    0.18,
+    1.7
+   ],
+   [
+    0.35,
+    0.8,
+    1.6
+   ],
+   [
+    0.8,
+    0.27,
+    1.8
+   ],
+   [
+    0.5,
+    0.45,
+    1
+   ]
+  ],
+  "art": "Monkeys by a Stream, Nagasawa Rosetsu, c. 1796. Cleveland Museum of Art, open access.",
+  "img": "img/popol-pots.jpg",
+  "w": 1150,
+  "h2": 1929,
+  "deep": "#302c28",
+  "au": "voice/popol-pots.mp3",
+  "cue": [
+   0,
+   11.01,
+   19.84,
+   27.76,
+   36.44
+  ]
+ },
+ {
+  "id": "achebe-paragraph",
+  "k": "Great books",
+  "added": "2026-12-28",
+  "who": "Chinua Achebe, Things Fall Apart",
+  "h": "A whole life, cut down to one paragraph",
+  "b": [
+   "The 1958 novel Things Fall Apart follows Okonkwo, a proud man in an Igbo village in Nigeria, as missionaries and British rule arrive.",
+   "For almost the whole book we see his world from the inside: its families, its customs, its strengths and its faults.",
+   "Then, right at the end, the book switches to the eyes of a British official who is planning to write a book of his own.",
+   "Okonkwo’s story might fill a chapter, the official thinks. No, perhaps just a reasonable paragraph. We have spent an entire novel learning how much that leaves out.",
+   "Any short account of a person was written by somebody, for some purpose. Ask who is telling the story, and what they didn’t bother to find out."
+  ],
+  "q": "Whose story do you know only as a paragraph?",
+  "s": "SparkNotes, What Does the Ending Mean?; study notes on the novel, University of Texas at Austin.",
+  "links": [
+   [
+    "What does the ending mean? (SparkNotes)",
+    "https://www.sparknotes.com/lit/things/what-does-the-ending-mean/"
+   ],
+   [
+    "Things Fall Apart study notes (University of Texas at Austin)",
+    "https://www.laits.utexas.edu/doherty/tfa3.html"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.27,
+    1.7
+   ],
+   [
+    0.15,
+    0.85,
+    1.8
+   ],
+   [
+    0.3,
+    0.88,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Guillaume Budé (1467–1540), Jean Clouet, ca. 1536. The Metropolitan Museum of Art, open access.",
+  "img": "img/achebe-paragraph.jpg",
+  "w": 1150,
+  "h2": 1319,
+  "deep": "#1d2b30",
+  "au": "voice/achebe-paragraph.mp3",
+  "cue": [
+   0,
+   11.99,
+   18.69,
+   24.92,
+   34.59
+  ]
+ },
+ {
+  "id": "shonagon-lists",
+  "k": "Great books",
+  "added": "2026-12-28",
+  "who": "Sei Shonagon, The Pillow Book",
+  "h": "She filled a gift of paper with lists",
+  "b": [
+   "Around the year 1000, Sei Shonagon served an empress at the Japanese court. When the empress was given a bundle of notebooks, Sei said they should be made into a pillow.",
+   "Very well, said the empress, you may have them. Sei filled them with more than 300 pieces: gossip, the seasons, small scenes and a great many lists.",
+   "One list is called Hateful Things. It includes fleas, loud drunks, badly behaved visitors, and a lover who keeps praising a woman he used to know.",
+   "She wrote it for fun, she said, putting down whatever came to mind. She was horrified when a visitor picked up the notebook and took it away.",
+   "A thousand years later people still read it. You don’t need a grand subject to write something that lasts. You need to notice small things, and be honest about them."
+  ],
+  "q": "What would be on your own list of hateful things?",
+  "s": "World History Encyclopedia, The Pillow Book; EBSCO Research Starters, The Pillow Book.",
+  "links": [
+   [
+    "The Pillow Book (World History Encyclopedia)",
+    "https://www.worldhistory.org/The_Pillow_Book/"
+   ],
+   [
+    "The Pillow Book (EBSCO)",
+    "https://www.ebsco.com/research-starters/literature-and-writing/pillow-book"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.6,
+    1
+   ],
+   [
+    0.2,
+    0.7,
+    1.8
+   ],
+   [
+    0.4,
+    0.72,
+    1.8
+   ],
+   [
+    0.8,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.6,
+    1.05
+   ]
+  ],
+  "art": "Scene from The Tale of Genji: Chapter 4, “Evening Face” (Yūgao), Tosa School, 17th century. The Metropolitan Museum of Art, open access.",
+  "img": "img/shonagon-lists.jpg",
+  "w": 794,
+  "h2": 790,
+  "deep": "#302518",
+  "au": "voice/shonagon-lists.mp3",
+  "cue": [
+   0,
+   12.39,
+   21.4,
+   30.13,
+   38.15
+  ]
+ },
+ {
+  "id": "oven-heaven",
+  "k": "Great books",
+  "added": "2026-12-28",
+  "who": "The Talmud, Bava Metzia",
+  "h": "The rabbis who overruled a voice from heaven",
+  "b": [
+   "The Talmud tells of a dispute about whether an oven was ritually pure. Rabbi Eliezer stood alone against the other sages, so he called on miracles.",
+   "If I am right, he said, this carob tree will prove it. The tree leapt a hundred cubits. A stream ran backwards. The walls of the study hall began to fall.",
+   "Then a voice from heaven took his side. Rabbi Joshua stood up and answered with words from the Torah: “It is not in heaven.”",
+   "The law had been given to people, so the majority would decide. And God, the story says, smiled and said: my children have defeated me.",
+   "But the story turns sad. The sages banish Rabbi Eliezer, and grief and harm follow. You can win an argument fairly and still owe kindness to the one who lost."
+  ],
+  "q": "When did you last win an argument but hurt someone?",
+  "s": "Babylonian Talmud, Bava Metzia 59b, at Sefaria; My Jewish Learning.",
+  "links": [
+   [
+    "Bava Metzia 59b, source sheet (Sefaria)",
+    "https://voices.sefaria.org/sheets/144163"
+   ],
+   [
+    "Bava Metzia 59 (My Jewish Learning)",
+    "https://www.myjewishlearning.com/article/bava-metzia-59/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.45,
+    0.3,
+    1.5
+   ],
+   [
+    0.8,
+    0.14,
+    1.8
+   ],
+   [
+    0.8,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Cypresses, Vincent van Gogh, 1889. The Metropolitan Museum of Art, open access.",
+  "img": "img/oven-heaven.jpg",
+  "w": 1150,
+  "h2": 1447,
+  "deep": "#273020",
+  "au": "voice/oven-heaven.mp3",
+  "cue": [
+   0,
+   11.67,
+   20.78,
+   27.97,
+   36.21
+  ]
+ },
+ {
+  "id": "ivan-caius",
+  "k": "Great books",
+  "added": "2026-12-28",
+  "who": "Leo Tolstoy, The Death of Ivan Ilyich",
+  "h": "He knew that everyone dies, except him",
+  "b": [
+   "In Tolstoy’s The Death of Ivan Ilyich, a successful judge knocks his side while hanging curtains. Slowly he begins to see that he is dying.",
+   "He remembers an example from his logic textbook: Caius is a man, men are mortal, therefore Caius is mortal. It had always seemed correct, for Caius.",
+   "But he is not Caius. He was once little Vanya, who loved the smell of a striped leather ball. How can it be right for that Vanya to die?",
+   "His family pretends he is only ill, and the lie torments him. His comfort is Gerasim, a servant who says plainly that we all die, and is glad to help.",
+   "Knowing a fact about everyone isn’t the same as knowing it about yourself. And someone in trouble may need honesty more than they need cheering up."
+  ],
+  "q": "What do you know is true for everyone, but not quite believe about yourself?",
+  "s": "Leo Tolstoy, The Death of Ivan Ilyich, chapter 6 at the Marxists Internet Archive, and full text at the University of Minnesota.",
+  "links": [
+   [
+    "Chapter 6 (Marxists Internet Archive)",
+    "https://www.marxists.org/archive/tolstoy/1886/death-of-ivan-ilyich/chapter-6.html"
+   ],
+   [
+    "Full text in English (University of Minnesota)",
+    "https://open.lib.umn.edu/ivanilich/chapter/full-text-english/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.55,
+    1
+   ],
+   [
+    0.48,
+    0.4,
+    1.8
+   ],
+   [
+    0.28,
+    0.55,
+    1.8
+   ],
+   [
+    0.4,
+    0.73,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Portrait of a Boy, Louis Léopold Boilly, ca. 1805. The Metropolitan Museum of Art, open access.",
+  "img": "img/ivan-caius.jpg",
+  "w": 1150,
+  "h2": 1411,
+  "deep": "#30201a",
+  "au": "voice/ivan-caius.mp3",
+  "cue": [
+   0,
+   11.6,
+   20.67,
+   28.48,
+   38.04
+  ]
+ },
+ {
   "id": "wang-bamboo",
   "k": "Philosophy",
   "added": "2026-12-28",
