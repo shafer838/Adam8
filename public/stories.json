@@ -1,5 +1,351 @@
 [
  {
+  "id": "eight-hours",
+  "k": "History",
+  "added": "2026-12-28",
+  "who": "Melbourne, 21 April 1856",
+  "h": "They put down their tools and won the evening",
+  "b": [
+   "On 21 April 1856, stonemasons building the University of Melbourne put down their tools and marched to Parliament House, gathering others on the way.",
+   "They wanted an eight-hour day for the same pay they had been getting for ten. Their leader, James Stephens, said it was a burning hot day and a good occasion.",
+   "Their case wasn’t only about heat and tired bodies. With some free time, they said, a worker could learn, and be a better parent and citizen.",
+   "The masons won. But most workers, including women and children, went on working longer for less. Victoria’s Eight Hours Act came only in 1916.",
+   "Their slogan was eight hours’ labour, eight hours’ recreation, eight hours’ rest. Free evenings can feel natural, but somebody had to ask for them."
+  ],
+  "q": "What do you enjoy that strangers once had to fight for?",
+  "s": "National Museum of Australia; State Library of Victoria; University of Melbourne Archives.",
+  "links": [
+   [
+    "Eight-hour day (National Museum of Australia)",
+    "https://nma.gov.au/defining-moments/resources/eight-hour-day"
+   ],
+   [
+    "Winning the 8-hour day (State Library of Victoria)",
+    "https://ergo.slv.vic.gov.au/explore-history/fight-rights/workers-rights/winning-8-hour-day"
+   ],
+   [
+    "Eight-hour day movement (University of Melbourne)",
+    "https://library.unimelb.edu.au/asc/whats-on/exhibitions/primary-sources-50-years-of-the-archives/the_stories/eight-hour_day_movement"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.88,
+    0.72,
+    1.7
+   ],
+   [
+    0.55,
+    0.5,
+    1.8
+   ],
+   [
+    0.08,
+    0.72,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "The Large Plane Trees (Road Menders at Saint-Rémy), Vincent van Gogh, 1889. Cleveland Museum of Art, open access.",
+  "img": "img/eight-hours.jpg",
+  "w": 1377,
+  "h2": 1100,
+  "deep": "#302b1e",
+  "au": "voice/eight-hours.mp3",
+  "cue": [
+   0,
+   13.03,
+   21.87,
+   29.91,
+   39.39
+  ]
+ },
+ {
+  "id": "great-zimbabwe",
+  "k": "History",
+  "added": "2026-12-28",
+  "who": "Great Zimbabwe",
+  "h": "The ruins whose builders were denied the credit",
+  "b": [
+   "Great Zimbabwe is a stone city in southern Africa. It was built by the Shona people, most of it between about 1300 and 1450.",
+   "When Europeans reached it in the late 1800s, some refused to believe that. They gave the credit to the Phoenicians, or to a queen from the Bible.",
+   "In 1905 an archaeologist found that the city was medieval, with local African work in its oldest layers. The old story lived on, so in 1929 Gertrude Caton-Thompson dug again.",
+   "With an all-woman team she reached the same answer: medieval, and African. Even so, decades later, tour guides were still telling the myth.",
+   "In 1980 a newly independent country took the name Zimbabwe. When good evidence keeps being ignored, ask who would rather it weren’t true."
+  ],
+  "q": "What evidence would you find hardest to accept?",
+  "s": "World History Encyclopedia; TrowelBlazers; The Spectator, 21 December 1929.",
+  "links": [
+   [
+    "The Impact of Prejudice on the History of Great Zimbabwe (World History Encyclopedia)",
+    "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/"
+   ],
+   [
+    "Gertrude Caton-Thompson (TrowelBlazers)",
+    "https://trowelblazers.com/2014/05/09/gertrude-caton-thompson/"
+   ],
+   [
+    "The Spectator, 21 December 1929",
+    "https://archive.spectator.co.uk/article/21st-december-1929/20/the-fmal-verdict-on-zimbabwe-in-rhodesia-is-given-"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.2,
+    0.4,
+    1.5
+   ],
+   [
+    0.8,
+    0.8,
+    1.7
+   ],
+   [
+    0.85,
+    0.52,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Ruins of an Ancient City, John Martin, c. 1810–20 (an imagined city). Cleveland Museum of Art, open access.",
+  "img": "img/great-zimbabwe.jpg",
+  "w": 1369,
+  "h2": 1100,
+  "deep": "#302b24",
+  "au": "voice/great-zimbabwe.mp3",
+  "cue": [
+   0,
+   11.9,
+   20.86,
+   33.33,
+   41.84
+  ]
+ },
+ {
+  "id": "montagu-smallpox",
+  "k": "History",
+  "added": "2026-12-28",
+  "who": "Lady Mary Wortley Montagu, 1721",
+  "h": "She learned a smallpox defence from old women",
+  "b": [
+   "In 1715 Lady Mary Wortley Montagu survived smallpox, the disease that had killed her brother. Soon afterwards she went to live in Turkey.",
+   "There, she wrote, old women came each autumn with a nutshell of matter from a mild case of smallpox. They put a little under the skin, and people were soon well again.",
+   "She had her young son treated there. In 1721, with smallpox raging in England, she persuaded a reluctant surgeon to do the same for her daughter.",
+   "Critics attacked her, but the idea spread, even to royal children. It had real risks. About 2 or 3 in 100 died of it, though smallpox itself killed far more.",
+   "A safer method, vaccination, followed from Edward Jenner’s work in 1796. Good ideas can come from people the experts never think to ask."
+  ],
+  "q": "Who around you knows something that experts have missed?",
+  "s": "Lady Mary’s letter from Adrianople, Fordham University; The Royal Society; Hektoen International.",
+  "links": [
+   [
+    "Lady Mary’s letter (Fordham University)",
+    "https://sourcebooks.web.fordham.edu/mod/montagu-smallpox.asp"
+   ],
+   [
+    "Lady Mary’s letters (The Royal Society)",
+    "https://royalsociety.org/blog/2024/04/lady-marys-letters"
+   ],
+   [
+    "Lady Mary Wortley Montagu and smallpox (Hektoen International)",
+    "https://hekint.org/2020/07/13/lady-mary-wortley-montagu-and-smallpox/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.5,
+    0.27,
+    1.8
+   ],
+   [
+    0.15,
+    0.75,
+    1.7
+   ],
+   [
+    0.75,
+    0.5,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Young Eastern Woman, Friedrich Amerling, 1838. Cleveland Museum of Art, open access.",
+  "img": "img/montagu-smallpox.jpg",
+  "w": 1150,
+  "h2": 1428,
+  "deep": "#302414",
+  "au": "voice/montagu-smallpox.mp3",
+  "cue": [
+   0,
+   12.39,
+   21.74,
+   31.36,
+   41.56
+  ]
+ },
+ {
+  "id": "silk-monks",
+  "k": "History",
+  "added": "2026-12-28",
+  "who": "Justinian and the silkworms, 500s",
+  "h": "The monks who brought an emperor silkworm eggs",
+  "b": [
+   "About 1,500 years ago the emperor Justinian ruled from Constantinople. His people loved silk, but they had to buy it through their rivals, the Persians.",
+   "Then, wrote the historian Procopius, some monks came to see him. They had lived in a distant land called Serinda, and they knew that silk is made by worms.",
+   "Live worms would not survive the trip, they said, but eggs might. Promised great rewards, they went back for some, and hatched them in the warmth of dung.",
+   "A later writer had the eggs hidden inside a walking stick. Some historians now see tales of silk smuggling as more legend than fact.",
+   "Procopius says that silk was made in Roman lands from then on. A business built on a secret lasts only until somebody shares it."
+  ],
+  "q": "What works only because few people know how it is done?",
+  "s": "Procopius, Fordham University; American Historical Association, Legendary Silk Heists, 2024.",
+  "links": [
+   [
+    "Procopius on silk (Fordham University)",
+    "https://sourcebooks.web.fordham.edu/source/550byzsilk.asp"
+   ],
+   [
+    "Legendary Silk Heists (American Historical Association)",
+    "https://www.historians.org/resource/legendary-silk-heists/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.45,
+    1
+   ],
+   [
+    0.43,
+    0.2,
+    1.8
+   ],
+   [
+    0.62,
+    0.36,
+    1.8
+   ],
+   [
+    0.45,
+    0.75,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Emperor Justinian Receiving the First Imported Silkworm Eggs from Nestorian Monks, Karel van Mallery, ca. 1595. The Metropolitan Museum of Art, open access.",
+  "img": "img/silk-monks.jpg",
+  "w": 1472,
+  "h2": 1100,
+  "deep": "#302b24",
+  "au": "voice/silk-monks.mp3",
+  "cue": [
+   0,
+   13.18,
+   22.61,
+   30.51,
+   38.77
+  ]
+ },
+ {
+  "id": "sugihara-visas",
+  "k": "History",
+  "added": "2026-12-28",
+  "who": "Chiune Sugihara, Lithuania, 1940",
+  "h": "The diplomat who kept writing visas",
+  "b": [
+   "In the summer of 1940, Jewish refugees gathered at the Japanese consulate in Lithuania. They were desperate for a way out of Europe.",
+   "A Dutch official, Jan Zwartendijk, gave them notes saying they needed no entry visa for the island of Curaçao. To get there, they had to pass through Japan.",
+   "Japan’s consul, Sugihara, asked Tokyo to relax its rules. Tokyo would not. He wrote the visas anyway, for more than 2,000 people.",
+   "Many crossed Russia by train and reached Japan by sea. After the war he lost his post. He believed the visas were why. Other records point to staff cuts.",
+   "Israel’s Holocaust memorial, Yad Vashem, later honoured both men. Neither was powerful. Each used the one small thing his job let him do."
+  ],
+  "q": "What small power do you have that could matter to someone else?",
+  "s": "United States Holocaust Memorial Museum; Yad Vashem, on Sugihara and on Zwartendijk.",
+  "links": [
+   [
+    "Chiune Sugihara (US Holocaust Memorial Museum)",
+    "https://encyclopedia.ushmm.org/content/en/article/chiune-sempo-sugihara"
+   ],
+   [
+    "Visas to Japan (Yad Vashem)",
+    "https://www.yadvashem.org/righteous/stories/sugihara"
+   ],
+   [
+    "Jan Zwartendijk (Yad Vashem)",
+    "https://yadvashem.org/righteous/stories/zwartendijk"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.37,
+    0.3,
+    1.7
+   ],
+   [
+    0.66,
+    0.52,
+    1.8
+   ],
+   [
+    0.8,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Ship by Moonlight, Ivan Konstantinovich Aivazovsky, undated. The Metropolitan Museum of Art, open access.",
+  "img": "img/sugihara-visas.jpg",
+  "w": 1693,
+  "h2": 1100,
+  "deep": "#26302c",
+  "au": "voice/sugihara-visas.mp3",
+  "cue": [
+   0,
+   11.28,
+   20.48,
+   29.61,
+   39.24
+  ]
+ },
+ {
   "id": "popol-pots",
   "k": "Great books",
   "added": "2026-12-28",
