@@ -1,5 +1,348 @@
 [
  {
+  "id": "n-1228-stadium",
+  "k": "Politics",
+  "when": "2026-12-27",
+  "who": "Hobart, Tasmania",
+  "h": "You can read the contract, except for most of it",
+  "b": [
+   "Tasmania has published the contract for Hobart’s new football stadium, worth $1.25 billion. It runs to 1,453 pages, and more than two-thirds are blacked out.",
+   "A list of the hidden parts could stay secret for 12 years after the stadium is finished. It is due to be finished late in 2030.",
+   "The government says the blacked-out parts protect security, safety and business details, and that showing them could weaken later deals with subcontractors.",
+   "Critics say public money on public land means the public should see where it goes. One independent MP plans a bill to cancel the approval. Labor still backs the project.",
+   "Being open and getting a good price can pull against each other. The fair question is not only what is hidden, but who decides, and for how long."
+  ],
+  "q": "When public money is spent, what should be allowed to stay private?",
+  "s": "ABC News, 27 December 2026; AAP via Yahoo News Australia, 27 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838"
+   ],
+   [
+    "AAP via Yahoo News",
+    "https://au.news.yahoo.com/heavily-redacted-stadium-deal-fuels-052635046.html"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-stadium.jpg",
+  "w": 1150,
+  "h2": 1378,
+  "deep": "#302013",
+  "f": [
+   [
+    0.5,
+    0.4,
+    1.1
+   ],
+   [
+    0.52,
+    0.38,
+    1.7
+   ],
+   [
+    0.68,
+    0.3,
+    1.8
+   ],
+   [
+    0.2,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Artist’s Letter Rack, William Michael Harnett, 1879. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-stadium.mp3",
+  "cue": [
+   0,
+   15.72,
+   24.13,
+   33.22,
+   43.76
+  ]
+ },
+ {
+  "id": "n-1228-japan",
+  "k": "Politics",
+  "when": "2026-12-25",
+  "who": "Japan",
+  "h": "A record budget, and a rising bill for old debts",
+  "b": [
+   "Japan’s cabinet has approved a draft budget of about 151.7 trillion yen for the year from April. It is the biggest starting budget the country has had.",
+   "Pensions, health and other social security take the largest share, about 41.5 trillion yen. Defence gets about 13.4 trillion.",
+   "Paying for past borrowing costs about 34.7 trillion, more than twice the defence budget. That bill is growing as interest rates rise.",
+   "The government says steady growth will make the finances healthier, and new borrowing stays under its own limit. Critics worry about higher spending and a tax cut with no clear funding.",
+   "A budget is a record of choices, including old ones. Money borrowed years ago still takes its seat at the table. Parliament must now decide."
+  ],
+  "q": "Which of your own past decisions still shape what you can spend today?",
+  "s": "Xinhua, 25 December 2026, including criticism reported by Kyodo News; The Daily Scrum News, 26 December 2026.",
+  "links": [
+   [
+    "Xinhua",
+    "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"
+   ],
+   [
+    "The Daily Scrum News",
+    "https://www.thedailyscrumnews.com/japan-cabinet-approves-record-151-7-trillion-yen-budget-for-fiscal-2027/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-japan.jpg",
+  "w": 1639,
+  "h2": 1100,
+  "deep": "#2b302a",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.8,
+    0.35,
+    1.7
+   ],
+   [
+    0.35,
+    0.2,
+    1.8
+   ],
+   [
+    0.42,
+    0.7,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Mitsui Shop at Surugachō in Edo, from Thirty-six Views of Mount Fuji, Katsushika Hokusai, ca. 1830–32. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-japan.mp3",
+  "cue": [
+   0,
+   14.31,
+   24.06,
+   33.22,
+   43.76
+  ]
+ },
+ {
+  "id": "n-1228-border",
+  "k": "Politics",
+  "when": "2026-12-26",
+  "who": "Thailand and Cambodia",
+  "h": "The fighting stopped. The border stayed shut.",
+  "b": [
+   "A ceasefire between Thailand and Cambodia is now one year old. But the crossings between the two countries are still closed.",
+   "On Saturday, Thailand’s prime minister said reopening them would be the last step, not the first. He wants other issues, such as where the border runs, dealt with before that.",
+   "Cambodia’s prime minister said this month that reopening had not been discussed. He wants the land border surveyed and marked under existing agreements.",
+   "Meanwhile, people near the border pay a price. On the Thai side, shops have shut and some people have moved to find work.",
+   "A ceasefire ends the shooting. Peace is the slower job of making ordinary things normal again, like crossing a border to buy or sell."
+  ],
+  "q": "What has to happen before two sides who have fought can trade again?",
+  "s": "Khaosod English, The Nation (Thailand) and bne IntelliNews, 26 December 2026; The Phnom Penh Post, 12 December 2026.",
+  "links": [
+   [
+    "Khaosod English",
+    "https://www.khaosodenglish.com/featured/2026/12/26/anutin-to-meet-hun-manet-in-china-as-thailand-and-cambodia-seek-to-ease-tensions/"
+   ],
+   [
+    "The Nation",
+    "https://www.nationthailand.com/news/general/40075086"
+   ],
+   [
+    "bne IntelliNews",
+    "https://www.intellinews.com/thailand-and-cambodia-carry-their-border-feud-to-chinas-table-in-guilin/"
+   ],
+   [
+    "The Phnom Penh Post",
+    "https://phnompenhpost.com/national/cambodia-will-not-perish-hun-sen-rebukes-anutin-over-repeated-border-closure-remarks/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-border.jpg",
+  "w": 1383,
+  "h2": 1100,
+  "deep": "#302c24",
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.05
+   ],
+   [
+    0.52,
+    0.82,
+    1.8
+   ],
+   [
+    0.3,
+    0.4,
+    1.6
+   ],
+   [
+    0.8,
+    0.8,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Ferry near Gorinchem, Salomon van Ruysdael, 1646. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-border.mp3",
+  "cue": [
+   0,
+   10.22,
+   20.35,
+   28.91,
+   36.06
+  ]
+ },
+ {
+  "id": "n-1228-refugees",
+  "k": "Politics",
+  "when": "2026-12-26",
+  "who": "United Kingdom",
+  "h": "How long should safety last?",
+  "b": [
+   "Britain is changing what it offers people it accepts as refugees. A refugee charity said this week that the plan puts the country out of step with Europe.",
+   "Refugees used to get five years, then could ask to stay for good. Now it is about 30 months between checks, and those who came by irregular routes would wait 20 years.",
+   "The government says it wants to cut dangerous and irregular journeys while keeping routes open for people fleeing war. It says reviews are for when a return looks safe.",
+   "The International Rescue Committee says years of uncertainty make it harder to find work and put down roots, and that most European countries offer longer permits.",
+   "Underneath is an old question. Is refuge a shelter until the storm passes, or the start of a new home? Countries answer it differently."
+  ],
+  "q": "Should protection end when the danger ends, or after a life has been rebuilt?",
+  "s": "The Brief, 26 December 2026; Wikipedia, 2025 UK refugee plan, citing BBC News, November 2025.",
+  "links": [
+   [
+    "The Brief",
+    "https://www.thebrief.news/en/standard/article/52969/charity-says-uk-refugee-reforms-put-britain-outside-europe"
+   ],
+   [
+    "Wikipedia: 2025 UK refugee plan",
+    "https://en.wikipedia.org/wiki/2025_UK_refugee_plan"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-refugees.jpg",
+  "w": 1994,
+  "h2": 1100,
+  "deep": "#302f25",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.65,
+    0.5,
+    1.6
+   ],
+   [
+    0.2,
+    0.7,
+    1.8
+   ],
+   [
+    0.72,
+    0.8,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Golden State Entering New York Harbor, Fitz Henry Lane, 1854. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-refugees.mp3",
+  "cue": [
+   0,
+   11.39,
+   21.95,
+   31.41,
+   40.97
+  ]
+ },
+ {
+  "id": "n-1228-discharge",
+  "k": "Politics",
+  "when": "2026-12-26",
+  "who": "US Congress",
+  "h": "The rule that lets members go around the boss",
+  "b": [
+   "In the US House of Representatives, the Speaker usually decides which bills get a vote. But there is a way around the Speaker.",
+   "It is called a discharge petition. If 218 of the 435 members sign, which is a majority, the bill can go to a vote even if the Speaker objects.",
+   "It rarely works, because members have to defy their own leaders. In this Congress it has worked nine times, as a few Republicans joined the Democrats.",
+   "Supporters call it a fair tool for a real majority. Speaker Mike Johnson says he is no fan, and that it is mostly used against the party in charge.",
+   "Forcing a vote is not the same as making a law. Only three of those bills did. Power is partly about who sets the agenda, not just who has the votes."
+  ],
+  "q": "In a group you belong to, who decides what gets talked about?",
+  "s": "ByteWire News, 26 December 2026, drawing on The New York Times; Particle News, December 2026.",
+  "links": [
+   [
+    "ByteWire News",
+    "https://bytewire.news/democrats-force-nine-discharge-petition-votes-johnson-opposed/"
+   ],
+   [
+    "Particle News",
+    "https://particle.news/story/house-discharge-petitions-forced-votes-over-speaker-nine-times-this-congress"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-discharge.jpg",
+  "w": 1380,
+  "h2": 1100,
+  "deep": "#30261e",
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.05
+   ],
+   [
+    0.8,
+    0.72,
+    1.8
+   ],
+   [
+    0.25,
+    0.75,
+    1.8
+   ],
+   [
+    0.6,
+    0.72,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Fur Traders Descending the Missouri, George Caleb Bingham, 1845. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-discharge.mp3",
+  "cue": [
+   0,
+   10.56,
+   21.72,
+   30.87,
+   40.28
+  ]
+ },
+ {
   "id": "eight-hours",
   "k": "History",
   "added": "2026-12-28",
