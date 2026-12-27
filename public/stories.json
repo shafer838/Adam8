@@ -1,5 +1,340 @@
 [
  {
+  "id": "n-1228-cameras",
+  "k": "Current affairs",
+  "when": "2026-12-27",
+  "who": "Perth",
+  "h": "2,631 fines, and one argument about habits",
+  "b": [
+   "Two new artificial intelligence cameras on a Perth freeway caught 2,631 drivers in the first two weeks that fines applied.",
+   "Phone use came first, then seatbelts, then speeding. The software flags a picture, and at least two people check it before a fine goes out.",
+   "The state government says the cameras change behaviour. During a six-month warning period, it says, phone and seatbelt offences each fell by more than 40 per cent.",
+   "The opposition asks if drivers have simply learnt where the cameras are. It wants the approach reviewed, and more money spent on country roads.",
+   "A road safety researcher says phone checking is often a habit, not a choice. That is the puzzle. A fine speaks to our choices, but habits run without asking."
+  ],
+  "q": "Which habit of yours would you only notice if a camera caught it?",
+  "s": "ABC News, 27 December 2026; The West Australian via Beloud, 26 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"
+   ],
+   [
+    "The West Australian via Beloud",
+    "https://www.beloud.com/news/154239536"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-cameras.jpg",
+  "w": 1345,
+  "h2": 1100,
+  "deep": "#2d302d",
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.05
+   ],
+   [
+    0.58,
+    0.82,
+    1.8
+   ],
+   [
+    0.2,
+    0.4,
+    1.6
+   ],
+   [
+    0.72,
+    0.65,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Road from Versailles to Louveciennes, Alfred Sisley, probably 1879. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-cameras.mp3",
+  "cue": [
+   0,
+   14.21,
+   22.66,
+   32.32,
+   40.65
+  ]
+ },
+ {
+  "id": "n-1228-reroute",
+  "k": "Current affairs",
+  "when": "2026-12-26",
+  "who": "Melbourne to Hobart yacht race",
+  "h": "They changed the race instead of risking it",
+  "b": [
+   "Sailors in the Melbourne to Hobart yacht race usually go down the wild west coast of Tasmania. The race is even nicknamed the Westcoaster.",
+   "This year the forecast there was for gusts above 65 knots, about 120 kilometres an hour, and waves over six metres, pushing boats towards the rocks.",
+   "On Boxing Day the organisers cancelled the race. Then, hours later, they brought it back with a new course down the east coast.",
+   "The new route kept the whole island between the fleet and the worst of the storm. The distance is similar, and the start time did not change.",
+   "When a plan turns dangerous, it can feel like the only choices are push on or give up. Ask what you were really after. There may be another way there."
+  ],
+  "q": "What goal of yours needs a new route, not a new goal?",
+  "s": "ABC News, 26 December 2026; AAP via Canberra CityNews, 27 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"
+   ],
+   [
+    "AAP via CityNews",
+    "https://citynews.com.au/2026/a-boat-or-lives-melbourne-to-hobart-cancelled/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-reroute.jpg",
+  "w": 1611,
+  "h2": 1100,
+  "deep": "#262d30",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.25,
+    0.3,
+    1.7
+   ],
+   [
+    0.35,
+    0.75,
+    1.7
+   ],
+   [
+    0.75,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Northeaster, Winslow Homer, 1895; reworked by 1901. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-1228-reroute.mp3",
+  "cue": [
+   0,
+   11.54,
+   21.89,
+   29.51,
+   37.4
+  ]
+ },
+ {
+  "id": "n-1228-dubbing",
+  "k": "Current affairs",
+  "when": "2026-12-26",
+  "who": "Germany",
+  "h": "The voices behind the stars want a say over AI",
+  "b": [
+   "In Germany, most foreign films are dubbed, and one actor may voice the same star for decades. Now hundreds of those actors have refused to work for Netflix.",
+   "The reason is a contract that lets their recordings be used to train artificial intelligence. They fear a machine could one day do their job.",
+   "Netflix says the way it uses AI follows the law. An actors’ union has made a deal with it: copying a voice needs that person’s clear consent, and extra pay.",
+   "Some actors have signed. Others say the deal falls short, because it does not let them refuse the training itself.",
+   "There are two permissions here. One is to copy you. The other is to learn from you. We have old rules for the first, and are still working out the second."
+  ],
+  "q": "Would you mind a machine learning from your work if it never copied it?",
+  "s": "Seoul Economic Daily, 26 December 2026, citing BBC News; Complete AI Training, 27 December 2026.",
+  "links": [
+   [
+    "Seoul Economic Daily",
+    "https://en.sedaily.com/economy/2026/12/26/german-voice-actors-boycott-netflix-over-ai-voice-training"
+   ],
+   [
+    "Complete AI Training",
+    "https://completeaitraining.com/news/german-dubbing-actors-split-over-netflix-ai-voice-contract/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-dubbing.jpg",
+  "w": 1150,
+  "h2": 1419,
+  "deep": "#302318",
+  "f": [
+   [
+    0.5,
+    0.35,
+    1.15
+   ],
+   [
+    0.72,
+    0.25,
+    1.8
+   ],
+   [
+    0.55,
+    0.15,
+    1.7
+   ],
+   [
+    0.3,
+    0.35,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Singers, Théodule Ribot, 1863–1868. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1228-dubbing.mp3",
+  "cue": [
+   0,
+   12.82,
+   21.14,
+   31.0,
+   37.47
+  ]
+ },
+ {
+  "id": "n-1228-plastics",
+  "k": "Current affairs",
+  "when": "2026-12-27",
+  "who": "Soft plastics, New South Wales",
+  "h": "A recycling plant with not enough to recycle",
+  "b": [
+   "Australia’s largest soft plastics recycling plant, near Taree in New South Wales, is running only two days a week. It has run short of plastic.",
+   "It opened to work through a huge stockpile left when an earlier national collection scheme collapsed. That pile is now gone.",
+   "The plant says it can handle about 14,000 tonnes a year. In November, about 97 tonnes arrived.",
+   "The plastic has not vanished from our kitchens. There are fewer places to drop them off, and an industry scheme says too few companies have joined to help pay.",
+   "Recycling is a chain: someone collects, someone sorts, someone remakes, someone buys. A fine machine in the middle can’t fix a gap at either end."
+  ],
+  "q": "Where does a system you rely on have a missing link?",
+  "s": "News Minimalist, summarising ABC News, 27 December 2026; PKN Packaging News, October 2026.",
+  "links": [
+   [
+    "News Minimalist, from ABC News",
+    "https://www.newsminimalist.com/articles/nsw-soft-plastics-recycler-iqrenew-faces-closure-after-material-supply-dries-up-ec8312ba"
+   ],
+   [
+    "PKN Packaging News",
+    "https://www.packagingnews.com.au/sustainability/soft-plastics-recyclers-seek-supply-lifeline"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-plastics.jpg",
+  "w": 1150,
+  "h2": 1423,
+  "deep": "#302620",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.3,
+    0.45,
+    1.7
+   ],
+   [
+    0.45,
+    0.15,
+    1.7
+   ],
+   [
+    0.72,
+    0.55,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Woman’s Work, John Sloan, 1912. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1228-plastics.mp3",
+  "cue": [
+   0,
+   12.41,
+   19.58,
+   26.41,
+   35.33
+  ]
+ },
+ {
+  "id": "n-1228-ski",
+  "k": "Current affairs",
+  "when": "2026-12-26",
+  "who": "North Korea",
+  "h": "One ski resort, two different stories",
+  "b": [
+   "North Korea’s leader, Kim Jong Un, has opened a new ski resort in the mountains near the border with China. State media announced it on Saturday.",
+   "The reports show ski runs, hotels and places to eat. Kim called it a proud sign of progress for his country’s socialist way of life.",
+   "Observers outside the country see another purpose. They think it is meant to draw tourists, mostly from China and Russia, and the foreign money they bring.",
+   "Both could be true at once. But nearly everything we know about the resort comes from the government that built it.",
+   "When there is only one source, hold the facts loosely. Ask what it chose to show you, who it hopes is watching, and what it left out."
+  ],
+  "q": "How do you judge a story when only one side can tell it?",
+  "s": "The Korea Times and Yonhap, 26 December 2026; DW, summarised by World in Summary, 26 December 2026.",
+  "links": [
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
+   ],
+   [
+    "World in Summary, from DW",
+    "https://worldinsummary.com/editions/2026-12-26/"
+   ]
+  ],
+  "added": "2026-12-28",
+  "img": "img/n-1228-ski.jpg",
+  "w": 1540,
+  "h2": 1100,
+  "deep": "#2a302b",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.05
+   ],
+   [
+    0.6,
+    0.35,
+    1.8
+   ],
+   [
+    0.25,
+    0.8,
+    1.8
+   ],
+   [
+    0.5,
+    0.15,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Panoramic View of the Alps, Les Dents du Midi, Gustave Courbet, 1877. Cleveland Museum of Art, open access.",
+  "au": "voice/n-1228-ski.mp3",
+  "cue": [
+   0,
+   11.84,
+   20.27,
+   29.27,
+   35.4
+  ]
+ },
+ {
   "id": "n-1228-supermoon",
   "k": "Science",
   "when": "2026-12-24",
