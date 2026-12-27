@@ -1,5 +1,331 @@
 [
  {
+  "id": "wang-bamboo",
+  "k": "Philosophy",
+  "added": "2026-12-28",
+  "who": "Wang Yangming",
+  "h": "He stared at bamboo until it made him ill",
+  "b": [
+   "As a young man in China, Wang Yangming wanted to grasp how the world works. He and a friend began by studying the bamboo in front of a pavilion.",
+   "On the third day his friend fell ill from the strain. On the seventh day, so did Wang. They decided they would never be sages.",
+   "Years later, in exile after a public beating, he had an awakening in 1508. He had been looking in the wrong place. The principles he wanted were in his own mind.",
+   "He went on to argue that knowing and acting are one thing. When you notice a foul smell, you hate it at once. There is no step in between.",
+   "Someone who only talks well about respecting parents, he said, doesn’t yet know what respect is. If you know better but never do better, perhaps you don’t know it yet."
+  ],
+  "q": "What do you say you know, but don’t yet do?",
+  "s": "Stanford Encyclopedia of Philosophy, Wang Yangming.",
+  "links": [
+   [
+    "Wang Yangming (Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/wang-yangming/"
+   ]
+  ],
+  "f": [
+   [
+    0.15,
+    0.45,
+    1.5
+   ],
+   [
+    0.68,
+    0.42,
+    1.6
+   ],
+   [
+    0.35,
+    0.28,
+    1.6
+   ],
+   [
+    0.85,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Bamboo and Rocks in Clearing Skies, Ike Taiga, mid-1700s. Cleveland Museum of Art, open access.",
+  "img": "img/wang-bamboo.jpg",
+  "w": 1226,
+  "h2": 1100,
+  "deep": "#30271f",
+  "au": "voice/wang-bamboo.mp3",
+  "cue": [
+   0,
+   11.43,
+   19.05,
+   29.19,
+   37.08
+  ]
+ },
+ {
+  "id": "molyneux-cube",
+  "k": "Philosophy",
+  "added": "2026-12-28",
+  "who": "William Molyneux and John Locke",
+  "h": "Could new eyes tell a ball from a cube?",
+  "b": [
+   "In 1688 the Irish scientist William Molyneux sent the philosopher John Locke a riddle. Molyneux’s own wife had lost her sight in the first year of their marriage.",
+   "Imagine a person blind from birth, who knows a ball and a cube by touch. Now they gain their sight. Just by looking, could they say which is which?",
+   "Molyneux and Locke both thought not. The eyes would have to learn what the hands already knew. Other thinkers, such as Leibniz, said yes.",
+   "In 2011 researchers reported on five young people in India who gained sight through surgery. Matching by eye what they had only touched, they did little better than guessing.",
+   "Some were tested again, one just a week later, and did far better. Scholars still debate the test, but it suggests that seeing is partly something we learn."
+  ],
+  "q": "What do you see easily now that you once had to learn to see?",
+  "s": "Stanford Encyclopedia of Philosophy, Molyneux’s Problem; MIT News, 11 April 2011.",
+  "links": [
+   [
+    "Molyneux’s Problem (Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/molyneux-problem/"
+   ],
+   [
+    "Shedding light on a longstanding puzzle (MIT News)",
+    "https://news.mit.edu/2011/vision-problem-0411"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.48,
+    0.36,
+    1.8
+   ],
+   [
+    0.3,
+    0.3,
+    1.6
+   ],
+   [
+    0.62,
+    0.3,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Tobias Curing His Father’s Blindness, Bernardo Strozzi, 1630–35. The Metropolitan Museum of Art, open access.",
+  "img": "img/molyneux-cube.jpg",
+  "w": 1657,
+  "h2": 1100,
+  "deep": "#301f16",
+  "au": "voice/molyneux-cube.mp3",
+  "cue": [
+   0,
+   12.88,
+   21.59,
+   29.32,
+   39.92
+  ]
+ },
+ {
+  "id": "spinoza-stone",
+  "k": "Philosophy",
+  "added": "2026-12-28",
+  "who": "Baruch Spinoza",
+  "h": "If a thrown stone could think, it would feel free",
+  "b": [
+   "In a letter, the Dutch philosopher Spinoza asked his reader to picture a stone flying through the air because something had set it moving.",
+   "Now suppose that the stone can think. It knows it is trying as hard as it can to keep going, but not what set it in motion.",
+   "Such a stone, he wrote, would believe it was completely free. It would think it kept moving only because it wanted to.",
+   "People are like that, he argued. A baby thinks it freely wants milk, and an angry child revenge. We feel our desires, but not what caused them.",
+   "Many philosophers disagree, and free will is still argued over. But the next time you feel sure that you simply chose, it’s worth asking what set you moving."
+  ],
+  "q": "Which of your choices might have a cause you haven’t noticed?",
+  "s": "Spinoza’s letter on freedom and the stone, in the edition hosted by the University of Massachusetts Boston.",
+  "links": [
+   [
+    "Spinoza’s letter (University of Massachusetts Boston)",
+    "https://faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/let6258.htm"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.58,
+    0.75,
+    1.7
+   ],
+   [
+    0.8,
+    0.4,
+    1.7
+   ],
+   [
+    0.76,
+    0.57,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "The Waterfalls at Tivoli, Claude-Joseph Vernet, 1737. Cleveland Museum of Art, open access.",
+  "img": "img/spinoza-stone.jpg",
+  "w": 1554,
+  "h2": 1100,
+  "deep": "#302d25",
+  "au": "voice/spinoza-stone.mp3",
+  "cue": [
+   0,
+   10.79,
+   17.71,
+   24.37,
+   33.01
+  ]
+ },
+ {
+  "id": "hayy-island",
+  "k": "Philosophy",
+  "added": "2026-12-28",
+  "who": "Ibn Tufayl",
+  "h": "A boy raised by a deer reasons his way to God",
+  "b": [
+   "In the 1100s Ibn Tufayl, a physician from Muslim Spain, wrote a story about Hayy, a boy who grows up on an island with no other people.",
+   "A doe feeds him and keeps him warm. When she dies, he searches her body for whatever had made her alive, and decides that it has already left.",
+   "From there he teaches himself. By watching and reasoning he learns about animals, then the heavens, and at last he comes to believe in God.",
+   "Then a man of faith arrives from another island. His religion and Hayy’s reasoning seem to reach the same truth. But when Hayy tries to teach that man’s people, they turn away.",
+   "In 1671 the book was printed with a Latin title that means the self-taught philosopher. Its question still stands: how much could you work out with nobody to tell you?"
+  ],
+  "q": "What do you believe that you worked out for yourself?",
+  "s": "Ibn Tufayl, Hayy ibn Yaqzan, in English at Project Gutenberg; Encyclopedia.com (Gale).",
+  "links": [
+   [
+    "The Awakening of the Soul (Project Gutenberg)",
+    "https://gutenberg.org/cache/epub/34572/pg34572-images.html"
+   ],
+   [
+    "Hayy ibn Yaqzan (Encyclopedia.com)",
+    "https://www.encyclopedia.com/arts/culture-magazines/hayy-ibn-yaqzan"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.32,
+    0.73,
+    1.7
+   ],
+   [
+    0.6,
+    0.22,
+    1.6
+   ],
+   [
+    0.85,
+    0.72,
+    1.7
+   ],
+   [
+    0.5,
+    0.55,
+    1.05
+   ]
+  ],
+  "art": "Woman Feeding Deer: Todi Ragini, from a Ragamala, artist unknown, c. 1610. Cleveland Museum of Art, open access.",
+  "img": "img/hayy-island.jpg",
+  "w": 1150,
+  "h2": 1388,
+  "deep": "#30261a",
+  "au": "voice/hayy-island.mp3",
+  "cue": [
+   0,
+   12.33,
+   20.72,
+   28.72,
+   38.92
+  ]
+ },
+ {
+  "id": "plumwood-crocodile",
+  "k": "Philosophy",
+  "added": "2026-12-28",
+  "who": "Val Plumwood, Kakadu, 1985",
+  "h": "The philosopher who was nearly eaten",
+  "b": [
+   "In 1985 the Australian philosopher Val Plumwood was canoeing alone in Kakadu when a crocodile attacked. Three times it dragged her under in a death roll.",
+   "Terribly injured, she got free and climbed the bank. When she wasn’t back by nightfall, a ranger led a search party, which finally found her.",
+   "From hospital she spoke up for the crocodiles. She didn’t want people taking revenge on them for what had happened to her.",
+   "For years she had questioned the idea that humans stand apart from nature. Now she saw how deep it runs: we think everything is food for us, but we are food for nothing.",
+   "We are food too, she said, like everything else. To be part of nature is to be inside the food chain, not standing above it."
+  ],
+  "q": "Where do you still think of yourself as outside nature?",
+  "s": "National Museum of Australia, on Val Plumwood’s canoe and in a 2013 forum; ANU Press, The Eye of the Crocodile.",
+  "links": [
+   [
+    "Val Plumwood canoe (National Museum of Australia)",
+    "https://www.nma.gov.au/explore/collection/highlights/val-plumwood-canoe"
+   ],
+   [
+    "Part of the Feast (National Museum of Australia)",
+    "https://nma.gov.au/audio/uncategorised/part-of-the-feast-the-life-and-legacy-of-val-plumwood/transcripts/part-of-the-feast-the-life"
+   ],
+   [
+    "The Eye of the Crocodile (ANU Press)",
+    "https://press.anu.edu.au/publications/eye-crocodile"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1
+   ],
+   [
+    0.42,
+    0.75,
+    1.6
+   ],
+   [
+    0.3,
+    0.3,
+    1.6
+   ],
+   [
+    0.8,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1.05
+   ]
+  ],
+  "art": "Fight Between a Tiger and a Buffalo, Henri Rousseau, 1908. Cleveland Museum of Art, open access.",
+  "img": "img/plumwood-crocodile.jpg",
+  "w": 1228,
+  "h2": 1100,
+  "deep": "#2a301a",
+  "au": "voice/plumwood-crocodile.mp3",
+  "cue": [
+   0,
+   12.37,
+   20.67,
+   27.31,
+   36.83
+  ]
+ },
+ {
   "id": "n-1227-spacewalk",
   "k": "Science",
   "when": "2026-12-24",
