@@ -140,7 +140,7 @@
   ]
  },
  {
-  "id": "ten-days",
+  "id": "ten-days-1582",
   "k": "History",
   "who": "The calendar reform of 1582",
   "h": "They went to bed on the 4th and woke on the 15th",
@@ -168,7 +168,7 @@
    ]
   ],
   "added": "2026-12-29",
-  "img": "img/ten-days.jpg",
+  "img": "img/ten-days-1582.jpg",
   "w": 1224,
   "h2": 1100,
   "deep": "#302017",
@@ -200,7 +200,7 @@
    ]
   ],
   "art": "Pope Gregory XVI Visiting the Church of San Benedetto at Subiaco, Jean-François Montessuy, 1843 (a later pope). The Metropolitan Museum of Art, open access.",
-  "au": "voice/ten-days.mp3",
+  "au": "voice/ten-days-1582.mp3",
   "cue": [
    0,
    13.8,
@@ -276,7 +276,7 @@
   ]
  },
  {
-  "id": "battuta-road",
+  "id": "battuta-journey",
   "k": "History",
   "who": "Ibn Battuta, from 1325",
   "h": "He left for Mecca and was gone over 20 years",
@@ -304,7 +304,7 @@
    ]
   ],
   "added": "2026-12-29",
-  "img": "img/battuta-road.jpg",
+  "img": "img/battuta-journey.jpg",
   "w": 1150,
   "h2": 1375,
   "deep": "#302218",
@@ -336,7 +336,7 @@
    ]
   ],
   "art": "Seated Arab Man with Horse, Alfred Dedreux, possibly ca. 1850–58. The Metropolitan Museum of Art, open access.",
-  "au": "voice/battuta-road.mp3",
+  "au": "voice/battuta-journey.mp3",
   "cue": [
    0,
    14.14,
