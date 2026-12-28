@@ -1,5 +1,351 @@
 [
  {
+  "id": "herodotus-custom",
+  "k": "Great books",
+  "who": "Herodotus, The Histories",
+  "h": "A king asked two peoples about their dead",
+  "b": [
+   "King Darius of Persia once called in some Greeks, Herodotus writes. What price would they take to eat the bodies of their dead fathers? None, they said.",
+   "Then he called in an Indian people, the Callatiae, whose custom was to do exactly that. What price would they take to burn their dead, as Greeks did?",
+   "They cried out and begged him not to say such a thing. Each side honoured its dead. Each was horrified by how the other did it.",
+   "Offer people all the customs in the world, says Herodotus, and after looking them over each would choose their own.",
+   "So he thought only a madman would mock what others hold sacred. Your own customs feel like plain good sense. So do everyone else’s."
+  ],
+  "q": "Which of your family’s habits would look strangest to an outsider?",
+  "s": "Herodotus, The Histories 3.38, translated by A. D. Godley and by G. C. Macaulay.",
+  "links": [
+   [
+    "Herodotus 3.38, Perseids",
+    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/3.38.1-3.38.4"
+   ],
+   [
+    "Herodotus 3.38, Lexundria",
+    "https://lexundria.com/hdt/3.38.1/mcly"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/herodotus-custom.jpg",
+  "w": 1150,
+  "h2": 1865,
+  "deep": "#30231b",
+  "f": [
+   [
+    0.6,
+    0.55,
+    1.4
+   ],
+   [
+    0.3,
+    0.55,
+    1.7
+   ],
+   [
+    0.65,
+    0.88,
+    1.6
+   ],
+   [
+    0.6,
+    0.15,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Royal Picnic on a Terrace, Muhammad Ali, c. 1620. Cleveland Museum of Art, open access.",
+  "au": "voice/herodotus-custom.mp3",
+  "cue": [
+   0,
+   11.8,
+   20.46,
+   27.93,
+   34.48
+  ]
+ },
+ {
+  "id": "rumi-elephant",
+  "k": "Great books",
+  "who": "Rumi, the Masnavi",
+  "h": "Everyone was right about the elephant, and wrong",
+  "b": [
+   "In the 1200s the poet Rumi told of an elephant shown in a dark building. People went in and could only feel it with their hands.",
+   "One touched the trunk and said it was like a water pipe. One touched an ear and said a fan. One felt a leg and said a pillar. One felt its back and said a throne.",
+   "The story was already old. In earlier versions, by Ghazali and Sana’i, the people were blind. Rumi changed that. His people can see. The room is dark.",
+   "It’s a small change with a big effect. If each of them had held a candle, Rumi says, there would have been nothing to argue about.",
+   "Nobody lied, and nobody was a fool. Each took one honest piece for the whole. Before you argue harder, look for more light."
+  ],
+  "q": "What might you be holding only one part of?",
+  "s": "Rumi, Masnavi, Book Three, translated with notes by Ibrahim Gamard, and by E. H. Whinfield; Academy of American Poets.",
+  "links": [
+   [
+    "Dar al-Masnavi",
+    "https://dar-al-masnavi.org/n.a-III-1259.html"
+   ],
+   [
+    "Masnavi, Sacred Texts",
+    "https://sacred-texts.com/isl/masnavi/msn03.htm"
+   ],
+   [
+    "Academy of American Poets",
+    "https://poets.org/poet/jalal-al-din-rumi"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/rumi-elephant.jpg",
+  "w": 1172,
+  "h2": 1100,
+  "deep": "#302b27",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.8,
+    0.5,
+    1.8
+   ],
+   [
+    0.55,
+    0.25,
+    1.7
+   ],
+   [
+    0.3,
+    0.7,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Royal Elephant Ramkali with a Mahout, artist unknown, c. 1761. Cleveland Museum of Art, open access.",
+  "au": "voice/rumi-elephant.mp3",
+  "cue": [
+   0,
+   11.03,
+   20.18,
+   29.49,
+   36.78
+  ]
+ },
+ {
+  "id": "monkey-palm",
+  "k": "Great books",
+  "who": "Journey to the West, China, 1500s",
+  "h": "He leapt to the end of the world, or so he thought",
+  "b": [
+   "In a great Chinese novel of the 1500s, a magical monkey rebels against heaven. He wants the throne of the Jade Emperor himself.",
+   "The Buddha offers him a bet. Jump out of my palm in a single somersault, and the throne is yours. Monkey thinks it’s the easiest bet of his life.",
+   "He leaps and flies on and on until he sees five pillars. This must be the end of the world. He writes on one that he was here, and rudely wets the pillars too.",
+   "Back he comes to claim his prize. But the pillars were the Buddha’s fingers. The writing is there on the hand. He never left the palm.",
+   "He is trapped under a mountain, and his real journey comes later. The limits hardest to spot are the ones you mistake for the edge of the world."
+  ],
+  "q": "What might you be treating as the edge of the world?",
+  "s": "Journey to the West, chapter 7: Columbia University teaching unit by Roberta E. Adams; The Zen Gateway.",
+  "links": [
+   [
+    "Columbia University",
+    "https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-major4.html"
+   ],
+   [
+    "Columbia University, about the novel",
+    "https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-to-west.html"
+   ],
+   [
+    "The Zen Gateway",
+    "https://thezengateway.com/culture/monkey-or-chapter-7"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/monkey-palm.jpg",
+  "w": 771,
+  "h2": 2280,
+  "deep": "#302b1e",
+  "f": [
+   [
+    0.55,
+    0.12,
+    1.3
+   ],
+   [
+    0.5,
+    0.3,
+    1.5
+   ],
+   [
+    0.6,
+    0.1,
+    1.7
+   ],
+   [
+    0.5,
+    0.7,
+    1.5
+   ],
+   [
+    0.5,
+    0.45,
+    1
+   ]
+  ],
+  "art": "White Clouds and Crimson Trees, Tanomura Chokunyū, 1888. The Metropolitan Museum of Art, open access.",
+  "au": "voice/monkey-palm.mp3",
+  "cue": [
+   0,
+   11.45,
+   19.88,
+   28.89,
+   36.46
+  ]
+ },
+ {
+  "id": "hanging-rock-chapter",
+  "k": "Great books",
+  "who": "Joan Lindsay, Picnic at Hanging Rock",
+  "h": "The mystery novel printed without its last chapter",
+  "b": [
+   "In Joan Lindsay’s novel, schoolgirls go for a picnic at Hanging Rock in Victoria on Valentine’s Day 1900. Some of them vanish.",
+   "Lindsay was 71 when it was published in 1967. The idea came to her through dreams, and she wrote it quickly.",
+   "She had also written an eighteenth chapter, about what became of the girls. It was left out of the printed book, and readers were given no answer.",
+   "Was any of it true? Her foreword said readers must decide for themselves. A newspaper report quoted in it has proved very hard to find.",
+   "The missing chapter came out after she died. But by then the gap had done its work. An unanswered question can keep a story alive for decades."
+  ],
+  "q": "Do you want every mystery solved?",
+  "s": "National Library of Australia; State Library Victoria; Romy Ash, Literary Hub, 2019.",
+  "links": [
+   [
+    "National Library of Australia",
+    "https://www.library.gov.au/learn/digital-classroom/cultural-perspectives-literature/literature-joan-lindsay-picnic-hanging"
+   ],
+   [
+    "State Library Victoria",
+    "https://blogs.slv.vic.gov.au/our-stories/ask-a-librarian/picnic-at-hanging-rock/"
+   ],
+   [
+    "Literary Hub",
+    "https://lithub.com/on-the-unpublished-ending-of-picnic-at-hanging-rock-and-other-mysteries"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/hanging-rock-chapter.jpg",
+  "w": 1823,
+  "h2": 1100,
+  "deep": "#302923",
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.1
+   ],
+   [
+    0.35,
+    0.5,
+    1.7
+   ],
+   [
+    0.8,
+    0.35,
+    1.7
+   ],
+   [
+    0.5,
+    0.8,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Belated Party on Mansfield Mountain, Jerome B. Thompson, 1858. The Metropolitan Museum of Art, open access.",
+  "au": "voice/hanging-rock-chapter.mp3",
+  "cue": [
+   0,
+   11.43,
+   19.29,
+   27.42,
+   35.76
+  ]
+ },
+ {
+  "id": "judith-shakespeare",
+  "k": "Great books",
+  "who": "Virginia Woolf, A Room of One’s Own",
+  "h": "What if Shakespeare had a gifted sister?",
+  "b": [
+   "A bishop once declared that no woman, past, present or to come, could have Shakespeare’s genius. Virginia Woolf answered him with a story.",
+   "Imagine Shakespeare had a sister, she wrote, just as gifted. Call her Judith. He goes to school. She is told to mend the stockings and mind the stew.",
+   "Before she is seventeen she refuses a marriage, climbs out of a window by rope and heads for London. At the theatre door, the manager laughs at her.",
+   "She dies young and never writes a word. Woolf agrees no woman could have written those plays back then. But the reason was never talent.",
+   "She suspected that Anon, who wrote so many poems, was often a woman. When you see who is missing from a list, ask who was never let in."
+  ],
+  "q": "Whose talent might you never have heard about, and why?",
+  "s": "Virginia Woolf, A Room of One’s Own, 1929, chapter 3; University of Dayton; University of Alabama in Huntsville.",
+  "links": [
+   [
+    "A Room of One’s Own, chapter 3",
+    "https://moodle2.units.it/pluginfile.php/826050/mod_resource/content/2/chapter3.html"
+   ],
+   [
+    "University of Dayton",
+    "https://exhibits.udayton.edu/s/rosebook/page/woolf"
+   ],
+   [
+    "University of Alabama in Huntsville",
+    "https://www.uah.edu/woolf/roomout.html"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/judith-shakespeare.jpg",
+  "w": 1150,
+  "h2": 1439,
+  "deep": "#302217",
+  "f": [
+   [
+    0.55,
+    0.35,
+    1.2
+   ],
+   [
+    0.6,
+    0.8,
+    1.7
+   ],
+   [
+    0.2,
+    0.3,
+    1.7
+   ],
+   [
+    0.57,
+    0.2,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Month’s Darning, Enoch Wood Perry, 1876. The Metropolitan Museum of Art, open access.",
+  "au": "voice/judith-shakespeare.mp3",
+  "cue": [
+   0,
+   10.86,
+   19.56,
+   28.33,
+   36.34
+  ]
+ },
+ {
   "id": "gargi-arrows",
   "k": "Philosophy",
   "who": "Gargi, in the Brihadaranyaka Upanishad",
