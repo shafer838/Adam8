@@ -1,5 +1,331 @@
 [
  {
+  "id": "gargi-arrows",
+  "k": "Philosophy",
+  "who": "Gargi, in the Brihadaranyaka Upanishad",
+  "h": "She was warned to stop asking. She came back.",
+  "b": [
+   "In an ancient Indian text, a woman named Gargi questions the famous sage Yajnavalkya in front of other scholars. What is the world woven on, she asks?",
+   "He answers, and she asks what lies beneath that answer. Then beneath that one. Layer after layer, she keeps going.",
+   "At last he warns her not to push too far, or her head might fall off. She goes quiet. But she isn’t finished.",
+   "She returns with two more questions, which she compares to a warrior’s two arrows. His reply points to something that can only be described by what it is not.",
+   "Satisfied, she tells the scholars that none of them will beat him. The one who asked the hardest questions became the judge of the answer."
+  ],
+  "q": "What question did you stop asking because someone made it feel unwelcome?",
+  "s": "Brihadaranyaka Upanishad 3.6 and 3.8, translated by Swami Madhavananda.",
+  "links": [
+   [
+    "Upanishad 3.6, Wisdom Library",
+    "https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118357.html"
+   ],
+   [
+    "Upanishad 3.8, Wisdom Library",
+    "https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118359.html"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/gargi-arrows.jpg",
+  "w": 1602,
+  "h2": 1100,
+  "deep": "#302a23",
+  "f": [
+   [
+    0.5,
+    0.45,
+    1.1
+   ],
+   [
+    0.5,
+    0.45,
+    1.7
+   ],
+   [
+    0.56,
+    0.42,
+    1.8
+   ],
+   [
+    0.88,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Rama and Lakshmana as Boys Assist the Sage Vishvamitra, Nainsukh, ca. 1780. The Metropolitan Museum of Art, open access.",
+  "au": "voice/gargi-arrows.mp3",
+  "cue": [
+   0,
+   12.93,
+   20.03,
+   26.76,
+   35.97
+  ]
+ },
+ {
+  "id": "theseus-ship",
+  "k": "Philosophy",
+  "who": "Plutarch and Thomas Hobbes",
+  "h": "If you replace every plank, is it the same ship?",
+  "b": [
+   "The Athenians kept the ship of their hero Theseus for centuries, Plutarch says. When a plank rotted, they took it out and put in a new, stronger one.",
+   "Philosophers turned it into a puzzle about things that grow and change. Some said it was still the same ship. Others said it was not.",
+   "In the 1600s Thomas Hobbes made it harder. Suppose someone saved every old plank, then put them back together as a ship.",
+   "Now there are two. One has the unbroken history. The other has the original wood. Which one is the ship of Theseus?",
+   "It depends on what you think makes a thing itself: what it is made of, or the story it has carried on. We rarely notice we are choosing."
+  ],
+  "q": "If a band has replaced every member, is it still the same band?",
+  "s": "Plutarch, Life of Theseus, and Hobbes’s version, both in Introduction to Philosophy, Oklahoma State University.",
+  "links": [
+   [
+    "Oklahoma State University Libraries",
+    "https://open.library.okstate.edu/introphilosophy/chapter/ship-of-theseus/"
+   ],
+   [
+    "Hobbes on identity, University of Colorado handout",
+    "https://rintintin.colorado.edu/~vancecd/phil1020/Hobbes3.pdf"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/theseus-ship.jpg",
+  "w": 1677,
+  "h2": 1100,
+  "deep": "#302b26",
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.1
+   ],
+   [
+    0.35,
+    0.55,
+    1.7
+   ],
+   [
+    0.65,
+    0.6,
+    1.7
+   ],
+   [
+    0.55,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Berg’s Ship Yard, William P. Chappel, 1870s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/theseus-ship.mp3",
+  "cue": [
+   0,
+   11.52,
+   19.05,
+   26.95,
+   34.01
+  ]
+ },
+ {
+  "id": "buber-tree",
+  "k": "Philosophy",
+  "who": "Martin Buber, I and Thou, 1923",
+  "h": "There are two ways to look at a tree",
+  "b": [
+   "The Jewish philosopher Martin Buber once described looking at a tree. He could see it as a picture. He could name its species. He could turn it into numbers.",
+   "All of that is useful, and all of it treats the tree as an It: a thing to describe, sort or use.",
+   "But sometimes, he said, something shifts. You are drawn into a relation with it, and the tree stops being an It.",
+   "Buber didn’t claim the tree has a mind like ours. He said he had no experience of that. What he met was simply the tree itself.",
+   "He thought we meet people in the same two ways. You can know every fact about someone and still not have met them."
+  ],
+  "q": "Who do you know a lot about, but haven’t really met lately?",
+  "s": "Martin Buber, I and Thou, excerpt at My Jewish Learning; Stanford Encyclopedia of Philosophy, “Martin Buber”.",
+  "links": [
+   [
+    "My Jewish Learning",
+    "https://www.myjewishlearning.com/article/i-and-thou-a-tree/"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/buber/"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/buber-tree.jpg",
+  "w": 1368,
+  "h2": 1100,
+  "deep": "#30291e",
+  "f": [
+   [
+    0.45,
+    0.45,
+    1.05
+   ],
+   [
+    0.42,
+    0.35,
+    1.7
+   ],
+   [
+    0.12,
+    0.82,
+    1.8
+   ],
+   [
+    0.82,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Bayside, New Rochelle, New York, David Johnson, 1886. The Metropolitan Museum of Art, open access.",
+  "au": "voice/buber-tree.mp3",
+  "cue": [
+   0,
+   11.48,
+   17.39,
+   23.47,
+   31.11
+  ]
+ },
+ {
+  "id": "murdoch-daughter",
+  "k": "Philosophy",
+  "who": "Iris Murdoch, The Sovereignty of Good",
+  "h": "She changed her mind, and nobody saw it happen",
+  "b": [
+   "The philosopher and novelist Iris Murdoch imagined a mother who thinks her son has married beneath him. She finds the young woman brusque and childish.",
+   "She is polite, and she never lets it show. Then the young woman moves away, or dies. Nothing more can be done or said between them.",
+   "But the mother stops and asks herself something. Am I being snobbish? Am I jealous? Let me look again.",
+   "Slowly she sees someone else. Not rude, but refreshingly simple. Not childish, but spontaneous. The facts are the same. Her attention is not.",
+   "Murdoch’s point: nothing happened on the outside, yet something moral did. Looking at a person fairly is already a kind of action."
+  ],
+  "q": "Who deserves a second look from you?",
+  "s": "Stanford Encyclopedia of Philosophy, “Iris Murdoch”, on “The Idea of Perfection” in The Sovereignty of Good, 1970.",
+  "links": [
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/murdoch/"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/murdoch-daughter.jpg",
+  "w": 1336,
+  "h2": 1100,
+  "deep": "#302d20",
+  "f": [
+   [
+    0.45,
+    0.5,
+    1.1
+   ],
+   [
+    0.85,
+    0.7,
+    1.6
+   ],
+   [
+    0.42,
+    0.25,
+    1.8
+   ],
+   [
+    0.55,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Young Woman Knitting, Berthe Morisot, ca. 1883. The Metropolitan Museum of Art, open access.",
+  "au": "voice/murdoch-daughter.mp3",
+  "cue": [
+   0,
+   11.84,
+   19.44,
+   25.45,
+   34.25
+  ]
+ },
+ {
+  "id": "wiredu-crocodile",
+  "k": "Philosophy",
+  "who": "Kwasi Wiredu and Ashanti thought",
+  "h": "Two heads are fighting over one stomach",
+  "b": [
+   "In Ashanti art there is a crocodile with two heads and one stomach. The heads fight over food, though it all ends up in the same place.",
+   "The Ghanaian philosopher Kwasi Wiredu saw a theory of politics in it. Our quarrels are real, but deep down our interests can be shared.",
+   "He pointed to councils where elders kept talking until they agreed. He thought a bare majority vote leaves the losing side without a real say.",
+   "Consensus didn’t mean everyone thought alike. It meant those who still disagreed were willing to go along with what was decided.",
+   "Critics can call this nostalgia, as he knew, and doubt it would work in a modern state. His question stands: is winning the vote the same as agreeing?"
+  ],
+  "q": "When did you last win an argument but not the other person?",
+  "s": "Kwasi Wiredu, “Democracy and Consensus in African Traditional Politics”, in German translation in the journal polylog; Olusegun Oladipo’s reply in polylog.",
+  "links": [
+   [
+    "Wiredu’s essay, polylog (in German)",
+    "https://polylog.net/fileadmin/docs/polylog/02/thema_Wiredu.pdf"
+   ],
+   [
+    "Oladipo on Wiredu, polylog",
+    "https://them.polylog.org/2/foo-en.htm"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/wiredu-crocodile.jpg",
+  "w": 1654,
+  "h2": 1100,
+  "deep": "#302820",
+  "f": [
+   [
+    0.5,
+    0.3,
+    1.3
+   ],
+   [
+    0.5,
+    0.2,
+    1.8
+   ],
+   [
+    0.25,
+    0.5,
+    1.6
+   ],
+   [
+    0.75,
+    0.5,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Two Elephants in Combat, artist unknown, 1700–1730. Cleveland Museum of Art, open access.",
+  "au": "voice/wiredu-crocodile.mp3",
+  "cue": [
+   0,
+   10.22,
+   18.33,
+   26.93,
+   34.37
+  ]
+ },
+ {
   "id": "n-1228-cameras",
   "k": "Current affairs",
   "when": "2026-12-27",
