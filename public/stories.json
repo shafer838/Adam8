@@ -1,5 +1,351 @@
 [
  {
+  "id": "njinga-seat",
+  "k": "History",
+  "who": "Njinga of Ndongo, Luanda, 1622",
+  "h": "They offered her the floor. She refused it.",
+  "b": [
+   "In 1622 Njinga came to Luanda, in today’s Angola, to negotiate with the Portuguese governor. Her brother, the king of Ndongo, had sent her.",
+   "The governor had a chair. For her there was only a mat on the floor. The seating said who was meant to matter.",
+   "So, the accounts say, one of her attendants knelt, and she sat on the attendant’s back. Now she could talk to the governor at eye level.",
+   "She won a peace treaty, though the Portuguese soon broke it. She went on to rule, and fought them for decades. In 1656 they recognised her as ruler.",
+   "She sheltered people who had fled slavery, and also sold captives into it. A bold symbol is easy to admire. A whole life is harder to sum up."
+  ],
+  "q": "Can you admire one act without approving of the whole life?",
+  "s": "South African History Online; Jamestown-Yorktown Foundation; Harvard Library blog, 2013.",
+  "links": [
+   [
+    "South African History Online",
+    "https://sahistory.org.za/people/njinga-ana-de-sousa"
+   ],
+   [
+    "Jamestown-Yorktown Foundation",
+    "https://www.jyfmuseums.org/learn/teacher-resources-programs/classroom-resources/teaching-with-primary-sources/primary-source-alamandini-queen-njinga-of-ndongo"
+   ],
+   [
+    "Harvard Library blog",
+    "https://archive.blogs.harvard.edu/preserving/2013/11/18/the-enigmatic-queen-nzinga-of-ndongo/"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/njinga-seat.jpg",
+  "w": 1445,
+  "h2": 1100,
+  "deep": "#301f14",
+  "f": [
+   [
+    0.2,
+    0.4,
+    1.3
+   ],
+   [
+    0.8,
+    0.35,
+    1.6
+   ],
+   [
+    0.75,
+    0.75,
+    1.6
+   ],
+   [
+    0.18,
+    0.25,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Esther before Ahasuerus, Artemisia Gentileschi, 1620s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/njinga-seat.mp3",
+  "cue": [
+   0,
+   12.44,
+   18.56,
+   26.33,
+   35.68
+  ]
+ },
+ {
+  "id": "giraffe-qilin",
+  "k": "History",
+  "who": "The Yongle Emperor of China, 1414",
+  "h": "The giraffe that arrived as a good omen",
+  "b": [
+   "In 1414 a giraffe reached the court of China’s Yongle Emperor. It was a gift from the king of Bengal, and had probably come from East Africa.",
+   "People saw a qilin, a magical beast from Chinese legend. A qilin was a sign of good fortune, so this looked like heaven’s approval.",
+   "That was handy. The emperor had seized the throne, and his courtiers wrote gushing poems saying the animal proved his right to rule.",
+   "He seems to have been cooler about it. Good government, he said, matters more than magical signs. But he still had its portrait painted.",
+   "A second giraffe came a year later. The animal was only ever a giraffe. What people saw in it depended on what they needed it to mean."
+  ],
+  "q": "When have you seen a sign because you wanted one?",
+  "s": "The Metropolitan Museum of Art, “Giraffe with Two Keepers”; Science News, 2013; Smithsonian Magazine, 2017.",
+  "links": [
+   [
+    "The Metropolitan Museum of Art",
+    "https://metmuseum.org/art/collection/search/51649"
+   ],
+   [
+    "Science News",
+    "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china"
+   ],
+   [
+    "Smithsonian Magazine",
+    "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/giraffe-qilin.jpg",
+  "w": 1150,
+  "h2": 1818,
+  "deep": "#301e12",
+  "f": [
+   [
+    0.6,
+    0.6,
+    1.1
+   ],
+   [
+    0.75,
+    0.27,
+    1.8
+   ],
+   [
+    0.85,
+    0.87,
+    1.8
+   ],
+   [
+    0.6,
+    0.4,
+    1.4
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Giraffe with Two Keepers, artist unknown, China, 17th century or later. The Metropolitan Museum of Art, open access.",
+  "au": "voice/giraffe-qilin.mp3",
+  "cue": [
+   0,
+   12.24,
+   20.54,
+   28.25,
+   36.27
+  ]
+ },
+ {
+  "id": "ten-days",
+  "k": "History",
+  "who": "The calendar reform of 1582",
+  "h": "They went to bed on the 4th and woke on the 15th",
+  "b": [
+   "In Spain, Portugal, Poland and most of Italy, Thursday 4 October 1582 was followed by Friday 15 October. Ten dates simply never happened.",
+   "The old calendar, from Roman times, made each year about 11 minutes too long. That sounds like nothing. Over many centuries it added up to days.",
+   "By the 1500s the spring equinox was falling on 11 March, and the date of Easter was drifting with it. So Pope Gregory ordered a fix.",
+   "Many Protestant countries refused the pope’s calendar for years. Britain held out until 1752. Russia changed in 1918, so its October Revolution was in November.",
+   "The new rule skips three leap days every 400 years. Tiny errors don’t stay tiny. They wait, and someone later has to pay them back at once."
+  ],
+  "q": "What small error in your life is quietly adding up?",
+  "s": "Encyclopedia Virginia; Oxford University Press blog, 2011; University of Cambridge, History and Philosophy of Science.",
+  "links": [
+   [
+    "Encyclopedia Virginia",
+    "https://encyclopediavirginia.org/entries/the-gregorian-calendar/"
+   ],
+   [
+    "Oxford University Press blog",
+    "https://blog.oup.com/2011/10/gregorian-calendar/"
+   ],
+   [
+    "University of Cambridge",
+    "https://www.sites.hps.cam.ac.uk/starry/calendar.html"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/ten-days.jpg",
+  "w": 1224,
+  "h2": 1100,
+  "deep": "#302017",
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.1
+   ],
+   [
+    0.5,
+    0.15,
+    1.6
+   ],
+   [
+    0.32,
+    0.7,
+    1.8
+   ],
+   [
+    0.82,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Pope Gregory XVI Visiting the Church of San Benedetto at Subiaco, Jean-François Montessuy, 1843 (a later pope). The Metropolitan Museum of Art, open access.",
+  "au": "voice/ten-days.mp3",
+  "cue": [
+   0,
+   13.8,
+   22.87,
+   32.05,
+   43.31
+  ]
+ },
+ {
+  "id": "makassar-fleet",
+  "k": "History",
+  "who": "Arnhem Land and Makassar, to 1907",
+  "h": "Northern Australia traded with Asia before Cook",
+  "b": [
+   "From at least 1700, says the National Museum of Australia, fleets sailed each year from Makassar, in today’s Indonesia, to Arnhem Land.",
+   "They came each December for trepang, or sea cucumber, a prized food in China. By the mid-1800s they supplied about a third of what China wanted.",
+   "The visitors brought cloth, tobacco and metal blades. Yolngu people took in new words too, including one for money. Some families were joined by marriage.",
+   "After 1901 the new Australian government shut the trade out, to guard its borders and build a local industry. The last boat came in 1907.",
+   "Makassar boats still sail across Arnhem Land’s rock art. The idea of a continent cut off until Europeans came leaves out a neighbour who called every year."
+  ],
+  "q": "What do we lose when we start a country’s story too late?",
+  "s": "National Museum of Australia, “Trade with the Makasar”; Australian National Maritime Museum.",
+  "links": [
+   [
+    "National Museum of Australia",
+    "https://www.nma.gov.au/defining-moments/resources/trade-with-the-makasar"
+   ],
+   [
+    "Australian National Maritime Museum",
+    "https://www.sea.museum/en/1606-contact-at-cape-keerweer/makassan-trade"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/makassar-fleet.jpg",
+  "w": 1880,
+  "h2": 1100,
+  "deep": "#2b3028",
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.1
+   ],
+   [
+    0.68,
+    0.6,
+    1.7
+   ],
+   [
+    0.15,
+    0.85,
+    1.7
+   ],
+   [
+    0.35,
+    0.65,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Boats on the Seacoast at Etaples, Charles-François Daubigny, 1871. The Metropolitan Museum of Art, open access.",
+  "au": "voice/makassar-fleet.mp3",
+  "cue": [
+   0,
+   12.22,
+   21.8,
+   30.98,
+   40.41
+  ]
+ },
+ {
+  "id": "battuta-road",
+  "k": "History",
+  "who": "Ibn Battuta, from 1325",
+  "h": "He left for Mecca and was gone over 20 years",
+  "b": [
+   "In 1325 Ibn Battuta, aged 21, rode out of Tangier in Morocco on a donkey, alone. He was going to Mecca, on the pilgrimage every Muslim hopes to make.",
+   "He got there, and then he kept going. It was more than 20 years before he saw Morocco again, and even then he soon set off once more.",
+   "By some counts he covered about 120,000 kilometres, through what are now 40 or more countries.",
+   "Back home, the sultan had him dictate it all to a writer, Ibn Juzayy. Parts were borrowed from older books, and scholars doubt he saw every place he describes.",
+   "Still, most of the journey was never the plan. He set out for one place. The rest came from not turning around."
+  ],
+  "q": "Which plan of yours turned into something much bigger?",
+  "s": "University of California, Berkeley, The Travels of Ibn Battuta; World History Encyclopedia.",
+  "links": [
+   [
+    "UC Berkeley, 1325",
+    "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/across-north-africa-cairo-1325"
+   ],
+   [
+    "UC Berkeley, The Travels of Ibn Battuta",
+    "https://orias.berkeley.edu/node/163"
+   ],
+   [
+    "World History Encyclopedia",
+    "https://www.worldhistory.org/Ibn_Battuta/"
+   ]
+  ],
+  "added": "2026-12-29",
+  "img": "img/battuta-road.jpg",
+  "w": 1150,
+  "h2": 1375,
+  "deep": "#302218",
+  "f": [
+   [
+    0.5,
+    0.4,
+    1.1
+   ],
+   [
+    0.42,
+    0.28,
+    1.8
+   ],
+   [
+    0.85,
+    0.6,
+    1.6
+   ],
+   [
+    0.5,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Seated Arab Man with Horse, Alfred Dedreux, possibly ca. 1850–58. The Metropolitan Museum of Art, open access.",
+  "au": "voice/battuta-road.mp3",
+  "cue": [
+   0,
+   14.14,
+   21.95,
+   28.91,
+   38.68
+  ]
+ },
+ {
   "id": "herodotus-custom",
   "k": "Great books",
   "who": "Herodotus, The Histories",
