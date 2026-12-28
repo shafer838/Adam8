@@ -1,5 +1,277 @@
 [
  {
+  "id": "n-1229-silk",
+  "when": "2026-12-26",
+  "who": "China and the United States",
+  "h": "A 2,300-year-old set of silk texts is whole again",
+  "b": [
+   "China says the last missing part of an ancient set of silk writings is home. The set had been split up for about 80 years.",
+   "The Zidanku manuscripts are about 2,300 years old, and are described as the earliest writings on silk found in China so far.",
+   "This volume had been in the United States. The Arthur M. Sackler Foundation handed it over in New York on 9 November, and it reached Beijing two days later.",
+   "The news was made public on 26 December. The volume is now in a museum in Changsha, in Hunan, the province where the set was found.",
+   "China calls it a recovery. The handover was also a gift. One event can carry two stories, and sometimes that is how both sides can agree to it."
+  ],
+  "q": "Is there something you hold that would mean more somewhere else?",
+  "s": "South China Morning Post, 27 December 2026; China Daily via The Star, 26 December 2026.",
+  "links": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us"
+   ],
+   [
+    "The Star",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/us-returns-2300-year-old-silk-manuscript-to-china-after-80-years-overseas"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.47,
+    1.4
+   ],
+   [
+    0.6,
+    0.13,
+    1.7
+   ],
+   [
+    0.35,
+    0.6,
+    1.7
+   ],
+   [
+    0.55,
+    0.45,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Lady Xuanwen Giving Instruction on the Rites of Zhou, Chen Hongshou, 1638. Cleveland Museum of Art, open access.",
+  "k": "Current affairs",
+  "added": "2026-12-29",
+  "img": "img/n-1229-silk.jpg",
+  "w": 828,
+  "h2": 2442,
+  "deep": "#30261c",
+  "au": "voice/n-1229-silk.mp3",
+  "cue": [
+   0,
+   11.84,
+   20.29,
+   30.32,
+   39.28
+  ]
+ },
+ {
+  "id": "n-1229-toads",
+  "when": "2026-12-26",
+  "who": "Groote Eylandt, Northern Territory",
+  "h": "The dogs whose best day is finding nothing",
+  "b": [
+   "Groote Eylandt, a large island off the Northern Territory, has no cane toads. The people who look after it want to keep it that way.",
+   "The toads were brought to Australia about 90 years ago and have since spread across northern Australia. Their poison can kill the animals that eat them.",
+   "So the island uses trained dogs. The ABC met two that check bags at the airport. The land council describes another that checks goods at the barge landing.",
+   "Building materials, machines and vehicles must be inspected when they arrive. Travellers are asked to check their own belongings too.",
+   "Prevention is a strange kind of work. When it goes well, nothing happens, and nothing is very easy to forget to thank."
+  ],
+  "q": "Who in your life is quietly stopping things from going wrong?",
+  "s": "ABC News, 26 December 2026; Anindilyakwa Land Council, cane toads page, read December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172"
+   ],
+   [
+    "Anindilyakwa Land Council",
+    "https://anindilyakwa.com.au/land-and-sea/quarantine-and-biosecurity/cane-toads/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.2
+   ],
+   [
+    0.25,
+    0.35,
+    1.5
+   ],
+   [
+    0.47,
+    0.58,
+    1.8
+   ],
+   [
+    0.5,
+    0.85,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "On Bos’n’s Hill, Edmund C. Tarbell, 1901. Cleveland Museum of Art, open access.",
+  "k": "Current affairs",
+  "added": "2026-12-29",
+  "img": "img/n-1229-toads.jpg",
+  "w": 1150,
+  "h2": 1557,
+  "deep": "#27302c",
+  "au": "voice/n-1229-toads.mp3",
+  "cue": [
+   0,
+   10.58,
+   19.33,
+   28.63,
+   36.14
+  ]
+ },
+ {
+  "id": "n-1229-davidjones",
+  "when": "2026-12-28",
+  "who": "David Jones",
+  "h": "The last day at the department store",
+  "b": [
+   "Several David Jones stores opened for the last time on Monday 28 December, including Warringah Mall in Sydney and Highpoint in Melbourne.",
+   "The retailer went into administration, a process for companies that can’t pay their debts. It is closing 23 of its 38 stores.",
+   "About 2,000 jobs are expected to go. More stores are due to shut in January.",
+   "A department store was built on one idea: put everything under one roof, and people will come and stay a while. Now a phone can hold a bigger shop.",
+   "But a shop was never only a place to buy. It was somewhere to meet, to look, to be out among people. When a store shuts, ask which of its jobs you will miss."
+  ],
+  "q": "Which place do you go to for a reason that isn’t the official one?",
+  "s": "ABC News, 28 December 2026; The Nightly, 28 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098"
+   ],
+   [
+    "The Nightly",
+    "https://thenightly.com.au/business/david-jones-store-closures-nine-shops-to-close-on-december-28-as-2000-lose-jobs-c-23345204"
+   ]
+  ],
+  "f": [
+   [
+    0.4,
+    0.45,
+    1.2
+   ],
+   [
+    0.3,
+    0.2,
+    1.8
+   ],
+   [
+    0.88,
+    0.35,
+    1.7
+   ],
+   [
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "At the Milliner’s, Edgar Degas, 1882. The Metropolitan Museum of Art, open access.",
+  "k": "Current affairs",
+  "added": "2026-12-29",
+  "img": "img/n-1229-davidjones.jpg",
+  "w": 1233,
+  "h2": 1100,
+  "deep": "#302116",
+  "au": "voice/n-1229-davidjones.mp3",
+  "cue": [
+   0,
+   11.56,
+   20.1,
+   25.75,
+   34.5
+  ]
+ },
+ {
+  "id": "n-1229-backup",
+  "when": "2026-12-28",
+  "who": "Cash in Australia",
+  "h": "Cash was fading. Then the screens went down.",
+  "b": [
+   "Demand for cash has grown in Australia after recent cyber attacks and outages, the ABC reports. One of them cut NAB customers off from online banking.",
+   "Even before that, cash had stopped shrinking. It made up about 15 per cent of everyday payments in 2025, up from about 13 per cent in 2022.",
+   "Three in four Australians surveyed had cash in their wallet. The middle amount was about 65 dollars.",
+   "Other countries are thinking about back-ups too. New Zealand’s central bank suggests having an account at a second bank.",
+   "We usually judge a tool by how often we use it. A back-up is different. Its value is in the one day when everything else stops."
+  ],
+  "q": "What do you rely on every day that has no back-up?",
+  "s": "ABC News, 28 December 2026; Reserve Bank of Australia Bulletin, 20 April 2026; SBS News, 15 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368"
+   ],
+   [
+    "Reserve Bank of Australia",
+    "https://www.rba.gov.au/publications/bulletin/2026/apr/cash-use-in-australia-what-the-2025-consumer-payments-survey-tells-us.html"
+   ],
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/is-cash-king-again-why-it-pays-to-keep-some-on-hand/csvuwr7zx"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.1
+   ],
+   [
+    0.75,
+    0.6,
+    1.8
+   ],
+   [
+    0.6,
+    0.75,
+    1.8
+   ],
+   [
+    0.4,
+    0.45,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Banker’s Table, William Michael Harnett, 1877. The Metropolitan Museum of Art, open access.",
+  "k": "Current affairs",
+  "added": "2026-12-29",
+  "img": "img/n-1229-backup.jpg",
+  "w": 1647,
+  "h2": 1100,
+  "deep": "#302013",
+  "au": "voice/n-1229-backup.mp3",
+  "cue": [
+   0,
+   13.46,
+   23.92,
+   30.4,
+   37.13
+  ]
+ },
+ {
   "id": "catfish-cancer",
   "who": "Brown bullhead catfish",
   "h": "A cancer that swims from fish to fish",
