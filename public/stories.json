@@ -1,5 +1,76 @@
 [
  {
+  "id": "n-1229-veterans",
+  "when": "2026-12-28",
+  "who": "United States",
+  "h": "Two payments, and the rule that shrank one",
+  "b": [
+   "A new US law, signed on 28 December, changes what some wounded veterans are paid. More than 50,000 people are expected to gain.",
+   "Until now, veterans who had to retire through combat injury lost retirement pay when they also drew disability pay. The new law ends that for them.",
+   "Supporters call the old cut unjust and say both payments were earned. Veterans’ groups and members of both parties backed the change.",
+   "The House passed it 372 to 51. The reports we read don’t give the reasons of those who voted no. An earlier plan to help fund it by cutting other payments was dropped.",
+   "Almost everyone agrees with thanking people. The harder question comes next: who pays for the thanks?"
+  ],
+  "q": "When two groups both have a fair claim, how would you decide who gives way?",
+  "s": "The National News Desk via Local 12, 28 December 2026; Veterans of Foreign Wars, 28 December 2026; When In Your State via Yahoo News, 20 December 2026.",
+  "links": [
+   [
+    "Local 12",
+    "https://local12.com/news/nation-world/major-richard-star-take-care-of-americas-veterans-act"
+   ],
+   [
+    "Veterans of Foreign Wars",
+    "https://www.vfw.org/media-and-events/latest-releases/archives/2026/12/vfw-celebrates-as-landmark-veterans-bill-is-signed-into-law"
+   ],
+   [
+    "Yahoo News",
+    "https://www.yahoo.com/news/politics/articles/congress-passes-bill-could-boost-232000672.html"
+   ]
+  ],
+  "f": [
+   [
+    0.52,
+    0.45,
+    1.1
+   ],
+   [
+    0.35,
+    0.55,
+    1.6
+   ],
+   [
+    0.52,
+    0.3,
+    1.8
+   ],
+   [
+    0.6,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Veteran in a New Field, Winslow Homer, 1865. The Metropolitan Museum of Art, open access.",
+  "k": "Politics",
+  "added": "2026-12-29",
+  "img": "img/n-1229-veterans.jpg",
+  "w": 1737,
+  "h2": 1100,
+  "deep": "#302414",
+  "au": "voice/n-1229-veterans.mp3",
+  "cue": [
+   0,
+   11.84,
+   21.06,
+   29.36,
+   40.82
+  ]
+ },
+ {
   "id": "njinga-seat",
   "k": "History",
   "who": "Njinga of Ndongo, Luanda, 1622",
