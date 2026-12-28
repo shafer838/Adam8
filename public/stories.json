@@ -140,7 +140,7 @@
   ]
  },
  {
-  "id": "ten-days-1582",
+  "id": "calendar-1582",
   "k": "History",
   "who": "The calendar reform of 1582",
   "h": "They went to bed on the 4th and woke on the 15th",
@@ -168,7 +168,7 @@
    ]
   ],
   "added": "2026-12-29",
-  "img": "img/ten-days-1582.jpg",
+  "img": "img/calendar-1582.jpg",
   "w": 1224,
   "h2": 1100,
   "deep": "#302017",
@@ -200,7 +200,7 @@
    ]
   ],
   "art": "Pope Gregory XVI Visiting the Church of San Benedetto at Subiaco, Jean-François Montessuy, 1843 (a later pope). The Metropolitan Museum of Art, open access.",
-  "au": "voice/ten-days-1582.mp3",
+  "au": "voice/calendar-1582.mp3",
   "cue": [
    0,
    13.8,
