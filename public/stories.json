@@ -1,5 +1,319 @@
 [
  {
+  "id": "catfish-cancer",
+  "who": "Brown bullhead catfish",
+  "h": "A cancer that swims from fish to fish",
+  "b": [
+   "Around 2012, catfish in a lake on the border of Vermont and Quebec began turning up with raised black lumps. They were melanomas, a kind of cancer.",
+   "Scientists read the DNA of the tumours. If each fish had grown its own, every tumour should have matched the fish it was in.",
+   "They didn’t. Tumours from different fish matched each other better than they matched their hosts. The cancer cells themselves were passing between fish.",
+   "It is only the fourth cancer known to spread this way in animals, after ones in Tasmanian devils, dogs and shellfish. Researchers see no known threat to people.",
+   "How it moves is still unknown. But the clue is worth keeping: to learn where something came from, ask what it is most closely related to."
+  ],
+  "q": "What have you blamed on a place that may really have travelled there?",
+  "s": "University of Vermont via ScienceDaily, 22 December 2026; Science Media Centre Spain, 22 July 2026. The study by Curd and colleagues appeared in Nature in July 2026.",
+  "links": [
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+   ],
+   [
+    "Science Media Centre Spain",
+    "https://sciencemediacentre.es/en/transmissible-melanoma-type-cancer-has-been-discovered-fish-fourth-known-contagious-tumor-among"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.35,
+    1.2
+   ],
+   [
+    0.35,
+    0.3,
+    1.8
+   ],
+   [
+    0.4,
+    0.85,
+    1.6
+   ],
+   [
+    0.75,
+    0.6,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Leaping Carp, Liu Jie, Ming dynasty (1368–1644). Cleveland Museum of Art, open access.",
+  "k": "Science",
+  "added": "2026-12-29",
+  "img": "img/catfish-cancer.jpg",
+  "w": 1150,
+  "h2": 2023,
+  "deep": "#302214",
+  "au": "voice/catfish-cancer.mp3",
+  "cue": [
+   0,
+   12.14,
+   19.22,
+   27.14,
+   36.78
+  ]
+ },
+ {
+  "id": "pando-aspen",
+  "who": "Pando, a forest in Utah",
+  "h": "A forest that is really one tree",
+  "b": [
+   "In Utah there is a grove of aspens covering about 43 hectares. Walk through it and you pass thousands upon thousands of trunks.",
+   "They are all one living thing. The trunks are shoots from a shared set of roots, and each is a genetic copy of the others. It is called Pando.",
+   "One estimate gives it 47,000 stems and a weight of nearly six million kilograms. That count was made before many older stems died.",
+   "Its age is a mystery. A trunk there may be 120 to 150 years old, but nobody has a good way to date the roots. Guesses run from hundreds of years to thousands.",
+   "New shoots are now scarce, probably because deer, elk or cattle eat them. What looks like a crowd can be one life, and it lasts only if the young parts do."
+  ],
+  "q": "What in your life looks like many separate things, but shares one root?",
+  "s": "Western Aspen Alliance, Utah State University, “Sizing Up Pando”, read December 2026.",
+  "links": [
+   [
+    "Utah State University",
+    "https://qanr.usu.edu/western-aspen-alliance/pando/sizing-up"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.1
+   ],
+   [
+    0.45,
+    0.35,
+    1.6
+   ],
+   [
+    0.75,
+    0.4,
+    1.6
+   ],
+   [
+    0.7,
+    0.8,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Autumn, a Wood Path, Sanford Robinson Gifford, 1876. Cleveland Museum of Art, open access.",
+  "k": "Science",
+  "added": "2026-12-29",
+  "img": "img/pando-aspen.jpg",
+  "w": 1150,
+  "h2": 1379,
+  "deep": "#301a14",
+  "au": "voice/pando-aspen.mp3",
+  "cue": [
+   0,
+   10.6,
+   18.8,
+   27.78,
+   39.17
+  ]
+ },
+ {
+  "id": "birthday-23",
+  "who": "The birthday problem",
+  "h": "Just 23 people, and two probably share a birthday",
+  "b": [
+   "How many people do you need in a room before two of them probably share a birthday? You might guess about 180, half the days in a year.",
+   "The answer is 23. With that many people, the chance of a shared birthday is just over 50 per cent. With 40 people, it is about 90 per cent.",
+   "It feels wrong because we picture someone matching our own birthday. But the question is about any two people in the room.",
+   "Among 23 people there are 253 different pairs. Each pair is a small chance of a match, and those small chances add up fast.",
+   "So a surprising coincidence is often not surprising at all. Before you call it fate, count how many ways it could have happened."
+  ],
+  "q": "Which coincidence in your life had more chances to happen than you thought?",
+  "s": "Office of the Chief Scientist, Australian Government, “The birthday problem”, May 2011. The number of pairs is 23 times 22, divided by 2.",
+  "links": [
+   [
+    "Australia’s Chief Scientist",
+    "https://www.chiefscientist.gov.au/2011/05/the-birthday-problem"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.1
+   ],
+   [
+    0.55,
+    0.55,
+    1.7
+   ],
+   [
+    0.25,
+    0.45,
+    1.7
+   ],
+   [
+    0.8,
+    0.25,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Merry Company on a Terrace, Jan Steen, ca. 1670. The Metropolitan Museum of Art, open access.",
+  "k": "Science",
+  "added": "2026-12-29",
+  "img": "img/birthday-23.jpg",
+  "w": 1150,
+  "h2": 1237,
+  "deep": "#302719",
+  "au": "voice/birthday-23.mp3",
+  "cue": [
+   0,
+   12.09,
+   21.46,
+   28.31,
+   37.38
+  ]
+ },
+ {
+  "id": "greenland-whales",
+  "who": "East Greenland",
+  "h": "The whales that followed a little fish north",
+  "b": [
+   "Ship surveys off East Greenland once found no humpback whales at all. In 2007 they counted 7. In 2024 they counted more than 150.",
+   "Researchers from Greenland, Denmark and Iceland put together surveys from planes and ships, satellite tags, and what Inuit hunters had seen.",
+   "They estimate that about 16,000 humpback, fin and minke whales fed along that coast in the summer of 2024. It is an estimate from a model, not a head count.",
+   "The likely reason is a small fish called capelin. As the sea warmed and the ice drew back, the capelin moved north, and the whales came after them.",
+   "More whales sounds like simply good news, but the lead scientist worries narwhals could be pushed out. When one small thing moves, a whole world can move with it."
+  ],
+  "q": "What small thing, if it moved, would rearrange your whole life?",
+  "s": "Frontiers via ScienceDaily, 25 December 2026. The study by Heide-Jørgensen and colleagues appeared in Frontiers in Marine Science in 2026.",
+  "links": [
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+   ]
+  ],
+  "f": [
+   [
+    0.25,
+    0.7,
+    1.7
+   ],
+   [
+    0.45,
+    0.55,
+    1.6
+   ],
+   [
+    0.55,
+    0.7,
+    1.7
+   ],
+   [
+    0.85,
+    0.6,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Whalers, Joseph Mallord William Turner, ca. 1845. The Metropolitan Museum of Art, open access.",
+  "k": "Science",
+  "added": "2026-12-29",
+  "img": "img/greenland-whales.jpg",
+  "w": 1467,
+  "h2": 1100,
+  "deep": "#302b1f",
+  "au": "voice/greenland-whales.mp3",
+  "cue": [
+   0,
+   13.74,
+   22.42,
+   32.86,
+   41.58
+  ]
+ },
+ {
+  "id": "moon-stardust",
+  "who": "Exploding stars and the Moon",
+  "h": "The Moon may keep a diary of dying stars",
+  "b": [
+   "When a star explodes, it throws dust across space. A little of it lands on Earth, and scientists have found traces deep in the sea floor.",
+   "The traces point to nearby explosions about 2.3 million and 7.3 million years ago. But the sea floor record fades after about 10 million years.",
+   "The Moon has no rain, no rivers and no sea. Its dust is only stirred by small impacts, which slowly bury whatever falls there.",
+   "A team led from Hawaii modelled that stirring and checked it against Apollo samples. They think Moon soil could hold star dust from 80 to 100 million years ago.",
+   "It is still a prediction, and new samples are needed to test it. But a quiet place can be the best witness, because nothing has tidied up."
+  ],
+  "q": "Where in your life is there a quiet record of what happened?",
+  "s": "University of Hawaii at Manoa via ScienceDaily, 27 December 2026. The study by Costello and colleagues appeared in Physical Review Letters in 2026.",
+  "links": [
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
+   ]
+  ],
+  "f": [
+   [
+    0.7,
+    0.15,
+    1.8
+   ],
+   [
+    0.25,
+    0.2,
+    1.6
+   ],
+   [
+    0.42,
+    0.52,
+    1.7
+   ],
+   [
+    0.5,
+    0.78,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Drying the Linen, or Moonrise at the Priory, Maurice Denis, 1894. Cleveland Museum of Art, open access.",
+  "k": "Science",
+  "added": "2026-12-29",
+  "img": "img/moon-stardust.jpg",
+  "w": 1150,
+  "h2": 1311,
+  "deep": "#302f1e",
+  "au": "voice/moon-stardust.mp3",
+  "cue": [
+   0,
+   10.96,
+   21.23,
+   29.27,
+   39.56
+  ]
+ },
+ {
   "id": "n-1229-veterans",
   "when": "2026-12-28",
   "who": "United States",
