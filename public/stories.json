@@ -1,5 +1,337 @@
 [
  {
+  "id": "n-1230-pterosaur",
+  "k": "Science",
+  "when": "2026-12-24",
+  "who": "Brazil, reported 24 December 2026",
+  "h": "Built the wings first, and finished the rest later",
+  "b": [
+   "In southern Brazil, a slab of sandstone held a rare thing: a young flying reptile with much of its skeleton still in place.",
+   "It was a pterosaur called Caiuajara. Its skull was just 7 centimetres long, and it had lived in an ancient desert in the age of dinosaurs.",
+   "Its bones told two stories. In the arms, which held up the wings, many bones had already joined firmly. In the hips, they were only weakly joined.",
+   "The researchers think it could have flown while still growing. That rests mainly on one fossil, and an earlier study suggested a slower start.",
+   "Bodies don’t grow evenly. They often finish first whatever they need first."
+  ],
+  "q": "What did you have to get good at early, before the rest of you was ready?",
+  "s": "Sci.News, 24 December 2026; Aires and colleagues, Palaeoworld, online 17 December 2026.",
+  "links": [
+   [
+    "Sci.News",
+    "https://www.sci.news/paleontology/juvenile-caiuajara-dobruskii-15290.html"
+   ],
+   [
+    "Palaeoworld (the study)",
+    "https://www.sciencedirect.com/science/article/pii/S1871174X2600171X"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-pterosaur.jpg",
+  "f": [
+   [
+    0.42,
+    0.55,
+    1.5
+   ],
+   [
+    0.42,
+    0.55,
+    1.8
+   ],
+   [
+    0.6,
+    0.75,
+    1.7
+   ],
+   [
+    0.9,
+    0.75,
+    1.7
+   ],
+   [
+    0.45,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Goose and Reeds, from a pair of screens, Maruyama Ōkyo, 1774. The Metropolitan Museum of Art, open access.",
+  "w": 2373,
+  "h2": 1077,
+  "deep": "#30241a",
+  "au": "voice/n-1230-pterosaur.mp3",
+  "cue": [
+   0,
+   10.75,
+   19.67,
+   28.53,
+   36.64
+  ]
+ },
+ {
+  "id": "n-1230-instanton",
+  "k": "Science",
+  "when": "2026-12-28",
+  "who": "CERN, reported 28 December 2026",
+  "h": "A 1-in-4,300 fluke is still not proof enough",
+  "b": [
+   "Physicists at CERN, near Geneva, may have glimpsed something predicted about 50 years ago: a sudden quantum leap called an instanton.",
+   "In theory, these tiny leaps happen in the force that holds the heart of an atom together. One should leave a round spray of many slow particles.",
+   "The ATLAS team searched collisions recorded in 2015, using a computer trained to spot that pattern. They found more of them than expected.",
+   "Ordinary collisions would look like this by chance about once in 4,300 tries. For a discovery, physicists want about one in 3.5 million.",
+   "The team calls it a promising hint, not an observation. Setting the bar before you look is how you avoid fooling yourself."
+  ],
+  "q": "What would it take to change your mind, and could you write it down in advance?",
+  "s": "Sci.News, 28 December 2026; CERN, 15 December 2026; Live Science, 4 December 2026.",
+  "links": [
+   [
+    "Sci.News",
+    "https://www.sci.news/physics/instantons-15293.html"
+   ],
+   [
+    "CERN, via EuropaWire",
+    "https://news.europawire.eu/atlas-collision-data-offer-new-clues-to-elusive-instantons-predicted-by-particle-physics/2026/12/15/20/14/04/194809/"
+   ],
+   [
+    "Live Science, via Yahoo News",
+    "https://www.yahoo.com/news/science/articles/cern-physicists-may-spotted-bizarre-181436399.html"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-instanton.jpg",
+  "f": [
+   [
+    0.35,
+    0.62,
+    1.5
+   ],
+   [
+    0.2,
+    0.62,
+    1.8
+   ],
+   [
+    0.5,
+    0.55,
+    1.7
+   ],
+   [
+    0.55,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "art": "Two Court Ladies with Fireworks, artist unknown, India, ca. 1725. The Metropolitan Museum of Art, open access.",
+  "w": 689,
+  "h2": 1604,
+  "deep": "#302c23",
+  "au": "voice/n-1230-instanton.mp3",
+  "cue": [
+   0,
+   12.16,
+   20.29,
+   29.12,
+   38.85
+  ]
+ },
+ {
+  "id": "ice-floats",
+  "k": "Science",
+  "who": "Why lakes freeze from the top",
+  "h": "If ice sank, winter would be deadly for fish",
+  "b": [
+   "Most things shrink as they get colder, and the solid sinks in its own liquid. Water breaks the pattern.",
+   "It does shrink as it cools, but only down to about 4 degrees Celsius. Below that, it starts to spread out again.",
+   "When it freezes, its molecules lock into an open lattice with gaps in it. Ice ends up about 9 per cent less dense than the water, so it floats.",
+   "In a cold winter, the ice forms a lid. The densest water, at about 4 degrees, sinks to the bottom, where fish can wait for spring.",
+   "If water behaved like most liquids, lakes could freeze from the bottom up. A tiny oddity can hold up a whole world."
+  ],
+  "q": "What small, strange fact is quietly holding up your world?",
+  "s": "United States Geological Survey, Water Science School, Water Density.",
+  "links": [
+   [
+    "US Geological Survey",
+    "https://www.usgs.gov/water-science-school/science/water-density"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/ice-floats.jpg",
+  "f": [
+   [
+    0.65,
+    0.5,
+    1.6
+   ],
+   [
+    0.3,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.75,
+    1.8
+   ],
+   [
+    0.2,
+    0.6,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Sports on a Frozen River, Aert van der Neer, ca. 1660. The Metropolitan Museum of Art, open access.",
+  "w": 1667,
+  "h2": 1100,
+  "deep": "#302820",
+  "au": "voice/ice-floats.mp3",
+  "cue": [
+   0,
+   9.21,
+   16.43,
+   25.11,
+   33.01
+  ]
+ },
+ {
+  "id": "willow-water",
+  "k": "Science",
+  "who": "Jan Baptist van Helmont, 1600s",
+  "h": "He weighed a tree to find out what trees eat",
+  "b": [
+   "Where does a tree get its wood? In the 1600s, Jan Baptist van Helmont planted a small willow in 200 pounds of dried soil, and watered it.",
+   "Five years later the tree had gained about 164 pounds. He dried the soil and weighed it again. It had lost only about two ounces.",
+   "So the tree was not eating the soil. He decided that all that wood must have come from water alone.",
+   "It was a clever test with an incomplete answer. Much of a tree is built from carbon dioxide, an invisible gas that leaves take from the air.",
+   "His weighing was careful, but he never suspected the air. A good experiment can still miss the thing you didn’t think to measure."
+  ],
+  "q": "What might you be leaving out because you can’t see it?",
+  "s": "McGill University Office for Science and Society, 2022; College of St Benedict and St John’s University, quoting van Helmont’s own account, published 1648.",
+  "links": [
+   [
+    "McGill University",
+    "https://mcgill.ca/oss/node/9037"
+   ],
+   [
+    "College of St Benedict and St John’s University",
+    "https://employees.csbsju.edu/SSAUPE/biol115/van_helmont.htm"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/willow-water.jpg",
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.6
+   ],
+   [
+    0.85,
+    0.35,
+    1.7
+   ],
+   [
+    0.45,
+    0.85,
+    1.6
+   ],
+   [
+    0.6,
+    0.2,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Willows and Farmhouse at Sainte-Catherine-lès-Arras, Jean-Baptiste-Camille Corot, 1871. Cleveland Museum of Art, open access.",
+  "w": 1334,
+  "h2": 1100,
+  "deep": "#302f29",
+  "au": "voice/willow-water.mp3",
+  "cue": [
+   0,
+   12.16,
+   21.25,
+   26.93,
+   35.55
+  ]
+ },
+ {
+  "id": "bees-zero",
+  "k": "Science",
+  "who": "Honeybees, study from 2018",
+  "h": "Bees worked out that nothing is less than one",
+  "b": [
+   "Zero is a strange idea. It asks you to treat nothing as if it were something. Can an insect do that?",
+   "Australian and French researchers trained honeybees with a sugar reward. Shown two pictures, the bees learned to pick the one with fewer shapes.",
+   "Then came the trick: a picture with nothing on it. The bees had never met one in training, yet they tended to treat blank as the smaller number.",
+   "They managed it with fewer than a million brain cells. You have about 86 billion.",
+   "A big idea may not need a big brain. Sometimes it only needs the right question, asked in a way the thinker can answer."
+  ],
+  "q": "Who might be smarter than you think, if you asked them differently?",
+  "s": "RMIT University, 8 June 2018, on Howard and colleagues, Science, 2018; ScienceDaily, 7 June 2018.",
+  "links": [
+   [
+    "RMIT University",
+    "https://www.rmit.edu.au/news/all-news/2018/jun/honeybees-zero-in-on-nothing"
+   ],
+   [
+    "ScienceDaily",
+    "https://sciencedaily.com/releases/2018/06/180607141031.htm"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/bees-zero.jpg",
+  "f": [
+   [
+    0.5,
+    0.2,
+    1.6
+   ],
+   [
+    0.3,
+    0.4,
+    1.7
+   ],
+   [
+    0.7,
+    0.62,
+    1.8
+   ],
+   [
+    0.55,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Vase of Flowers, Margareta Haverman, 1716. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1521,
+  "deep": "#2d302d",
+  "au": "voice/bees-zero.mp3",
+  "cue": [
+   0,
+   9.17,
+   17.49,
+   25.62,
+   30.94
+  ]
+ },
+ {
   "id": "n-1230-hormuz",
   "k": "Politics",
   "when": "2026-12-29",
