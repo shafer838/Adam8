@@ -1,5 +1,323 @@
 [
  {
+  "id": "kohelet-breath",
+  "k": "Great books",
+  "who": "Ecclesiastes (Kohelet), the Hebrew Bible",
+  "h": "The Bible’s “vanity” literally means a breath",
+  "b": [
+   "“All is vanity.” It is one of the best-known lines in the King James Bible. To modern ears it sounds like a complaint about showing off.",
+   "The Hebrew word is hevel, and its plain meaning is breath, or vapour. The book uses it again and again.",
+   "Translators have tried vanity, futility and vapour. One version says “merest breath”. Each choice makes a slightly different book.",
+   "Hevel is also the Hebrew name of Abel, the brother who is killed in Genesis. A life can be short and still be real.",
+   "Read it as breath and the mood changes. Perhaps the book isn’t saying life is worthless. Perhaps it says life can’t be held on to."
+  ],
+  "q": "Does something matter less because it doesn’t last?",
+  "s": "Ecclesiastes 1:2; My Jewish Learning; Sefaria source sheet by Rebecca Kaufman.",
+  "links": [
+   [
+    "My Jewish Learning",
+    "https://www.myjewishlearning.com/article/all-is-vanity-how-to-understand-kohelets-famous-lament/"
+   ],
+   [
+    "Sefaria",
+    "https://voices.sefaria.org/sheets/438130"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/kohelet-breath.jpg",
+  "f": [
+   [
+    0.6,
+    0.35,
+    1.6
+   ],
+   [
+    0.72,
+    0.78,
+    1.8
+   ],
+   [
+    0.15,
+    0.62,
+    1.7
+   ],
+   [
+    0.85,
+    0.58,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Soap Bubbles, Jean Siméon Chardin, ca. 1733–34. The Metropolitan Museum of Art, open access.",
+  "w": 1138,
+  "h2": 1100,
+  "deep": "#301f13",
+  "au": "voice/kohelet-breath.mp3",
+  "cue": [
+   0,
+   11.18,
+   17.32,
+   25.41,
+   32.62
+  ]
+ },
+ {
+  "id": "khaldun-generations",
+  "k": "Great books",
+  "who": "Ibn Khaldun, the Muqaddimah",
+  "h": "Why great families fade by the fourth generation",
+  "b": [
+   "In the 1370s Ibn Khaldun, born in Tunis, withdrew to a castle in what is now Algeria. He had seen rulers rise and fall, and wanted to know why.",
+   "In the Muqaddimah he said power comes from group feeling, the bond that makes people stand by each other.",
+   "The first generation has it, because life was hard and they needed one another. The second gets comfortable. The third forgets what hardship was.",
+   "He gave each generation forty years. So most dynasties, he thought, last about 120 years, like a long human life.",
+   "It is a pattern, not a law, and history has exceptions. But his warning is a good one: comfort can wear away the very thing that won it."
+  ],
+  "q": "What did hard times give your family that easy times might lose?",
+  "s": "Ibn Khaldun, The Muqaddimah, translated by Franz Rosenthal; Encyclopedia.com biography.",
+  "links": [
+   [
+    "Encyclopedia.com",
+    "https://encyclopedia.com/topic/Ibn_Khaldun.aspx"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/khaldun-generations.jpg",
+  "f": [
+   [
+    0.6,
+    0.52,
+    1.6
+   ],
+   [
+    0.2,
+    0.62,
+    1.7
+   ],
+   [
+    0.3,
+    0.8,
+    1.6
+   ],
+   [
+    0.75,
+    0.65,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Timur Distributes Gifts from His Grandson, the Prince of Multan, from a Zafar-nama, Shravana, 1598–1600. Cleveland Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1921,
+  "deep": "#30221b",
+  "au": "voice/khaldun-generations.mp3",
+  "cue": [
+   0,
+   13.29,
+   19.46,
+   28.01,
+   36.06
+  ]
+ },
+ {
+  "id": "montaigne-cat",
+  "k": "Great books",
+  "who": "Michel de Montaigne, Essays",
+  "h": "Is he playing with the cat, or is the cat playing?",
+  "b": [
+   "In the 1500s the French writer Michel de Montaigne asked a small question about his cat, in one of his longest essays.",
+   "When they play together, who is amusing whom? Perhaps he is her toy as much as she is his. She has her moods for it, he says, and so does he.",
+   "He was making a serious point. People were sure that animals had no real thoughts. How, he asked, would we know?",
+   "We can’t understand them, and they can’t understand us. Why do we assume that the fault is theirs?",
+   "He called presumption our natural disease. Not understanding someone tells you about a gap between you. It doesn’t tell you who is the fool."
+  ],
+  "q": "Who have you called strange because you couldn’t understand them?",
+  "s": "Michel de Montaigne, “Apology for Raymond Sebond”, Essays, Book 2, translated by Charles Cotton.",
+  "links": [
+   [
+    "Montaigne’s essay (Cotton translation)",
+    "https://monadnock.net/montaigne/sebond2d.html"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/montaigne-cat.jpg",
+  "f": [
+   [
+    0.47,
+    0.3,
+    1.6
+   ],
+   [
+    0.18,
+    0.72,
+    1.8
+   ],
+   [
+    0.3,
+    0.83,
+    1.8
+   ],
+   [
+    0.75,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Manuel Osorio Manrique de Zuñiga (1784–1792), Goya, 1787–88. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1559,
+  "deep": "#30241b",
+  "au": "voice/montaigne-cat.mp3",
+  "cue": [
+   0,
+   11.11,
+   18.84,
+   25.33,
+   30.92
+  ]
+ },
+ {
+  "id": "turner-kookaburra",
+  "k": "Great books",
+  "who": "Ethel Turner, Seven Little Australians",
+  "h": "The story missing from an Australian classic",
+  "b": [
+   "Ethel Turner’s Seven Little Australians came out in 1894. In it, children on a cattle station hear a story about why the kookaburra laughs.",
+   "The man telling it says it came from Tettawonga, an Aboriginal stockman there. He hints at what came next: “so evil a time as the white man would bring their race”.",
+   "Within a few years those pages were gone. New printings left them out, and most readers never knew. They came back in the 1994 centenary edition.",
+   "Nobody seems sure why. One scholar suggests the publisher wanted room for advertisements. Another says the cut left a more comfortable picture of the past.",
+   "The rest of the book stayed in print for generations. What a classic leaves out can be hard to see, because nothing on the page says it is missing."
+  ],
+  "q": "How would you know if a book you love had lost a page?",
+  "s": "State Library of New South Wales, “Censoring Tettawonga”; Australian Writers’ Centre, 2016.",
+  "links": [
+   [
+    "State Library of New South Wales",
+    "https://www.sl.nsw.gov.au/node/177781"
+   ],
+   [
+    "Australian Writers’ Centre",
+    "https://www.writerscentre.com.au/?p=78448"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/turner-kookaburra.jpg",
+  "f": [
+   [
+    0.45,
+    0.5,
+    1.4
+   ],
+   [
+    0.65,
+    0.35,
+    1.7
+   ],
+   [
+    0.1,
+    0.55,
+    1.7
+   ],
+   [
+    0.88,
+    0.5,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Snap the Whip, Winslow Homer, 1872. The Metropolitan Museum of Art, open access.",
+  "w": 1804,
+  "h2": 1100,
+  "deep": "#302718",
+  "au": "voice/turner-kookaburra.mp3",
+  "cue": [
+   0,
+   12.31,
+   21.93,
+   31.13,
+   40.56
+  ]
+ },
+ {
+  "id": "red-mirror",
+  "k": "Great books",
+  "who": "Cao Xueqin, Dream of the Red Chamber",
+  "h": "The mirror you must only look at from behind",
+  "b": [
+   "In this great Chinese novel of the 1700s, a young man called Jia Rui is sick with longing for a woman who has only been tricking him.",
+   "A lame priest lends him a mirror with two faces. Look only at the back, he says. Never look at the front. I will return in three days.",
+   "Jia Rui looks at the back and sees a skeleton. Horrified, he turns it over. There is the woman he wants, beckoning him in.",
+   "He keeps going back to the front, until it kills him. His family try to burn the mirror. A voice cries out: who told him to look at that side?",
+   "The ugly side could have cured him. The lovely side was the lie. Sometimes the view we turn away from is the one that would help."
+  ],
+  "q": "What is on the side of the mirror you would rather not see?",
+  "s": "Cao Xueqin, Dream of the Red Chamber, chapter 12, translated by H. Bencraft Joly.",
+  "links": [
+   [
+    "Project Gutenberg",
+    "https://www.gutenberg.org/cache/epub/9603/pg9603.html"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/red-mirror.jpg",
+  "f": [
+   [
+    0.65,
+    0.3,
+    1.6
+   ],
+   [
+    0.2,
+    0.42,
+    1.6
+   ],
+   [
+    0.35,
+    0.45,
+    1.8
+   ],
+   [
+    0.7,
+    0.7,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Julie Le Brun (1780–1819) Looking in a Mirror, Elisabeth Louise Vigée Le Brun, 1787. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1408,
+  "deep": "#302417",
+  "au": "voice/red-mirror.mp3",
+  "cue": [
+   0,
+   11.24,
+   19.33,
+   26.46,
+   34.8
+  ]
+ },
+ {
   "id": "mozi-journey",
   "k": "Philosophy",
   "who": "Mozi, ancient China",
