@@ -1,5 +1,327 @@
 [
  {
+  "id": "mozi-journey",
+  "k": "Philosophy",
+  "who": "Mozi, ancient China",
+  "h": "Who would you trust with your family?",
+  "b": [
+   "Mozi lived in China about 2,400 years ago. He taught that we should care about other people’s families as much as our own.",
+   "Critics said nobody could really live like that. So his followers offered a thought experiment.",
+   "You are leaving on a long journey. One friend cares about everyone equally. The other puts his own people first. Who looks after your family?",
+   "The Mohists said anyone would choose the first friend, even someone who laughs at the idea. Critics reply that this only shows what we want from others.",
+   "That gap is worth noticing. If you hope other people will be fair to your family, ask what they might hope for from you."
+  ],
+  "q": "Do you expect more fairness from others than you offer them?",
+  "s": "Mozi, “Impartial Concern” chapters; Internet Encyclopedia of Philosophy; Stanford Encyclopedia of Philosophy.",
+  "links": [
+   [
+    "Internet Encyclopedia of Philosophy",
+    "https://iep.utm.edu/mozi/"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/ENTRIES/mohism/"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/mozi-journey.jpg",
+  "f": [
+   [
+    0.42,
+    0.7,
+    1.5
+   ],
+   [
+    0.8,
+    0.35,
+    1.6
+   ],
+   [
+    0.62,
+    0.68,
+    1.8
+   ],
+   [
+    0.33,
+    0.6,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Contest for the Bouquet: The Family of Robert Gordon in Their New York Dining-Room, Seymour Joseph Guy, 1866. The Metropolitan Museum of Art, open access.",
+  "w": 1315,
+  "h2": 1100,
+  "deep": "#302116",
+  "au": "voice/mozi-journey.mp3",
+  "cue": [
+   0,
+   10.56,
+   16.19,
+   24.32,
+   33.35
+  ]
+ },
+ {
+  "id": "leather-earth",
+  "k": "Philosophy",
+  "who": "Shantideva, India, about the 700s",
+  "h": "You can’t carpet the world, but you can wear shoes",
+  "b": [
+   "Shantideva was a Buddhist monk in India, about 1,300 years ago. He wrote a long poem on how to live for the good of others.",
+   "Imagine the ground is rough and hurts your feet, he says. You could try to cover the whole earth with leather.",
+   "But where would you find enough leather? Put it on the soles of your shoes instead, and it is as if the whole earth were covered.",
+   "He meant it about anger. You will never get rid of every annoying person. You can work on the mind that gets angry.",
+   "Some things in the world do need fixing. But when you can’t smooth the whole road, look after your own feet."
+  ],
+  "q": "What are you trying to carpet that you could walk over instead?",
+  "s": "Shantideva, Bodhicaryavatara 5.13, with commentary, Tsadra Foundation; Stanford Encyclopedia of Philosophy.",
+  "links": [
+   [
+    "Tsadra Foundation, verse 5.13",
+    "https://bodhicitta.tsadra.org/index.php/Texts/Bodhicary%C4%81vat%C4%81ra/Verses/5.13"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/ENTRIES/shantideva/"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/leather-earth.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.2
+   ],
+   [
+    0.85,
+    0.2,
+    1.7
+   ],
+   [
+    0.3,
+    0.7,
+    1.7
+   ],
+   [
+    0.6,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Shoes, Vincent van Gogh, 1888. The Metropolitan Museum of Art, open access.",
+  "w": 1317,
+  "h2": 1100,
+  "deep": "#302318",
+  "au": "voice/leather-earth.mp3",
+  "cue": [
+   0,
+   11.56,
+   17.34,
+   24.09,
+   31.02
+  ]
+ },
+ {
+  "id": "missing-blue",
+  "k": "Philosophy",
+  "who": "David Hume",
+  "h": "Can you picture a blue you have never seen?",
+  "b": [
+   "The Scottish philosopher David Hume had a big rule. Every simple idea in your mind is a copy of something you once saw, heard or felt.",
+   "Then he thought of a problem. Picture a man who has seen every shade of blue except one.",
+   "Lay the other blues in a row, from darkest to lightest. He will notice a gap. Could he fill it from imagination alone?",
+   "Hume thought most people would say yes. So here was an idea that wasn’t copied from anything. It broke his own rule.",
+   "He printed it anyway, and kept the rule, calling the case too rare to matter. Philosophers still argue about that. At least he showed us the hole."
+  ],
+  "q": "Do you tell people about the case that doesn’t fit your theory?",
+  "s": "David Hume, An Enquiry Concerning Human Understanding, section 2.",
+  "links": [
+   [
+    "Hume’s Enquiry, section 2 (CUNY)",
+    "https://pressbooks.cuny.edu/philosophyashorthistory3/chapter/david-hume-an-enquiry-concerning-human-understanding-section-2-of-the-origin-of-ideas/"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/missing-blue.jpg",
+  "f": [
+   [
+    0.35,
+    0.3,
+    1.4
+   ],
+   [
+    0.2,
+    0.8,
+    1.7
+   ],
+   [
+    0.8,
+    0.8,
+    1.7
+   ],
+   [
+    0.63,
+    0.7,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Under the Wave off Kanagawa, or The Great Wave, Katsushika Hokusai, ca. 1830–32. The Metropolitan Museum of Art, open access.",
+  "w": 1608,
+  "h2": 1100,
+  "deep": "#302d28",
+  "au": "voice/missing-blue.mp3",
+  "cue": [
+   0,
+   10.94,
+   16.0,
+   23.26,
+   30.15
+  ]
+ },
+ {
+  "id": "james-squirrel",
+  "k": "Philosophy",
+  "who": "William James, Pragmatism",
+  "h": "The camping trip that fell out over a squirrel",
+  "b": [
+   "William James came back from a walk to find his camping party in a fierce argument. It was about a squirrel.",
+   "A squirrel clings to a tree trunk. A man walks around the tree to see it, but it keeps moving too, always on the far side.",
+   "The man goes round the tree. But does he go round the squirrel? The camp was split down the middle.",
+   "It depends what you mean, said James. North, east, south and west of it? Yes. In front, beside and behind it? No, it always faces him.",
+   "He used the story to explain pragmatism. Before you argue, ask what difference it would make if either side were right."
+  ],
+  "q": "Which of your arguments is really about what a word means?",
+  "s": "William James, Pragmatism, Lecture II, “What Pragmatism Means”.",
+  "links": [
+   [
+    "Pragmatism, Lecture II (Standard Ebooks)",
+    "https://standardebooks.org/ebooks/william-james/pragmatism/text/chapter-2"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/james-squirrel.jpg",
+  "f": [
+   [
+    0.5,
+    0.45,
+    1.4
+   ],
+   [
+    0.36,
+    0.65,
+    1.8
+   ],
+   [
+    0.15,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.42,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Daniel Crommelin Verplanck, John Singleton Copley, 1771. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1443,
+  "deep": "#302217",
+  "au": "voice/james-squirrel.mp3",
+  "cue": [
+   0,
+   9.15,
+   16.38,
+   21.81,
+   30.56
+  ]
+ },
+ {
+  "id": "anscombe-list",
+  "k": "Philosophy",
+  "who": "Elizabeth Anscombe, Intention, 1957",
+  "h": "Two identical lists that do opposite jobs",
+  "b": [
+   "A man goes shopping with a list. A detective follows him and writes down everything that goes into the basket.",
+   "At the end, the two lists could be exactly the same, word for word. The British philosopher Elizabeth Anscombe saw that they still work in opposite ways.",
+   "Suppose the detective’s list doesn’t match the basket. Then his list is wrong, and he should change what he wrote.",
+   "If the shopper’s list doesn’t match, the list is fine. The mistake is in what he did, so he should change what is in the basket.",
+   "Some thoughts describe the world. Others are plans for changing it. When the two don’t match, ask which kind you are holding."
+  ],
+  "q": "When life doesn’t match your plan, do you change the plan or what you do?",
+  "s": "Routledge Encyclopedia of Philosophy, “Anscombe”; Stanford Encyclopedia of Philosophy, “Intention”.",
+  "links": [
+   [
+    "Routledge Encyclopedia of Philosophy",
+    "https://www.rep.routledge.com/articles/biographical/anscombe-gertrude-elizabeth-margaret-1919-2001/v-1/sections/intention-1"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/ENTRIES/intention/"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/anscombe-list.jpg",
+  "f": [
+   [
+    0.4,
+    0.28,
+    1.6
+   ],
+   [
+    0.15,
+    0.2,
+    1.7
+   ],
+   [
+    0.3,
+    0.7,
+    1.6
+   ],
+   [
+    0.75,
+    0.6,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Fish Market, Joachim Beuckelaer, 1568. The Metropolitan Museum of Art, open access.",
+  "w": 1482,
+  "h2": 1100,
+  "deep": "#301912",
+  "au": "voice/anscombe-list.mp3",
+  "cue": [
+   0,
+   9.85,
+   18.73,
+   25.3,
+   32.43
+  ]
+ },
+ {
   "id": "n-1229-silk",
   "when": "2026-12-26",
   "who": "China and the United States",
