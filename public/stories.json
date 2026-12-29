@@ -1,5 +1,344 @@
 [
  {
+  "id": "n-1230-hormuz",
+  "k": "Politics",
+  "when": "2026-12-29",
+  "who": "South Korea, 29 December 2026",
+  "h": "When does a police patrol become a war mission?",
+  "b": [
+   "Since 2009, a South Korean naval unit has guarded ships against pirates in the Gulf of Aden. On 29 December, parliament widened its beat.",
+   "The unit can now sail to waters south of Oman, much closer to the Strait of Hormuz. It also gains a patrol plane and unmanned mine-clearing gear.",
+   "Supporters say piracy is rising as other navies are drawn away. They attached conditions: stay out of wars between states, and put the crew’s safety first.",
+   "Smaller left-leaning parties call it a military deployment in disguise. They fear it could pull South Korea into the war between the US and Iran.",
+   "Both sides are arguing about a line. A mission is defined by its orders, but also by where you send it."
+  ],
+  "q": "What would tell you that a peacekeeping job had turned into something else?",
+  "s": "Reuters, 29 December 2026; Kyunghyang Shinmun (in Korean), 29 December 2026.",
+  "links": [
+   [
+    "Reuters via Yahoo News",
+    "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+   ],
+   [
+    "Kyunghyang Shinmun",
+    "https://www.khan.co.kr/article/202612291516001/"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-hormuz.jpg",
+  "f": [
+   [
+    0.7,
+    0.55,
+    1.6
+   ],
+   [
+    0.2,
+    0.7,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1.4
+   ],
+   [
+    0.9,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "English Warship Firing a Salute, artist unknown, Netherlands, 1690. Cleveland Museum of Art, open access.",
+  "w": 1332,
+  "h2": 1100,
+  "deep": "#302e21",
+  "au": "voice/n-1230-hormuz.mp3",
+  "cue": [
+   0,
+   13.25,
+   22.44,
+   31.98,
+   40.54
+  ]
+ },
+ {
+  "id": "n-1230-italy",
+  "k": "Politics",
+  "when": "2026-12-29",
+  "who": "Italy, 29 December 2026",
+  "h": "A borrowing rule with a door marked “escape”",
+  "b": [
+   "Italy’s Senate gave final approval to the 2027 budget on 29 December, just before the deadline.",
+   "The plan lets the yearly deficit grow to 3.4 per cent of the economy. The government had been aiming for 2.9 per cent in 2026.",
+   "European Union rules ask members to keep it to 3 per cent. But they include an “escape clause” for extra spending on defence and energy, and Italy is using it.",
+   "The government is using that room to pay for defence and energy. Critics say the budget is meant to buy votes before next year’s election.",
+   "Rules that can never bend tend to break. Rules that bend too easily stop being rules. The hard part is deciding who may open the door, and when."
+  ],
+  "q": "Which of your own rules needs an escape clause, and which should never have one?",
+  "s": "Reuters, 29 December 2026; DPA, 29 December 2026.",
+  "links": [
+   [
+    "Reuters via WHTC",
+    "https://whtc.com/2026/12/29/italian-parliament-gives-final-approval-to-governments-2027-budget/"
+   ],
+   [
+    "DPA via Yahoo News",
+    "https://www.yahoo.com/news/politics/articles/italy-agrees-contested-2027-budget-153327103.html"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-italy.jpg",
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.6
+   ],
+   [
+    0.2,
+    0.7,
+    1.7
+   ],
+   [
+    0.75,
+    0.75,
+    1.7
+   ],
+   [
+    0.85,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Venice: The Rialto, Francesco Guardi, undated. The Metropolitan Museum of Art, open access.",
+  "w": 1946,
+  "h2": 1100,
+  "deep": "#302516",
+  "au": "voice/n-1230-italy.mp3",
+  "cue": [
+   0,
+   10.6,
+   19.78,
+   29.68,
+   37.6
+  ]
+ },
+ {
+  "id": "n-1230-serbia",
+  "k": "Politics",
+  "when": "2026-12-27",
+  "who": "Serbia, 27 December 2026",
+  "h": "He won by a landslide, and two in three stayed home",
+  "b": [
+   "Serbia voted for a new president on 27 December. Radomir Saicic, a chemistry academic backed by a student movement, won about 85 per cent of the vote.",
+   "It follows a parliamentary election in October, when the student-backed list won 140 of the 250 seats.",
+   "The former ruling party did not stand a candidate and urged a boycott. It pointed to detentions and corruption investigations of former officials.",
+   "Turnout was about 33 per cent. Saicic has promised to stick to the limits of his job, and to build a country others look up to.",
+   "So one result holds two true numbers: 85 per cent of those who voted, and about 28 per cent of everyone who could. Always ask “per cent of what?”"
+  ],
+  "q": "When someone quotes you a percentage, do you ask what it is a share of?",
+  "s": "Associated Press via PBS NewsHour, 28 December 2026; Kyiv Independent, 27 December 2026. Near-complete official count.",
+  "links": [
+   [
+    "AP via PBS NewsHour",
+    "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-serbia.jpg",
+  "f": [
+   [
+    0.6,
+    0.6,
+    1.7
+   ],
+   [
+    0.3,
+    0.75,
+    1.7
+   ],
+   [
+    0.15,
+    0.3,
+    1.5
+   ],
+   [
+    0.8,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "On the Beach, No. 3, Maurice Prendergast, c. 1915–18. Cleveland Museum of Art, open access.",
+  "w": 1449,
+  "h2": 1100,
+  "deep": "#302c21",
+  "au": "voice/n-1230-serbia.mp3",
+  "cue": [
+   0,
+   14.65,
+   22.53,
+   31.3,
+   39.37
+  ]
+ },
+ {
+  "id": "n-1230-betting",
+  "k": "Politics",
+  "when": "2026-12-29",
+  "who": "Australia, from 1 January 2027",
+  "h": "Betting ads online: off, unless you let them in",
+  "b": [
+   "From 1 January, Australia has new federal rules on gambling ads. They cover television, radio, sport and the internet.",
+   "Betting ads are banned during live sport, at sporting venues and on team uniforms. Some older sponsorship deals get time to run out.",
+   "Celebrities, athletes and influencers can no longer promote betting. In the early evening, television is limited to three betting ads an hour.",
+   "Online, ads are blocked by default. A service may show them only if it takes steps to keep out under-18s and adults who have opted out.",
+   "Many of us never change a default setting. So whoever chooses the starting point makes a quiet but powerful decision."
+  ],
+  "q": "Which default setting in your life did you never really choose?",
+  "s": "SBS News, 29 December 2026; Australian Government infrastructure and communications department, betting advertising page. Racing and wagering services have some exceptions.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "Australian Government",
+    "https://www.infrastructure.gov.au/media-communications/media-gambling-laws-regulation/gambling/betting-advertising"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-betting.jpg",
+  "f": [
+   [
+    0.28,
+    0.6,
+    1.7
+   ],
+   [
+    0.35,
+    0.55,
+    1.8
+   ],
+   [
+    0.72,
+    0.5,
+    1.7
+   ],
+   [
+    0.22,
+    0.2,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Game of Backgammon, David Teniers, 1640s. Cleveland Museum of Art, open access.",
+  "w": 1505,
+  "h2": 1100,
+  "deep": "#302519",
+  "au": "voice/n-1230-betting.mp3",
+  "cue": [
+   0,
+   11.41,
+   19.71,
+   28.31,
+   36.55
+  ]
+ },
+ {
+  "id": "n-1230-donations",
+  "k": "Politics",
+  "when": "2026-12-29",
+  "who": "Australia, from 1 January 2027",
+  "h": "Who gave money to whom? Soon you’ll know sooner",
+  "b": [
+   "From 1 January, Australia’s rules on political money change. The Electoral Commission calls it the biggest update to electoral law in 40 years.",
+   "Until now, federal donations could stay unnamed up to $17,300. The new line is $5,000. Gifts near polling day must be revealed much faster.",
+   "There are also new limits on how much a donor can give and how much parties and candidates can spend.",
+   "The stated aim is more openness and less sway for the very wealthy. Critics say the rules favour big parties over newcomers, and there is a High Court challenge.",
+   "A rule about fairness has to answer two questions: does it limit the powerful, and does it still leave room for someone new?"
+  ],
+  "q": "What would make an election contest feel fair to you?",
+  "s": "SBS News, 29 December 2026; Australian Electoral Commission, updated 19 November 2026; 6 News Australia, 1 December 2026.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "Australian Electoral Commission",
+    "https://www.aec.gov.au/FADReform/factsheets/intro-to-reform.htm"
+   ],
+   [
+    "6 News Australia",
+    "https://www.6newsau.com/post/common-wealth-knowledge-122-australian-government-finalises-campaign-financing-overhaul"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-donations.jpg",
+  "f": [
+   [
+    0.4,
+    0.6,
+    1.6
+   ],
+   [
+    0.27,
+    0.5,
+    1.8
+   ],
+   [
+    0.55,
+    0.35,
+    1.6
+   ],
+   [
+    0.65,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Dutton Family in the Drawing Room of Sherborne Park, Gloucestershire, Johann Zoffany, c. 1772. Cleveland Museum of Art, open access.",
+  "w": 1381,
+  "h2": 1100,
+  "deep": "#302b1f",
+  "au": "voice/n-1230-donations.mp3",
+  "cue": [
+   0,
+   12.22,
+   23.38,
+   29.59,
+   39.05
+  ]
+ },
+ {
   "id": "cooper-protest",
   "k": "History",
   "who": "William Cooper, Melbourne, 6 December 1938",
