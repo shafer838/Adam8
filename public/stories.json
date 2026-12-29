@@ -1,6 +1,6 @@
 [
  {
-  "id": "cooper-consulate",
+  "id": "cooper-protest",
   "k": "History",
   "who": "William Cooper, Melbourne, 6 December 1938",
   "h": "He protested for others while still denied himself",
@@ -28,7 +28,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/cooper-consulate.jpg",
+  "img": "img/cooper-protest.jpg",
   "f": [
    [
     0.4,
@@ -60,7 +60,7 @@
   "w": 1378,
   "h2": 1100,
   "deep": "#302e28",
-  "au": "voice/cooper-consulate.mp3",
+  "au": "voice/cooper-protest.mp3",
   "cue": [
    0,
    12.86,
@@ -70,7 +70,7 @@
   ]
  },
  {
-  "id": "meroe-head",
+  "id": "buried-augustus",
   "k": "History",
   "who": "The Meroë Head, kingdom of Kush",
   "h": "They buried an emperor where all would tread on him",
@@ -98,7 +98,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/meroe-head.jpg",
+  "img": "img/buried-augustus.jpg",
   "f": [
    [
     0.5,
@@ -130,7 +130,7 @@
   "w": 1150,
   "h2": 1164,
   "deep": "#302218",
-  "au": "voice/meroe-head.mp3",
+  "au": "voice/buried-augustus.mp3",
   "cue": [
    0,
    10.92,
@@ -140,7 +140,7 @@
   ]
  },
  {
-  "id": "copper-complaint",
+  "id": "angry-nanni",
   "k": "History",
   "who": "Ea-nasir of Ur, about 1750 BC",
   "h": "The angry customer letter that lasted 3,700 years",
@@ -168,7 +168,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/copper-complaint.jpg",
+  "img": "img/angry-nanni.jpg",
   "f": [
    [
     0.4,
@@ -200,7 +200,7 @@
   "w": 1150,
   "h2": 1385,
   "deep": "#30281e",
-  "au": "voice/copper-complaint.mp3",
+  "au": "voice/angry-nanni.mp3",
   "cue": [
    0,
    14.4,
