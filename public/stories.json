@@ -201,7 +201,7 @@
   ]
  },
  {
-  "id": "n-1230-gumbaynggirr",
+  "id": "n-1230-language-school",
   "k": "Current affairs",
   "when": "2026-12-29",
   "who": "Coffs Harbour, 29 December 2026",
@@ -230,7 +230,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/n-1230-gumbaynggirr.jpg",
+  "img": "img/n-1230-language-school.jpg",
   "f": [
    [
     0.7,
@@ -262,7 +262,7 @@
   "w": 1533,
   "h2": 1100,
   "deep": "#302921",
-  "au": "voice/n-1230-gumbaynggirr.mp3",
+  "au": "voice/n-1230-language-school.mp3",
   "cue": [
    0,
    9.49,
@@ -272,7 +272,7 @@
   ]
  },
  {
-  "id": "n-1230-bears",
+  "id": "n-1230-bearskins",
   "k": "Current affairs",
   "when": "2026-12-29",
   "who": "Romania, 29 December 2026",
@@ -297,7 +297,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/n-1230-bears.jpg",
+  "img": "img/n-1230-bearskins.jpg",
   "f": [
    [
     0.2,
@@ -329,7 +329,7 @@
   "w": 1476,
   "h2": 1100,
   "deep": "#302a23",
-  "au": "voice/n-1230-bears.mp3",
+  "au": "voice/n-1230-bearskins.mp3",
   "cue": [
    0,
    10.3,
