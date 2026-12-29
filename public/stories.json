@@ -210,7 +210,7 @@
   ]
  },
  {
-  "id": "bologna-fines",
+  "id": "bologna-students",
   "k": "History",
   "who": "University of Bologna, 1200s and 1300s",
   "h": "The university where students fined the professors",
@@ -234,7 +234,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/bologna-fines.jpg",
+  "img": "img/bologna-students.jpg",
   "f": [
    [
     0.55,
@@ -266,7 +266,7 @@
   "w": 1150,
   "h2": 1863,
   "deep": "#302621",
-  "au": "voice/bologna-fines.mp3",
+  "au": "voice/bologna-students.mp3",
   "cue": [
    0,
    11.6,
@@ -276,7 +276,7 @@
   ]
  },
  {
-  "id": "tupaia-chart",
+  "id": "tupaia-map",
   "k": "History",
   "who": "Tupaia, on the Endeavour, 1769",
   "h": "A map that Europeans may have read the wrong way",
@@ -304,7 +304,7 @@
    ]
   ],
   "added": "2026-12-30",
-  "img": "img/tupaia-chart.jpg",
+  "img": "img/tupaia-map.jpg",
   "f": [
    [
     0.2,
@@ -336,7 +336,7 @@
   "w": 2450,
   "h2": 930,
   "deep": "#302e2c",
-  "au": "voice/tupaia-chart.mp3",
+  "au": "voice/tupaia-map.mp3",
   "cue": [
    0,
    13.1,
