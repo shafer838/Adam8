@@ -1,5 +1,344 @@
 [
  {
+  "id": "n-1230-maxwell",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "Jim Maxwell, 29 December 2026",
+  "h": "He painted cricket for people who couldn’t see it",
+  "b": [
+   "Jim Maxwell, the ABC’s “voice of summer”, says he is retiring from cricket commentary. He is 76.",
+   "He joined the ABC in 1973. Over 53 years he has called more than 370 Test matches, across much of the cricket world.",
+   "His last will be Australia against New Zealand in Sydney, early in January. He called the work “the greatest experience of my life”.",
+   "On radio there is no picture to lean on. If the caller doesn’t say it, the listener in the car or the shed never knows it happened.",
+   "That’s a skill worth borrowing: notice what matters, then say it so clearly that someone who wasn’t there can see it."
+  ],
+  "q": "Could you describe the room you’re in so well that a stranger could picture it?",
+  "s": "ABC News, 29 December 2026; AFP via The Daily Star, 29 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524"
+   ],
+   [
+    "AFP via The Daily Star",
+    "https://www.thedailystar.net/sports/cricket/news/voice-summer-bids-farewell-cricket-commentary-4372466"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-maxwell.jpg",
+  "f": [
+   [
+    0.5,
+    0.35,
+    1.7
+   ],
+   [
+    0.15,
+    0.35,
+    1.7
+   ],
+   [
+    0.45,
+    0.85,
+    1.7
+   ],
+   [
+    0.8,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Organ Rehearsal, Henry Lerolle, 1885. The Metropolitan Museum of Art, open access.",
+  "w": 1643,
+  "h2": 1100,
+  "deep": "#30261c",
+  "au": "voice/n-1230-maxwell.mp3",
+  "cue": [
+   0,
+   9.83,
+   19.54,
+   27.59,
+   35.1
+  ]
+ },
+ {
+  "id": "n-1230-perthcup",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "Perth, 29 December 2026",
+  "h": "The race that was moved before the day got hot",
+  "b": [
+   "The Perth Cup is a New Year’s Day tradition. This time it will be run on Sunday 3 January instead.",
+   "Friday’s forecast at Ascot was about 40 degrees. Sunday’s was closer to 30.",
+   "Racing officials didn’t have to argue it out from scratch. Their hot weather policy says they must act when 38 degrees or more is forecast.",
+   "Some racegoers will be disappointed, and the club apologised. Officials said the welfare of the horses and people has to come first.",
+   "It’s hard to make a calm choice on a tense day. It’s easier if you picked the number earlier, when nobody was under pressure."
+  ],
+  "q": "What limit could you set now, before you’re in the heat of the moment?",
+  "s": "So Perth, 29 December 2026; Just Horse Racing, 29 December 2026; ABC News, 29 December 2026.",
+  "links": [
+   [
+    "So Perth",
+    "https://soperth.com.au/sport/perth-cup-postponed-january-3-extreme-heat-139887"
+   ],
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-29/perth-local-news-briefing/107542386"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-perthcup.jpg",
+  "f": [
+   [
+    0.45,
+    0.3,
+    1.6
+   ],
+   [
+    0.8,
+    0.4,
+    1.7
+   ],
+   [
+    0.5,
+    0.1,
+    1.7
+   ],
+   [
+    0.55,
+    0.4,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Start of the Race of the Riderless Horses, Horace Vernet, 1820. The Metropolitan Museum of Art, open access.",
+  "w": 1288,
+  "h2": 1100,
+  "deep": "#302015",
+  "au": "voice/n-1230-perthcup.mp3",
+  "cue": [
+   0,
+   9.68,
+   15.36,
+   23.62,
+   31.81
+  ]
+ },
+ {
+  "id": "n-1230-faces",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "Canberra, 29 December 2026",
+  "h": "You can change a password, but not your face",
+  "b": [
+   "Woolworths has paused a facial recognition trial at two Canberra supermarkets. It began in November.",
+   "Cameras compared shoppers’ faces with a list of people linked to violence in stores. Woolworths says other scans were deleted within a second.",
+   "The company says it must protect staff from repeat offenders. It points to more than 6,300 violent or abusive incidents in supermarkets last year.",
+   "Critics say a company hit by recent cyber attacks shouldn’t be scanning faces. Woolworths plans to resume once its systems are restored.",
+   "Both sides are talking about safety. A lost password can be replaced. A face can’t, so it needs a higher standard of care."
+  ],
+  "q": "What would a shop have to prove before you’d let it scan your face?",
+  "s": "ABC News, 29 December 2026; SBS News and AAP, 29 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
+   ],
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/woolworths-facial-recognition-trial-paused-until-cyber-attack-affected-systems-are-restored/x1gzhwi0m"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-faces.jpg",
+  "f": [
+   [
+    0.5,
+    0.4,
+    1.6
+   ],
+   [
+    0.4,
+    0.42,
+    1.8
+   ],
+   [
+    0.6,
+    0.75,
+    1.7
+   ],
+   [
+    0.65,
+    0.3,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Study of a Young Woman, Johannes Vermeer, ca. 1665–67. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1288,
+  "deep": "#302920",
+  "au": "voice/n-1230-faces.mp3",
+  "cue": [
+   0,
+   9.15,
+   17.56,
+   27.48,
+   35.65
+  ]
+ },
+ {
+  "id": "n-1230-gumbaynggirr",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "Coffs Harbour, 29 December 2026",
+  "h": "Not lessons about a language, but lessons in it",
+  "b": [
+   "In Coffs Harbour in New South Wales, a small school is about to change how it teaches its youngest students.",
+   "From 2027, kindergarten will be taught in Gumbaynggirr, the language of the local Aboriginal people. It is an endangered language.",
+   "The school opened in 2022 as the state’s first Aboriginal bilingual school. It started with a handful of children and now has more than 90.",
+   "The hard part is teachers. Very few people are both qualified to teach and fluent in the language.",
+   "You can study a language for years and never live in it. It stays alive when children use it to count, argue and joke."
+  ],
+  "q": "What do you want to pass on, and are you using it or only talking about it?",
+  "s": "ABC News, 29 December 2026; Tracy Durksen, AARE EduResearch Matters, 13 July 2026; News Of The Area, 15 April 2022.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650"
+   ],
+   [
+    "AARE EduResearch Matters",
+    "https://blog.aare.edu.au/2026/07/13/two-path-strong-growing-a-gumbaynggirr-future/"
+   ],
+   [
+    "News Of The Area",
+    "https://www.newsofthearea.com.au/first-bilingual-school-of-aborigional-language-in-nsw-launched"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-gumbaynggirr.jpg",
+  "f": [
+   [
+    0.7,
+    0.75,
+    1.6
+   ],
+   [
+    0.7,
+    0.75,
+    1.8
+   ],
+   [
+    0.42,
+    0.88,
+    1.7
+   ],
+   [
+    0.35,
+    0.5,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Red School House (Country Scene), George Henry Durrie, 1858 (an American school). The Metropolitan Museum of Art, open access.",
+  "w": 1533,
+  "h2": 1100,
+  "deep": "#302921",
+  "au": "voice/n-1230-gumbaynggirr.mp3",
+  "cue": [
+   0,
+   9.49,
+   18.54,
+   28.06,
+   34.14
+  ]
+ },
+ {
+  "id": "n-1230-bears",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "Romania, 29 December 2026",
+  "h": "They dress as bears to chase out the old year",
+  "b": [
+   "In north-east Romania, the last days of December belong to the bears. People in heavy bearskins dance through the streets.",
+   "A skin can weigh 30 to 50 kilograms. The festival ends in the town of Comanesti on 30 December.",
+   "The custom is thought to be older than Christianity there. The dancing bears were said to drive away evil spirits and bring luck to each house.",
+   "Not everyone cheers. Animal rights groups have criticised the event. Dancers say they inherited the skins from their elders.",
+   "Every culture needs a way to close one year and open the next. A ritual turns an ordinary date into a door you walk through together."
+  ],
+  "q": "What do you do, on purpose, to end one year and begin another?",
+  "s": "Associated Press via Courthouse News, 29 December 2026; Euronews (with AP), 29 December 2026.",
+  "links": [
+   [
+    "AP via Courthouse News",
+    "https://www.courthousenews.com/romanias-dancing-bears-pound-the-streets-as-ancient-ritual-returns-for-new-year/"
+   ],
+   [
+    "Euronews",
+    "https://www.euronews.com/2026/12/29/romanias-dancing-bears-pound-the-streets-in-ancient-new-year-ritual"
+   ]
+  ],
+  "added": "2026-12-30",
+  "img": "img/n-1230-bears.jpg",
+  "f": [
+   [
+    0.2,
+    0.6,
+    1.7
+   ],
+   [
+    0.75,
+    0.7,
+    1.7
+   ],
+   [
+    0.4,
+    0.4,
+    1.6
+   ],
+   [
+    0.8,
+    0.5,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Masquerade Ball, Raimundo de Madrazo y Garreta, 1909 (a costume party). The Metropolitan Museum of Art, open access.",
+  "w": 1476,
+  "h2": 1100,
+  "deep": "#302a23",
+  "au": "voice/n-1230-bears.mp3",
+  "cue": [
+   0,
+   10.3,
+   17.2,
+   25.24,
+   33.07
+  ]
+ },
+ {
   "id": "n-1230-pterosaur",
   "k": "Science",
   "when": "2026-12-24",
