@@ -1,5 +1,337 @@
 [
  {
+  "id": "n-1231-velociraptor",
+  "k": "Science",
+  "when": "2026-12-29",
+  "who": "Mongolia’s Gobi Desert, reported 29 December 2026",
+  "h": "One Velociraptor may really have been four",
+  "b": [
+   "Fossils from Mongolia long filed under one name, Velociraptor mongoliensis, may belong to four different species. Three of them are new to science.",
+   "Bones change as an animal grows. So how do you tell a young one from a different kind? The team used skull features that are set early in life.",
+   "They trained a computer model on alligators, where the species are already known. It sorted those correctly about 94 per cent of the time.",
+   "Some experts find it convincing. Others want it tested on more living animals first, because alligators are only one family.",
+   "A name can make different things look the same. Sometimes a discovery is in the drawer already, waiting for a better question."
+  ],
+  "q": "What have you lumped together that might deserve a second look?",
+  "s": "ScienceDaily, 29 December 2026; National Geographic, 7 December 2026; Sci.News, 8 December 2026. Study in PNAS.",
+  "links": [
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261219225150.htm"
+   ],
+   [
+    "National Geographic",
+    "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
+   ],
+   [
+    "Sci.News",
+    "https://www.sci.news/paleontology/velociraptors-15249.html"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-velociraptor.jpg",
+  "f": [
+   [
+    0.25,
+    0.6,
+    1.6
+   ],
+   [
+    0.33,
+    0.43,
+    1.8
+   ],
+   [
+    0.6,
+    0.65,
+    1.8
+   ],
+   [
+    0.68,
+    0.68,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Dog with Pups, artist unknown, India, c. 1780. Cleveland Museum of Art, open access.",
+  "w": 1545,
+  "h2": 1100,
+  "deep": "#2f302a",
+  "au": "voice/n-1231-velociraptor.mp3",
+  "cue": [
+   0,
+   12.03,
+   20.44,
+   29.12,
+   37.04
+  ]
+ },
+ {
+  "id": "n-1231-whitedwarf",
+  "k": "Science",
+  "when": "2026-12-29",
+  "who": "The star V3101 Cygni, reported 29 December 2026",
+  "h": "A dead star is feeding on a star that never lit",
+  "b": [
+   "In 2019 an amateur astronomer in Japan, Hideo Nishimura, noticed a faint star that had suddenly become thousands of times brighter.",
+   "It was a white dwarf, the core left behind when a star dies. It was pulling gas from a close companion, and the gas had flared.",
+   "The companion is about 43 times as heavy as Jupiter. That’s too light to shine like a star. Astronomers call it a brown dwarf.",
+   "Many small companions began as true stars and were slowly eaten down. Computer models suggest this one was a brown dwarf from the start.",
+   "Two things can look the same today and have opposite pasts. To know what something is, it helps to ask how it got that way."
+  ],
+  "q": "What do you see every day whose history might surprise you?",
+  "s": "SciTechDaily, 29 December 2026; University of Warwick, 11 December 2026; Universe Today, 16 December 2026. Study in Nature Astronomy.",
+  "links": [
+   [
+    "SciTechDaily",
+    "https://scitechdaily.com/a-white-dwarf-is-devouring-an-object-43-times-more-massive-than-jupiter/"
+   ],
+   [
+    "University of Warwick",
+    "https://warwick.ac.uk/news/pressreleases/dead-star-and-failed-star-born-together"
+   ],
+   [
+    "Universe Today",
+    "https://universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-whitedwarf.jpg",
+  "f": [
+   [
+    0.5,
+    0.15,
+    1.7
+   ],
+   [
+    0.35,
+    0.58,
+    1.8
+   ],
+   [
+    0.53,
+    0.65,
+    1.8
+   ],
+   [
+    0.82,
+    0.42,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Royal Women Celebrating Diwali, artist unknown, India, c. 1760. Cleveland Museum of Art, open access.",
+  "w": 1300,
+  "h2": 1100,
+  "deep": "#302218",
+  "au": "voice/n-1231-whitedwarf.mp3",
+  "cue": [
+   0,
+   12.18,
+   19.8,
+   28.27,
+   36.78
+  ]
+ },
+ {
+  "id": "tea-leaves",
+  "k": "Science",
+  "who": "Albert Einstein, 1926",
+  "h": "Einstein explained why tea leaves gather in the middle",
+  "b": [
+   "Stir a cup of tea with loose leaves in it. You might expect the leaves to be flung to the edge. Instead they settle in a heap in the middle.",
+   "The physicist Erwin Schrödinger’s wife, Anny, asked why. Einstein liked the question enough to give a talk on it in January 1926.",
+   "The spinning tea is pushed outwards. But at the bottom of the cup, rubbing slows the water, so the push there is weaker.",
+   "That sets up a slow second current: down the sides, in along the bottom, up the middle. The leaves are swept in, and are too heavy to rise.",
+   "Einstein saw the same swirl in river bends, where it helps wear away the outer bank. A small puzzle can hold a very large one."
+  ],
+  "q": "What odd little thing have you noticed and never asked about?",
+  "s": "Anders Persson, analysis of Einstein’s 1926 paper, BibNum, July 2015.",
+  "links": [
+   [
+    "BibNum",
+    "https://bibnum.education.fr/sites/default/files/analyse-einstein-tea.pdf"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/tea-leaves.jpg",
+  "f": [
+   [
+    0.52,
+    0.82,
+    1.8
+   ],
+   [
+    0.48,
+    0.2,
+    1.7
+   ],
+   [
+    0.8,
+    0.6,
+    1.8
+   ],
+   [
+    0.45,
+    0.55,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Tea, James Tissot, 1872. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1593,
+  "deep": "#302a21",
+  "au": "voice/tea-leaves.mp3",
+  "cue": [
+   0,
+   11.16,
+   19.99,
+   26.67,
+   34.67
+  ]
+ },
+ {
+  "id": "wallace-line",
+  "k": "Science",
+  "who": "Alfred Russel Wallace, 1850s",
+  "h": "The invisible line between two islands’ animals",
+  "b": [
+   "Bali and Lombok are neighbours in Indonesia. At its narrowest, the sea between them is only about 20 kilometres wide.",
+   "Alfred Russel Wallace, a naturalist who explored the region from 1854 to 1862, saw the animals change as he crossed. Bali’s birds were like Asia’s.",
+   "On Lombok he was among parrots and other birds with links to Australia. The two islands had much the same weather, but different neighbours.",
+   "The clue is under the water. The channel is very deep, a leftover from the slow drift that brought Australia’s side of the world towards Asia’s.",
+   "Some borders aren’t on any map until someone looks closely at who lives on each side. This one is now called the Wallace Line."
+  ],
+  "q": "What does the wildlife where you live say about its distant past?",
+  "s": "Oxford University Press, Learning Link, Wallace’s Line; EarthDate, Mystery of the Wallace Line.",
+  "links": [
+   [
+    "Oxford University Press",
+    "https://learninglink.oup.com/access/content/scott1e-student-resources/scott1e-module-4-chapter-4-am-4-0-wallaces-line"
+   ],
+   [
+    "EarthDate",
+    "https://www.earthdate.org/episodes/mystery-of-the-wallace-line"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/wallace-line.jpg",
+  "f": [
+   [
+    0.2,
+    0.12,
+    1.7
+   ],
+   [
+    0.76,
+    0.27,
+    1.8
+   ],
+   [
+    0.45,
+    0.5,
+    1.6
+   ],
+   [
+    0.88,
+    0.5,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Green Parrot, artist unknown, India, c. 1820. Cleveland Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1495,
+  "deep": "#302d22",
+  "au": "voice/wallace-line.mp3",
+  "cue": [
+   0,
+   10.52,
+   20.95,
+   28.93,
+   37.25
+  ]
+ },
+ {
+  "id": "ox-guess",
+  "k": "Science",
+  "who": "Francis Galton, Plymouth, reported in 1907",
+  "h": "787 guesses at an ox’s weight, and one good answer",
+  "b": [
+   "At a livestock show in Plymouth, England, visitors paid sixpence to guess how much an ox would weigh once it was prepared for sale.",
+   "The scientist Francis Galton collected the cards. He had 787 he could use, from people who guessed high, low and in between.",
+   "He lined up the guesses and took the one in the middle: 1,207 pounds. The true answer was 1,198. The crowd was out by less than one per cent.",
+   "Why does it work? Some people guess too high and some too low. Put them together and many of the mistakes cancel out.",
+   "It works best when each person guesses for themselves. If everyone copies the first loud voice, the mistakes all lean the same way."
+  ],
+  "q": "When you ask a group for ideas, do you let people think before the first one speaks?",
+  "s": "Francis Galton, Vox Populi, Nature, 7 March 1907.",
+  "links": [
+   [
+    "Galton’s 1907 article",
+    "https://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1907-vox-populi_1.htm"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/ox-guess.jpg",
+  "f": [
+   [
+    0.35,
+    0.55,
+    1.6
+   ],
+   [
+    0.15,
+    0.5,
+    1.8
+   ],
+   [
+    0.83,
+    0.6,
+    1.8
+   ],
+   [
+    0.65,
+    0.2,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Oxen before a Farmhouse at Le Verrier, Alexandre-Gabriel Decamps, c. 1853. Cleveland Museum of Art, open access.",
+  "w": 1556,
+  "h2": 1100,
+  "deep": "#302117",
+  "au": "voice/ox-guess.mp3",
+  "cue": [
+   0,
+   12.22,
+   21.21,
+   32.54,
+   39.32
+  ]
+ },
+ {
   "id": "n-1231-darwinport",
   "k": "Politics",
   "when": "2026-12-28",
