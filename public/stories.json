@@ -1,5 +1,331 @@
 [
  {
+  "id": "daylight-lamp",
+  "k": "Philosophy",
+  "who": "Diogenes the Cynic, ancient Greece",
+  "h": "He took a lamp out in daylight to look for a man",
+  "b": [
+   "In ancient Greece, Diogenes owned almost nothing and mocked almost everyone. One day he lit a lamp in broad daylight and walked around with it.",
+   "Many people will tell you he was looking for an honest man. But the ancient biography that gives us the story doesn’t use the word honest.",
+   "It has him say only this: “I am looking for a man.” There were people all around him, and he still acted as if he couldn’t find one.",
+   "In another story he called out for men. When a crowd came, he drove them off with his stick. He had asked for men, he said, not dregs.",
+   "So the joke may go deeper than lying. Being born human is easy. Living up to the word takes work, and that is what he seemed to be checking for."
+  ],
+  "q": "If someone held a lamp up to your day, what would they be glad to find?",
+  "s": "Diogenes Laertius, Lives of the Eminent Philosophers, book 6, in the Hicks and Yonge translations.",
+  "links": [
+   [
+    "Diogenes Laertius, trans. Hicks (Perseids)",
+    "https://cts.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/6.2.40-6.2.59"
+   ],
+   [
+    "Diogenes Laertius, trans. Yonge (Fordham University)",
+    "https://sourcebooks.web.fordham.edu/ancient/diogeneslaertius-book6-cynics.asp"
+   ]
+  ],
+  "f": [
+   [
+    0.72,
+    0.85,
+    1.6
+   ],
+   [
+    0.12,
+    0.6,
+    1.7
+   ],
+   [
+    0.45,
+    0.7,
+    1.5
+   ],
+   [
+    0.2,
+    0.15,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Lamp Lighter, William P. Chappel, 1870s. The Metropolitan Museum of Art, open access.",
+  "w": 1715,
+  "h2": 1100,
+  "deep": "#302b2b",
+  "added": "2026-12-31",
+  "img": "img/daylight-lamp.jpg",
+  "au": "voice/daylight-lamp.mp3",
+  "cue": [
+   0,
+   11.33,
+   18.99,
+   26.54,
+   34.1
+  ]
+ },
+ {
+  "id": "white-horse",
+  "k": "Philosophy",
+  "who": "Gongsun Long, ancient China",
+  "h": "He argued that a white horse is not a horse",
+  "b": [
+   "Gongsun Long was an adviser and debater in China about 2,300 years ago. His most famous claim sounds absurd: a white horse is not a horse.",
+   "Here is his case. Ask for a horse, and a brown or black one will do. Ask for a white horse, and it won’t. So how can the two be the same?",
+   "“Horse” names a shape, he said, and “white” names a colour. Put the two together and you have something different from either one.",
+   "So where is the trick? One reading blames the word “is”. It can mean “is exactly the same as”, or it can mean “is one kind of”.",
+   "A white horse isn’t the same thing as “horse”, but it is one kind of horse. When an argument seems stuck, check whether one small word is doing two jobs."
+  ],
+  "q": "Which everyday word do people around you use in two different ways?",
+  "s": "Stanford Encyclopedia of Philosophy, School of Names. Scholars still disagree about how to read the dialogue.",
+  "links": [
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/school-names/"
+   ]
+  ],
+  "f": [
+   [
+    0.82,
+    0.42,
+    1.7
+   ],
+   [
+    0.5,
+    0.45,
+    1.4
+   ],
+   [
+    0.3,
+    0.45,
+    1.6
+   ],
+   [
+    0.45,
+    0.85,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "White Mare, Winslow Homer, c. 1868. Cleveland Museum of Art, open access.",
+  "w": 1813,
+  "h2": 1100,
+  "deep": "#302921",
+  "added": "2026-12-31",
+  "img": "img/white-horse.jpg",
+  "au": "voice/white-horse.mp3",
+  "cue": [
+   0,
+   13.05,
+   21.21,
+   27.82,
+   35.31
+  ]
+ },
+ {
+  "id": "old-cook",
+  "k": "Philosophy",
+  "who": "Dogen, Japanese Zen teacher, 1200s",
+  "h": "An old cook explained why he worked in the hot sun",
+  "b": [
+   "About 800 years ago, a young Japanese monk called Dogen was studying at a monastery in China. One hot day, after lunch, he came across its old cook.",
+   "The cook was drying mushrooms in the sun. His back was bent like a bow. He had a bamboo stick in his hand and no hat on his head.",
+   "Dogen asked why he didn’t get a helper to do it. “Other people are not me,” said the cook.",
+   "Then why do it now, when it is so hot? If not now, the cook asked him, when? Dogen had nothing left to say.",
+   "Dogen put the story in his guide for monastery cooks. Some work is only yours if you do it yourself, and the only time you can do it is now."
+  ],
+  "q": "What do you keep saving for someone else, or for later?",
+  "s": "Dogen, Tenzo Kyokun (Instructions for the Cook), in two translations.",
+  "links": [
+   [
+    "Tenzo Kyokun, White Wind Zen Community",
+    "https://wwzc.org/tenzo-kyokun-instructions-tenzo/?print=pdf"
+   ],
+   [
+    "Soto Zen",
+    "https://www.sotozen.com/eng/library/stories/vol07.html"
+   ]
+  ],
+  "f": [
+   [
+    0.45,
+    0.25,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1.5
+   ],
+   [
+    0.7,
+    0.45,
+    1.6
+   ],
+   [
+    0.85,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Builder of Boats, John George Brown, c. 1904 (an American boat builder). Cleveland Museum of Art, open access.",
+  "w": 1411,
+  "h2": 1100,
+  "deep": "#301c15",
+  "added": "2026-12-31",
+  "img": "img/old-cook.jpg",
+  "au": "voice/old-cook.mp3",
+  "cue": [
+   0,
+   13.37,
+   21.21,
+   26.63,
+   33.07
+  ]
+ },
+ {
+  "id": "bobby-dog",
+  "k": "Philosophy",
+  "who": "Emmanuel Levinas, prisoner of war",
+  "h": "The dog who knew the prisoners were people",
+  "b": [
+   "Emmanuel Levinas, a Jewish philosopher, was serving in the French army when Germany captured him in 1940. He was a prisoner until 1945.",
+   "He was put in a forest work unit made up of Jewish prisoners. Even people passing by, he later wrote, looked at them as less than human.",
+   "But a dog named Bobby greeted the men with joy when they came back from work. To Bobby, they were plainly people.",
+   "Levinas called him “the last Kantian in Nazi Germany”. The philosopher Kant had taught that a person must never be treated as only a tool.",
+   "A dog can’t reason about human rights, and Levinas knew it. Still, Bobby’s welcome told the men they counted. How you greet someone can do that."
+  ],
+  "q": "Who could you greet today as if they really mattered?",
+  "s": "Howard Caygill, Radical Philosophy, 2010; Lisa Guenther, PhaenEx, 2007; The Forward, 2010.",
+  "links": [
+   [
+    "Radical Philosophy",
+    "https://www.radicalphilosophy.com/?p=619"
+   ],
+   [
+    "Lisa Guenther, PhaenEx",
+    "https://philarchive.org/archive/GUELFA"
+   ],
+   [
+    "The Forward",
+    "https://forward.com/articles/125385/"
+   ]
+  ],
+  "f": [
+   [
+    0.2,
+    0.35,
+    1.5
+   ],
+   [
+    0.3,
+    0.6,
+    1.6
+   ],
+   [
+    0.75,
+    0.25,
+    1.8
+   ],
+   [
+    0.6,
+    0.5,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Limier Briquet Hound, Rosa Bonheur, ca. 1856. The Metropolitan Museum of Art, open access.",
+  "w": 1337,
+  "h2": 1100,
+  "deep": "#302217",
+  "added": "2026-12-31",
+  "img": "img/bobby-dog.jpg",
+  "au": "voice/bobby-dog.mp3",
+  "cue": [
+   0,
+   12.22,
+   20.57,
+   26.99,
+   35.12
+  ]
+ },
+ {
+  "id": "mary-room",
+  "k": "Philosophy",
+  "who": "Frank Jackson, Australian philosopher, 1982",
+  "h": "She knew all about red, but had never seen it",
+  "b": [
+   "In 1982 the Australian philosopher Frank Jackson asked us to imagine Mary. She has spent her whole life in a black-and-white room.",
+   "Her lessons come on a black-and-white screen, and she is brilliant. She learns every physical fact there is about colour and how we see it.",
+   "One day she leaves the room and sees a ripe tomato. Does she learn anything new?",
+   "Yes, said Jackson: what it is like to see red. So physical facts aren’t the whole story. Critics said she gains a skill, not a new fact.",
+   "Years later, Jackson changed his mind and sided with his critics. People still argue about Mary. A good question can outlive its first answer."
+  ],
+  "q": "What do you know all about, but have never experienced?",
+  "s": "Internet Encyclopedia of Philosophy, The Knowledge Argument Against Physicalism.",
+  "links": [
+   [
+    "Internet Encyclopedia of Philosophy",
+    "https://iep.utm.edu/know-arg/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.24,
+    1.7
+   ],
+   [
+    0.15,
+    0.15,
+    1.6
+   ],
+   [
+    0.45,
+    0.55,
+    1.5
+   ],
+   [
+    0.5,
+    0.72,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress, Paul Cézanne, 1888–90. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1497,
+  "deep": "#302d28",
+  "added": "2026-12-31",
+  "img": "img/mary-room.jpg",
+  "au": "voice/mary-room.mp3",
+  "cue": [
+   0,
+   11.37,
+   19.2,
+   24.09,
+   32.48
+  ]
+ },
+ {
   "id": "n-1230-maxwell",
   "k": "Current affairs",
   "when": "2026-12-29",
