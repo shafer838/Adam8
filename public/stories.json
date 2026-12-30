@@ -1,5 +1,348 @@
 [
  {
+  "id": "n-1231-publicdomain",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "United States, from 1 January 2027",
+  "h": "On 1 January, these stories belong to everyone",
+  "b": [
+   "In the United States, copyright on works published in 1931 runs out on 1 January. After 95 years, anyone there can copy, share or remake them.",
+   "The list includes Virginia Woolf’s novel The Waves, Charlie Chaplin’s film City Lights, and the 1931 films of Dracula and Frankenstein.",
+   "The song As Time Goes By is free too, but only the words and tune. Later recordings of it are still protected.",
+   "It isn’t the same everywhere. Many countries count 70 years from the author’s death instead, so a work can be free in one place and not another.",
+   "Copyright is a deal: the maker gets a head start, then everyone gets to build. The hard part is deciding how long the head start should be."
+  ],
+  "q": "If you could freely remake one old story, which would you choose?",
+  "s": "Duke University, Center for the Study of the Public Domain, updated 29 December 2026; Copyright Lately, 5 December 2026.",
+  "links": [
+   [
+    "Duke University",
+    "https://cspd.law.duke.edu/publicdomainday/2027"
+   ],
+   [
+    "Copyright Lately",
+    "https://copyrightlately.com/public-domain-2027/"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-publicdomain.jpg",
+  "f": [
+   [
+    0.28,
+    0.6,
+    1.8
+   ],
+   [
+    0.47,
+    0.28,
+    1.8
+   ],
+   [
+    0.6,
+    0.5,
+    1.7
+   ],
+   [
+    0.2,
+    0.35,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Woman Reading, Camille Corot, 1869 and 1870. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1658,
+  "deep": "#30281d",
+  "au": "voice/n-1231-publicdomain.mp3",
+  "cue": [
+   0,
+   14.48,
+   23.34,
+   30.4,
+   38.85
+  ]
+ },
+ {
+  "id": "n-1231-smokealarms",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "Queensland, from 1 January 2027",
+  "h": "If one alarm goes off, they all go off",
+  "b": [
+   "From 1 January, existing homes in Queensland need smoke alarms that are linked together. The rule already covered new homes, rentals and sales.",
+   "Linked means that when one alarm senses smoke, every alarm sounds. A fire at one end of the house can wake someone at the other.",
+   "They go in every bedroom, in the hallways that connect them, and on every storey. They must be the photoelectric kind, which looks for smoke using light.",
+   "The state’s fire department says the last step makes the rules the same for owners and renters. Caravans need a photoelectric alarm too.",
+   "A warning only helps if it reaches the person who needs it. That’s true of a smoke alarm, and of most bad news."
+  ],
+  "q": "In your family or your work, who is usually the last to hear when something goes wrong?",
+  "s": "SBS News, 29 December 2026; ABC News, 9 December 2026; Queensland Fire Department, updated 29 October 2026.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964"
+   ],
+   [
+    "Queensland Fire Department",
+    "https://www.fire.qld.gov.au/prepare/fire/smoke-alarms"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-smokealarms.jpg",
+  "f": [
+   [
+    0.55,
+    0.4,
+    1.6
+   ],
+   [
+    0.3,
+    0.5,
+    1.7
+   ],
+   [
+    0.78,
+    0.42,
+    1.7
+   ],
+   [
+    0.72,
+    0.78,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Burning of the Houses of Lords and Commons, 16 October 1834, Joseph Mallord William Turner, 1835. Cleveland Museum of Art, open access.",
+  "w": 1481,
+  "h2": 1100,
+  "deep": "#302518",
+  "au": "voice/n-1231-smokealarms.mp3",
+  "cue": [
+   0,
+   12.14,
+   19.99,
+   28.89,
+   37.32
+  ]
+ },
+ {
+  "id": "n-1231-licences",
+  "k": "Current affairs",
+  "when": "2026-12-29",
+  "who": "New South Wales, from 1 January 2027",
+  "h": "Passed your test in Poland? That now counts in Sydney",
+  "b": [
+   "From 1 January, New South Wales will accept car and motorbike licences from 14 more places without a new knowledge or driving test.",
+   "They include Poland, South Korea, Taiwan, Romania and Serbia. Places such as Japan, New Zealand and the United Kingdom were already on the list.",
+   "Queensland and Western Australia have made the change, and Tasmania starts in February. Learner licences don’t count in New South Wales, nor do trucks or buses.",
+   "Nobody’s driving changed overnight. What changed is that one government decided it could trust another government’s test.",
+   "We can’t check everything ourselves. A lot of modern life runs on deciding whose checking is good enough."
+  ],
+  "q": "Whose judgement do you accept without checking, and how did they earn it?",
+  "s": "SBS News, 29 December 2026; New South Wales Government, updated 20 November 2026.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "NSW Government",
+    "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/moving-overseas-licence/test-exemptions"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-licences.jpg",
+  "f": [
+   [
+    0.52,
+    0.4,
+    1.7
+   ],
+   [
+    0.22,
+    0.4,
+    1.7
+   ],
+   [
+    0.3,
+    0.82,
+    1.7
+   ],
+   [
+    0.75,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Road to the Sea, Henry Keller, 1923. Cleveland Museum of Art, open access.",
+  "w": 1405,
+  "h2": 1100,
+  "deep": "#302417",
+  "au": "voice/n-1231-licences.mp3",
+  "cue": [
+   0,
+   12.9,
+   22.14,
+   32.34,
+   39.84
+  ]
+ },
+ {
+  "id": "n-1231-hangup",
+  "k": "Current affairs",
+  "when": "2026-12-30",
+  "who": "South Korea, 30 December 2026",
+  "h": "In South Korea, staff may hang up on the robot",
+  "b": [
+   "Some people now get an AI helper to phone government offices for them. In South Korea, the staff who answer have new guidelines.",
+   "Workers at public call centres may end a call if an AI doesn’t say what it is, is abusive, or keeps the line busy for too long.",
+   "They can also hang up when the same matter comes up in three or more calls. Reports of danger to life are still taken first.",
+   "AI callers can still ask simple things, such as which department to try. For anything that needs proof of identity, a person has to get in touch.",
+   "A machine never gets tired of asking. The person answering does. Good manners may need new rules when only one side can run out of patience."
+  ],
+  "q": "Would you want to be told, every time, that you’re talking to a machine?",
+  "s": "The Korea Times, The Korea Herald and Seoul Economic Daily, all 30 December 2026.",
+  "links": [
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/southkorea/others/20261230/korea-crafts-guidelines-to-protect-public-call-center-workers-from-disruptive-ai-callers"
+   ],
+   [
+    "The Korea Herald",
+    "https://www.koreaherald.com/article/10984488"
+   ],
+   [
+    "Seoul Economic Daily",
+    "https://en.sedaily.com/society/2026/12/30/korea-gives-public-call-center-staff-right-to-hang-up-on-ai"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-hangup.jpg",
+  "f": [
+   [
+    0.34,
+    0.48,
+    1.8
+   ],
+   [
+    0.58,
+    0.45,
+    1.8
+   ],
+   [
+    0.76,
+    0.5,
+    1.8
+   ],
+   [
+    0.2,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Gossip, Giovanni Boldini, 1873. The Metropolitan Museum of Art, open access.",
+  "w": 1469,
+  "h2": 1100,
+  "deep": "#30281c",
+  "au": "voice/n-1231-hangup.mp3",
+  "cue": [
+   0,
+   11.6,
+   19.71,
+   27.08,
+   36.49
+  ]
+ },
+ {
+  "id": "n-1231-freetafe",
+  "k": "Current affairs",
+  "when": "2026-12-30",
+  "who": "Australia, from 1 January 2027",
+  "h": "Free TAFE stops being a limited-time offer",
+  "b": [
+   "TAFE is where many Australians train for hands-on jobs. From 1 January, free places there become a permanent part of the system.",
+   "A federal law now backs at least 100,000 places a year with no tuition fee.",
+   "Until now, the free places came through funding deals with an end date. Anything with an end date can quietly finish.",
+   "No fee doesn’t mean no cost. Study still takes evenings, travel, and hours that could have been paid work.",
+   "A short offer asks people to hurry. A permanent offer lets them wait until life has room. Sometimes certainty is worth as much as money."
+  ],
+  "q": "What would you study if the fee was gone and there was no rush?",
+  "s": "ABC News, 30 December 2026; SBS News, 31 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830"
+   ],
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-freetafe.jpg",
+  "f": [
+   [
+    0.5,
+    0.65,
+    1.7
+   ],
+   [
+    0.75,
+    0.65,
+    1.8
+   ],
+   [
+    0.4,
+    0.2,
+    1.7
+   ],
+   [
+    0.3,
+    0.68,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Construction Site in Amsterdam, George Hendrik Breitner, c. 1902. Cleveland Museum of Art, open access.",
+  "w": 1475,
+  "h2": 1100,
+  "deep": "#302b25",
+  "au": "voice/n-1231-freetafe.mp3",
+  "cue": [
+   0,
+   11.3,
+   16.85,
+   23.83,
+   30.06
+  ]
+ },
+ {
   "id": "n-1231-velociraptor",
   "k": "Science",
   "when": "2026-12-29",
