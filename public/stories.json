@@ -1,5 +1,348 @@
 [
  {
+  "id": "n-1231-darwinport",
+  "k": "Politics",
+  "when": "2026-12-28",
+  "who": "Darwin and Washington, 28 December 2026",
+  "h": "A fight over an Australian port, heard in Washington",
+  "b": [
+   "In 2015 the Northern Territory leased the Port of Darwin to Landbridge, a Chinese-owned company, for 99 years. The price was $506 million.",
+   "The federal government wants the port back. The prime minister says it should be in Australian hands, and calls that a commitment.",
+   "Landbridge says Australia has broken the two countries’ free trade agreement by treating it less favourably. It took the case to an international tribunal.",
+   "Hearings are due in Washington and could take two years. The tribunal refused emergency relief in September, and has yet to rule on a wider request.",
+   "A long lease outlives the people who sign it. When a country changes its mind, who should decide what that costs?"
+  ],
+  "q": "Should a new government be able to undo a 99-year promise made by an old one?",
+  "s": "ABC News, 28 December 2026, updated 29 December; Daily Cargo News, 30 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248"
+   ],
+   [
+    "Daily Cargo News",
+    "https://www.thedcn.com.au/news/darwin-port-faces-lengthy-international-legal-battle"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-darwinport.jpg",
+  "f": [
+   [
+    0.15,
+    0.7,
+    1.6
+   ],
+   [
+    0.72,
+    0.35,
+    1.7
+   ],
+   [
+    0.36,
+    0.8,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Bacino, Venice, with the Dogana and a Distant View of the Isola di San Giorgio, Luca Carlevaris, ca. 1709. The Metropolitan Museum of Art, open access.",
+  "w": 2470,
+  "h2": 1073,
+  "deep": "#302d28",
+  "au": "voice/n-1231-darwinport.mp3",
+  "cue": [
+   0,
+   13.93,
+   21.27,
+   30.28,
+   39.49
+  ]
+ },
+ {
+  "id": "n-1231-housing",
+  "k": "Politics",
+  "when": "2026-12-29",
+  "who": "Canberra, from 1 January 2027",
+  "h": "A right to housing isn’t the same as a house",
+  "b": [
+   "From 1 January, adequate housing is a human right in the Australian Capital Territory. It is the first place in Australia to write that into law.",
+   "The law covers fair access to housing. It also protects people from unlawful or arbitrary eviction, and from having essential services wrongly cut off.",
+   "The Greens member who proposed it said it doesn’t guarantee everyone a house. It asks public authorities to weigh the right in what they decide.",
+   "Every party voted for it. The Canberra Liberals still warned of court cases and of putting off housing providers. A builders’ group raised costs.",
+   "A right can change how a decision is made without changing how many homes exist. It helps to ask which problem a law is built to solve."
+  ],
+  "q": "What should a right promise: the thing itself, or a fair process for getting it?",
+  "s": "SBS News, 29 December 2026; ACT Government, updated 10 September 2026; Region Canberra (opinion), 19 September 2025.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "ACT Government",
+    "https://www.act.gov.au/law-and-justice/human-rights-in-the-act/human-right-to-housing"
+   ],
+   [
+    "Region Canberra",
+    "https://region.com.au/housing-as-a-human-right-is-nothing-without-actual-homes/906012/"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-housing.jpg",
+  "f": [
+   [
+    0.4,
+    0.42,
+    1.5
+   ],
+   [
+    0.62,
+    0.6,
+    1.8
+   ],
+   [
+    0.28,
+    0.68,
+    1.8
+   ],
+   [
+    0.8,
+    0.2,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Large Tree, Paul Gauguin, 1891. Cleveland Museum of Art, open access.",
+  "w": 1387,
+  "h2": 1100,
+  "deep": "#30271b",
+  "au": "voice/n-1231-housing.mp3",
+  "cue": [
+   0,
+   12.63,
+   22.25,
+   30.34,
+   39.09
+  ]
+ },
+ {
+  "id": "n-1231-euchair",
+  "k": "Politics",
+  "when": "2026-12-31",
+  "who": "Lithuania, from 1 January 2027",
+  "h": "For six months, the chair isn’t meant to pick a side",
+  "b": [
+   "On 1 January, Lithuania starts six months running the Council of the European Union, where ministers from member countries meet.",
+   "The job rotates, so small countries get a turn as well as big ones. Lithuania follows Ireland, and Greece comes next.",
+   "Lithuania has strong views. It wants to focus on defence, on support for Ukraine, and on helping Ukraine and others move closer to joining.",
+   "But the country in the chair is expected to be an impartial go-between. It also inherits a hard argument over the next long-term budget.",
+   "Anyone who has run a family meeting knows the tension. You can choose what gets talked about, and still owe everyone a fair hearing."
+  ],
+  "q": "When you’re in charge of a discussion, how do you keep your own opinion in check?",
+  "s": "EUalive, 11 December 2026; European Pravda via Yahoo News, 10 December 2026. The six-month term starts on 1 January 2027.",
+  "links": [
+   [
+    "EUalive",
+    "https://eualive.net/lithuania-unveils-2027-eu-council-presidency-programme-security-ukraine-and-enlargement-at-the-core/"
+   ],
+   [
+    "European Pravda via Yahoo News",
+    "https://www.yahoo.com/news/politics/articles/lithuania-sets-priorities-eu-council-171100933.html"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-euchair.jpg",
+  "f": [
+   [
+    0.6,
+    0.65,
+    1.6
+   ],
+   [
+    0.2,
+    0.75,
+    1.7
+   ],
+   [
+    0.47,
+    0.62,
+    1.8
+   ],
+   [
+    0.75,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Concert Champêtre, Jean-Baptiste Joseph Pater, ca. 1734. The Metropolitan Museum of Art, open access.",
+  "w": 1410,
+  "h2": 1100,
+  "deep": "#30231a",
+  "au": "voice/n-1231-euchair.mp3",
+  "cue": [
+   0,
+   11.2,
+   18.75,
+   27.37,
+   35.53
+  ]
+ },
+ {
+  "id": "n-1231-council",
+  "k": "Politics",
+  "when": "2026-12-31",
+  "who": "UN Security Council, 1 January 2027",
+  "h": "Five countries pull up a chair at the UN’s top table",
+  "b": [
+   "The UN Security Council has 15 seats. On 1 January, five of them change hands.",
+   "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe come in for two years. Denmark, Greece, Pakistan, Panama and Somalia go out.",
+   "It will be Kyrgyzstan’s first time. Germany, a much bigger economy, ran too and missed out. Austria and Portugal won more votes.",
+   "Five other seats never change: China, France, Russia, the United Kingdom and the United States. Each of those can block a major decision alone.",
+   "So the table holds two kinds of power: the kind you have to win from others, and the kind you were given at the start."
+  ],
+  "q": "If you designed the council today, who would get a permanent seat, if anyone?",
+  "s": "United Nations press release, 3 June 2026; PassBlue, 3 June 2026. The new terms start on 1 January 2027.",
+  "links": [
+   [
+    "United Nations",
+    "https://press.un.org/en/2026/ga12762.doc.htm"
+   ],
+   [
+    "PassBlue",
+    "https://passblue.com/2026/06/03/five-new-countries-elected-to-the-un-security-councils-2027-28-term/"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-council.jpg",
+  "f": [
+   [
+    0.27,
+    0.45,
+    1.6
+   ],
+   [
+    0.12,
+    0.5,
+    1.8
+   ],
+   [
+    0.57,
+    0.42,
+    1.8
+   ],
+   [
+    0.88,
+    0.4,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Council of Heroes, page from a dispersed Mahabharata, artist unknown, India, ca. 1800. The Metropolitan Museum of Art, open access.",
+  "w": 1597,
+  "h2": 1100,
+  "deep": "#302019",
+  "au": "voice/n-1231-council.mp3",
+  "cue": [
+   0,
+   10.0,
+   19.84,
+   27.95,
+   37.21
+  ]
+ },
+ {
+  "id": "n-1231-payfloor",
+  "k": "Politics",
+  "when": "2026-12-28",
+  "who": "United States, 28 December 2026",
+  "h": "One pay floor hasn’t moved since 2009. Others just did",
+  "b": [
+   "In the United States, 16 states lift their minimum wage on 1 January. One estimate says more than 6.6 million workers will be paid more.",
+   "The national minimum is $7.25 an hour in US money. It hasn’t changed since July 2009. In Washington state, the new rate is $17.73.",
+   "In most of the 16, nobody had to win a fresh argument. State law says the wage goes up with the cost of living.",
+   "Supporters say it helps people afford the basics. Business groups, arguing against a bigger national rise, warn of higher prices, fewer hours and some closures.",
+   "A number fixed in law slowly shrinks as prices rise. Tying it to prices keeps it still. Doing nothing is also a decision."
+  ],
+  "q": "Which should be automatic, and which should need a fresh vote each time?",
+  "s": "FinanceBuzz via AOL, 28 December 2026; Economic Policy Institute, 20 November 2026; National Federation of Independent Business, 15 December 2026.",
+  "links": [
+   [
+    "FinanceBuzz via AOL",
+    "https://www.aol.com/articles/16-states-giving-workers-raise-103000000.html"
+   ],
+   [
+    "Economic Policy Institute",
+    "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
+   ],
+   [
+    "National Federation of Independent Business",
+    "https://www.nfib.com/news/press-release/small-businesses-oppose-federal-minimum-wage-legislation-that-threatens-main-street-jobs/"
+   ]
+  ],
+  "added": "2026-12-31",
+  "img": "img/n-1231-payfloor.jpg",
+  "f": [
+   [
+    0.27,
+    0.45,
+    1.6
+   ],
+   [
+    0.33,
+    0.88,
+    1.8
+   ],
+   [
+    0.6,
+    0.42,
+    1.7
+   ],
+   [
+    0.8,
+    0.15,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Apple Gatherers, Karl Anderson, 1912. Cleveland Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1203,
+  "deep": "#2c3020",
+  "au": "voice/n-1231-payfloor.mp3",
+  "cue": [
+   0,
+   14.59,
+   26.56,
+   33.58,
+   43.14
+  ]
+ },
+ {
   "id": "tomb-strike",
   "k": "History",
   "who": "Tomb workers of Egypt, about 1157 BC",
