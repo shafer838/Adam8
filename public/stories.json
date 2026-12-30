@@ -1,5 +1,335 @@
 [
  {
+  "id": "three-rings",
+  "k": "Great books",
+  "who": "Boccaccio, The Decameron, 1350s",
+  "h": "A trick question, answered with three rings",
+  "b": [
+   "In a tale from Boccaccio’s Decameron, Sultan Saladin needs money. He tries to trap Melchizedek, a rich Jewish lender, with a question.",
+   "Which faith is the true one: the Jewish, the Muslim or the Christian? Any straight answer could be used against him. So he tells a story.",
+   "A precious ring passes down a family, always to one chosen son. Then a father has three sons he loves equally. In secret, he has two copies made.",
+   "Even he can hardly tell which came first. Each son believes he has the true ring. It is the same with the three faiths, says Melchizedek.",
+   "Saladin drops the trap and asks honestly for the loan. He repays it, and they become friends. A good story can open a door that an argument would shut."
+  ],
+  "q": "When did a story reach you after an argument had failed?",
+  "s": "Boccaccio, The Decameron, first day, third story, translated by John Payne; University of Pittsburgh.",
+  "links": [
+   [
+    "The Decameron, day 1, story 3 (Standard Ebooks)",
+    "https://standardebooks.org/ebooks/giovanni-boccaccio/the-decameron/john-payne/text/day-1-3"
+   ],
+   [
+    "University of Pittsburgh",
+    "https://sites.pitt.edu/~dash/type0920e.html"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.2,
+    1.7
+   ],
+   [
+    0.5,
+    0.3,
+    1.6
+   ],
+   [
+    0.5,
+    0.45,
+    1.7
+   ],
+   [
+    0.2,
+    0.75,
+    1.6
+   ],
+   [
+    0.5,
+    0.45,
+    1
+   ]
+  ],
+  "art": "Man in a Turban, Rembrandt, 1632. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1412,
+  "deep": "#302317",
+  "added": "2026-12-31",
+  "img": "img/three-rings.jpg",
+  "au": "voice/three-rings.mp3",
+  "cue": [
+   0,
+   11.56,
+   19.41,
+   28.65,
+   36.76
+  ]
+ },
+ {
+  "id": "rostam-sohrab",
+  "k": "Great books",
+  "who": "Ferdowsi, the Shahnameh, Persia",
+  "h": "Two warriors fought, and neither gave his name",
+  "b": [
+   "In the Shahnameh, Persia’s great epic, the hero Rostam has a son he has never met. He left a jewel behind for the child to wear.",
+   "The boy, Sohrab, grows up knowing who his father is. But when war comes they are on opposite sides, and they meet as strangers.",
+   "Both men stubbornly refuse to say who they are. They fight, and Rostam gives the young man a fatal wound.",
+   "Only then does he find the jewel on Sohrab’s arm. The stranger he has struck down is his own son.",
+   "One honest name might have stopped the fight. Pride can keep us from finding out who is really standing in front of us."
+  ],
+  "q": "Who might you see differently if one of you spoke openly first?",
+  "s": "Fitzwilliam Museum, University of Cambridge, notes on two paintings of the scene.",
+  "links": [
+   [
+    "Fitzwilliam Museum, no. 82",
+    "https://shahnameh.fitzmuseum.cam.ac.uk/explore/objects/no-82-sohrab-slain-by-rostam"
+   ],
+   [
+    "Fitzwilliam Museum, no. 36",
+    "https://shahnameh.fitzmuseum.cam.ac.uk/explore/objects/no-36-sohrab-slain-by-rostam"
+   ]
+  ],
+  "f": [
+   [
+    0.43,
+    0.25,
+    1.7
+   ],
+   [
+    0.8,
+    0.2,
+    1.6
+   ],
+   [
+    0.6,
+    0.35,
+    1.4
+   ],
+   [
+    0.65,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Rustam Takes Aim at Ashkabus, from a Shah-nama (detail), c. 1425–50 (another of Rostam’s battles). Cleveland Museum of Art, open access.",
+  "w": 1933,
+  "h2": 1066,
+  "deep": "#301c17",
+  "added": "2026-12-31",
+  "img": "img/rostam-sohrab.jpg",
+  "au": "voice/rostam-sohrab.mp3",
+  "cue": [
+   0,
+   11.24,
+   18.84,
+   25.39,
+   31.47
+  ]
+ },
+ {
+  "id": "drovers-wife",
+  "k": "Great books",
+  "who": "Henry Lawson, The Drover’s Wife, 1892",
+  "h": "She sat up all night, waiting for a snake",
+  "b": [
+   "Henry Lawson’s story appeared in The Bulletin in 1892. A woman is alone in the bush with four children, and a snake has gone under the house.",
+   "Her husband hasn’t written for six months. She beds the children down on the kitchen table and sits up beside them with Alligator, the dog.",
+   "In the dark she remembers a bushfire, a flood, and carrying a child who had died, nineteen miles, looking for help.",
+   "On Sundays she goes walking with an old pram along the bush track. There is nothing to see, and nobody to meet.",
+   "Near dawn the dog drags out the snake and she kills it. There is no applause. Some of the bravest nights are ones nobody hears about."
+  ],
+  "q": "Whose quiet courage have you never mentioned to them?",
+  "s": "Henry Lawson, The Drover’s Wife, in While the Billy Boils; AustLit.",
+  "links": [
+   [
+    "The Drover’s Wife (Standard Ebooks)",
+    "https://standardebooks.org/ebooks/henry-lawson/while-the-billy-boils/text/the-drovers-wife"
+   ],
+   [
+    "AustLit",
+    "https://austlit.edu.au/austlit/page/C181539"
+   ]
+  ],
+  "f": [
+   [
+    0.23,
+    0.68,
+    1.8
+   ],
+   [
+    0.2,
+    0.7,
+    1.5
+   ],
+   [
+    0.5,
+    0.4,
+    1.6
+   ],
+   [
+    0.8,
+    0.65,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Home in the Wilderness, Sanford Robinson Gifford, 1866 (an American scene). Cleveland Museum of Art, open access.",
+  "w": 1957,
+  "h2": 1100,
+  "deep": "#301b13",
+  "added": "2026-12-31",
+  "img": "img/drovers-wife.jpg",
+  "au": "voice/drovers-wife.mp3",
+  "cue": [
+   0,
+   11.69,
+   19.65,
+   26.26,
+   32.92
+  ]
+ },
+ {
+  "id": "sundiata-iron",
+  "k": "Great books",
+  "who": "The Epic of Sundiata, West Africa",
+  "h": "The prince who couldn’t walk until he was seven",
+  "b": [
+   "In West Africa’s epic of Sundiata, a prince of Mali is seven years old and still can’t walk. A jealous queen makes sure his mother feels it.",
+   "One day his mother asks her for some baobab leaves. The queen hands them over with an insult: her own son could walk at seven.",
+   "His mother comes home in tears. The boy says he will walk that very day, and asks for a heavy rod of iron.",
+   "He lifts himself up, and the iron bends like a bow. In one telling, he then rips out a whole baobab tree and carries it to his mother.",
+   "He grows up to found the empire of Mali. Singers called griots kept the story alive, each in their own way. A slow start isn’t the end of the story."
+  ],
+  "q": "What came late to you, and still came?",
+  "s": "Sundiata, as told by Djeli Mamadou Kouyaté and written down by D. T. Niane, 1960; Boston University; Central Oregon Community College; LitCharts.",
+  "links": [
+   [
+    "Boston University",
+    "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic"
+   ],
+   [
+    "Central Oregon Community College",
+    "https://web.cocc.edu/cagatucci/classes/hum211/CoursePack/coursepackpast/sundjata.htm"
+   ],
+   [
+    "LitCharts",
+    "https://litcharts.com/lit/sundiata/the-lion-s-awakening"
+   ]
+  ],
+  "f": [
+   [
+    0.45,
+    0.37,
+    1.7
+   ],
+   [
+    0.2,
+    0.58,
+    1.6
+   ],
+   [
+    0.5,
+    0.85,
+    1.6
+   ],
+   [
+    0.62,
+    0.42,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "An African lyre player, artist unknown, India, c. 1640–60. Cleveland Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1603,
+  "deep": "#30261a",
+  "added": "2026-12-31",
+  "img": "img/sundiata-iron.jpg",
+  "au": "voice/sundiata-iron.mp3",
+  "cue": [
+   0,
+   11.54,
+   19.24,
+   25.43,
+   33.44
+  ]
+ },
+ {
+  "id": "baucis-goose",
+  "k": "Great books",
+  "who": "Ovid, Metamorphoses, ancient Rome",
+  "h": "A thousand doors shut, and one opened",
+  "b": [
+   "In a tale from Ovid’s Metamorphoses, two gods walk the countryside dressed as ordinary travellers. A thousand houses bolt their doors.",
+   "One small cottage lets them in. Baucis and Philemon are old and poor. Their table wobbles, so she props up a leg with a bit of broken pot.",
+   "They share what they have. Then they see the wine bowl filling itself. Alarmed, they chase their only goose, to cook it for the guests.",
+   "The gods stop them and offer a wish. The couple ask to die together, so that neither will have to bury the other.",
+   "In the end they turn into two trees, side by side. They had been kind before they knew who was watching. That is the kindness that counts."
+  ],
+  "q": "How do you treat people when you think it can’t matter?",
+  "s": "Ovid, Metamorphoses, book 8, translated by Brookes More.",
+  "links": [
+   [
+    "Ovid, Metamorphoses 8 (Perseids)",
+    "https://fgh.perseids.org/read/latinLit/phi0959/phi006/perseus-eng3/8.612-8.799"
+   ]
+  ],
+  "f": [
+   [
+    0.65,
+    0.72,
+    1.7
+   ],
+   [
+    0.3,
+    0.75,
+    1.6
+   ],
+   [
+    0.6,
+    0.55,
+    1.5
+   ],
+   [
+    0.38,
+    0.35,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Beeches, Asher Brown Durand, 1845. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1436,
+  "deep": "#302317",
+  "added": "2026-12-31",
+  "img": "img/baucis-goose.jpg",
+  "au": "voice/baucis-goose.mp3",
+  "cue": [
+   0,
+   11.41,
+   20.08,
+   27.5,
+   33.9
+  ]
+ },
+ {
   "id": "daylight-lamp",
   "k": "Philosophy",
   "who": "Diogenes the Cynic, ancient Greece",
