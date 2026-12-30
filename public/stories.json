@@ -1,5 +1,351 @@
 [
  {
+  "id": "tomb-strike",
+  "k": "History",
+  "who": "Tomb workers of Egypt, about 1157 BC",
+  "h": "The tomb builders who stopped work and sat down",
+  "b": [
+   "About 1157 BC, the men who made the royal tombs of Egypt were waiting for their grain. Grain was their pay, and it was late.",
+   "So they walked out past the guard post, shouting that they were hungry. They sat down behind a temple and stayed there.",
+   "Officials came to talk. The men said hunger and thirst had driven them to it, and asked for word to be sent to Pharaoh.",
+   "They got the grain they were owed. A few days later they had to stop work again, and it wasn’t the last time.",
+   "A scribe named Amennakht wrote it all down. It is often called the first strike on record. Even a god-king’s tomb could wait for the workers’ dinner."
+  ],
+  "q": "What would stop if the people you never notice sat down?",
+  "s": "Museo Egizio, Turin, on the Turin Strike Papyrus; translation by Paul J. Frandsen, 1990, on libcom.org.",
+  "links": [
+   [
+    "Museo Egizio, Turin",
+    "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
+   ],
+   [
+    "Papyrus translation (libcom.org)",
+    "https://libcom.org/article/records-strike-egypt-under-ramses-iii-c1157bce"
+   ]
+  ],
+  "f": [
+   [
+    0.2,
+    0.3,
+    1.7
+   ],
+   [
+    0.45,
+    0.7,
+    1.7
+   ],
+   [
+    0.7,
+    0.3,
+    1.7
+   ],
+   [
+    0.85,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Craftsmen, Tomb of Nebamun and Ipuky (detail), copy by Norman de Garis Davies; original ca. 1386–1330 BCE. The Metropolitan Museum of Art, open access.",
+  "w": 2470,
+  "h2": 984,
+  "deep": "#302419",
+  "added": "2026-12-31",
+  "img": "img/tomb-strike.jpg",
+  "au": "voice/tomb-strike.mp3",
+  "cue": [
+   0,
+   11.58,
+   18.45,
+   25.28,
+   31.34
+  ]
+ },
+ {
+  "id": "kindi-letters",
+  "k": "History",
+  "who": "Al-Kindi, Arab scholar, about 850",
+  "h": "He broke secret codes by counting the letters",
+  "b": [
+   "Imagine a page of secret writing where every letter has been swapped for another. There are far too many possible swaps to try them all.",
+   "In the 800s, the scholar al-Kindi wrote down a way in. Don’t guess, he advised. Count.",
+   "In any language, some letters turn up far more than others. So count the symbols. The most common ones probably stand for the most common letters.",
+   "It is the oldest known guide to breaking codes. Copies sat in an archive in Istanbul until scholars found them and printed the text in 1987.",
+   "The code hid the message, but not the writer’s habits. What you do again and again can give you away, even when you are trying to hide."
+  ],
+  "q": "What would your own patterns reveal to someone who counted?",
+  "s": "Muslim Heritage, 2018; History of Information; Simon Singh.",
+  "links": [
+   [
+    "Muslim Heritage",
+    "https://muslimheritage.com/arab-origins-of-cryptology/"
+   ],
+   [
+    "History of Information",
+    "https://www.historyofinformation.com/detail.php?entryid=3605"
+   ],
+   [
+    "Simon Singh",
+    "https://simonsingh.net/media/articles/maths-and-science/arab-code-breakers"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.05,
+    1.7
+   ],
+   [
+    0.33,
+    0.68,
+    1.7
+   ],
+   [
+    0.5,
+    0.33,
+    1.7
+   ],
+   [
+    0.12,
+    0.33,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Preparing Medicine from Honey (detail), from an Arabic translation of Dioscorides, ‘Abdullah ibn al-Fadl, 1224. The Metropolitan Museum of Art, open access.",
+  "w": 1296,
+  "h2": 1100,
+  "deep": "#302219",
+  "added": "2026-12-31",
+  "img": "img/kindi-letters.jpg",
+  "au": "voice/kindi-letters.mp3",
+  "cue": [
+   0,
+   11.03,
+   16.79,
+   25.16,
+   34.37
+  ]
+ },
+ {
+  "id": "orphan-wave",
+  "k": "History",
+  "who": "Japan and North America, January 1700",
+  "h": "A wave hit Japan, and nobody knew where it began",
+  "b": [
+   "In January 1700, the sea flooded villages along the coast of Japan. Some who wrote it down noted something odd: no one had felt an earthquake.",
+   "It was a tsunami with no known cause. Much later, researchers gave it a name: the orphan tsunami.",
+   "Across the Pacific, dead trees still stood in marshes on America’s north-west coast. Their rings showed they died between August 1699 and May 1700.",
+   "A giant earthquake had dropped the land, and salt water rushed in. Japan’s records helped fix the time: the evening of 26 January 1700.",
+   "Native American oral histories held memories of it too. It took trees, village records and old stories, all put together, to find where the wave began."
+  ],
+  "q": "What puzzle of yours might someone far away hold half the answer to?",
+  "s": "US Geological Survey, The Orphan Tsunami of 1700; NOAA; KQED, 2011.",
+  "links": [
+   [
+    "US Geological Survey",
+    "https://www.usgs.gov/publications/orphan-tsunami-1700-japanese-clues-a-parent-earthquake-north-america"
+   ],
+   [
+    "NOAA",
+    "https://www.noaa.gov/jetstream/tsunamis/tsunami-locations/jetstream-max-cascadia-subduction-zone"
+   ],
+   [
+    "KQED",
+    "https://www.kqed.org/quest/25809/tales-from-the-ghost-forests"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.32,
+    1.6
+   ],
+   [
+    0.75,
+    0.4,
+    1.7
+   ],
+   [
+    0.2,
+    0.65,
+    1.6
+   ],
+   [
+    0.7,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Rough Waves, Ogata Kōrin, ca. 1704–9. The Metropolitan Museum of Art, open access.",
+  "w": 1236,
+  "h2": 1100,
+  "deep": "#302c1e",
+  "added": "2026-12-31",
+  "img": "img/orphan-wave.jpg",
+  "au": "voice/orphan-wave.mp3",
+  "cue": [
+   0,
+   13.03,
+   19.46,
+   29.7,
+   39.84
+  ]
+ },
+ {
+  "id": "nardoo-creek",
+  "k": "History",
+  "who": "Burke, Wills and King, Cooper Creek, 1861",
+  "h": "They starved where other people knew how to live",
+  "b": [
+   "In 1861, three explorers were starving at Cooper Creek, in inland Australia. Burke, Wills and King were on their way back from crossing the continent.",
+   "The Yandruwandha people lived there. They gave the men fish, and cakes made from a fern called nardoo. But Burke rudely turned gifts of food away.",
+   "The explorers copied the cakes, but not the careful preparation that made them safe. Nardoo prepared the wrong way can rob the body of vitamin B1.",
+   "Burke and Wills died. King found the Yandruwandha, who took him in and cared for him until a rescue party came that September.",
+   "The country wasn’t empty. People there knew how to live in it. Being brave got the explorers a long way, but it was accepting help that saved King."
+  ],
+  "q": "Whose knowledge are you walking past?",
+  "s": "National Museum of Australia; State Library Victoria; State Library of NSW; Earl and McCleary, Nature, 1994.",
+  "links": [
+   [
+    "National Museum of Australia",
+    "https://digital-classroom.nma.gov.au/defining-moments/burke-and-wills-cross-continent"
+   ],
+   [
+    "State Library Victoria",
+    "https://ergo.slv.vic.gov.au/explore-history/land-exploration/exploration/burke-wills-aboriginal-guides"
+   ],
+   [
+    "State Library of NSW",
+    "https://www.sl.nsw.gov.au/stories/burke-and-wills/tragic-end"
+   ],
+   [
+    "Nature, 1994 (PubMed)",
+    "https://pubmed.ncbi.nlm.nih.gov/8152477"
+   ]
+  ],
+  "f": [
+   [
+    0.6,
+    0.85,
+    1.6
+   ],
+   [
+    0.3,
+    0.65,
+    1.7
+   ],
+   [
+    0.2,
+    0.88,
+    1.7
+   ],
+   [
+    0.8,
+    0.6,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "View of Lake Pepin, Minnesota, Robert S. Duncanson, 1862 (an American scene). Cleveland Museum of Art, open access.",
+  "w": 2014,
+  "h2": 1100,
+  "deep": "#302a25",
+  "added": "2026-12-31",
+  "img": "img/nardoo-creek.jpg",
+  "au": "voice/nardoo-creek.mp3",
+  "cue": [
+   0,
+   12.63,
+   20.97,
+   29.72,
+   37.06
+  ]
+ },
+ {
+  "id": "petrov-screen",
+  "k": "History",
+  "who": "Stanislav Petrov, 26 September 1983",
+  "h": "The screen said missiles. He said it was wrong.",
+  "b": [
+   "Just after midnight on 26 September 1983, an alarm went off in a Soviet bunker near Moscow. A satellite had reported an American missile launch.",
+   "Then it reported four more. The officer in charge was Lieutenant Colonel Stanislav Petrov, and he had to decide whether to believe it.",
+   "It didn’t add up. Why start a nuclear war with only five missiles? The system was new, he didn’t trust it, and ground radar showed nothing.",
+   "He judged it a false alarm, and he was right. The satellite had mistaken sunlight on the tops of clouds for a launch.",
+   "How close it came to war is still argued about. But when the machine said attack, one person stopped to ask whether that made sense."
+  ],
+  "q": "When did you last question something because it didn’t add up?",
+  "s": "Radio Free Europe/Radio Liberty, 2013; Physics Today, 2016.",
+  "links": [
+   [
+    "Radio Free Europe/Radio Liberty",
+    "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html"
+   ],
+   [
+    "Physics Today",
+    "https://physicstoday.aip.org/news/nuclear-false-alarm"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.6
+   ],
+   [
+    0.75,
+    0.35,
+    1.7
+   ],
+   [
+    0.3,
+    0.15,
+    1.6
+   ],
+   [
+    0.5,
+    0.42,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Sunset Sky, John Frederick Kensett, 1872. The Metropolitan Museum of Art, open access.",
+  "w": 1780,
+  "h2": 1100,
+  "deep": "#302a20",
+  "added": "2026-12-31",
+  "img": "img/petrov-screen.jpg",
+  "au": "voice/petrov-screen.mp3",
+  "cue": [
+   0,
+   13.84,
+   22.23,
+   30.32,
+   37.3
+  ]
+ },
+ {
   "id": "three-rings",
   "k": "Great books",
   "who": "Boccaccio, The Decameron, 1350s",
