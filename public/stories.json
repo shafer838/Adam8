@@ -1,5 +1,347 @@
 [
  {
+  "id": "federation-west",
+  "k": "History",
+  "who": "Australian Federation, 1 January 1901",
+  "h": "The state missing from the Constitution’s first line",
+  "art": "Blessing of a Yacht on the Belon River, Maurice Denis, 1899. Cleveland Museum of Art, open access.",
+  "b": [
+   "On 1 January 1901, six colonies became one nation. But the opening words of Australia’s Constitution name only five of them.",
+   "New South Wales, Victoria, South Australia, Queensland and Tasmania are there. Western Australia is missing.",
+   "The West was still making up its mind. When Queen Victoria approved the Act on 9 July 1900, its people had not yet voted.",
+   "So the Act left a door open: Western Australia could join if its people agreed. On 31 July they voted yes, by a large majority.",
+   "The first line was never updated. New Zealand is still on the list of possible states, too. A founding document is also a snapshot of its day."
+  ],
+  "q": "What else do we treat as settled that was once a near thing?",
+  "s": "Parliamentary Education Office; Parliament of Australia; State Library of Western Australia.",
+  "links": [
+   [
+    "Parliamentary Education Office",
+    "https://peo.gov.au/understand-our-parliament/how-parliament-works/the-australian-constitution/the-australian-constitution-online/covering-clauses"
+   ],
+   [
+    "Parliament of Australia",
+    "https://aph.gov.au/Visit_Parliament/Art/Icons/Constitution_Act_1900"
+   ],
+   [
+    "State Library of Western Australia",
+    "https://exhibitions.slwa.wa.gov.au/s/federation/page/reluctant"
+   ]
+  ],
+  "f": [
+   [
+    0.45,
+    0.3,
+    1.6
+   ],
+   [
+    0.2,
+    0.15,
+    1.7
+   ],
+   [
+    0.75,
+    0.4,
+    1.6
+   ],
+   [
+    0.42,
+    0.62,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/federation-west.jpg",
+  "w": 1175,
+  "h2": 1100,
+  "deep": "#302e27",
+  "au": "voice/federation-west.mp3",
+  "cue": [
+   0,
+   12.39,
+   19.39,
+   28.16,
+   37.57
+  ]
+ },
+ {
+  "id": "haiti-pamphlet",
+  "k": "History",
+  "who": "Haiti, 1 January 1804",
+  "h": "Haiti’s founding paper turned up in London",
+  "art": "Sky – Northern Cuba, Charles DeWolf Brownell, about 1853–66. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "On 1 January 1804, after years of war against slavery and French rule, Jean-Jacques Dessalines declared Haiti independent.",
+   "The new nation dropped its French name, Saint-Domingue. It took back the name the island’s Indigenous people had used before Europeans came.",
+   "The declaration was printed as an eight-page pamphlet. Over time the originals were lost, and no printed copy was known to survive.",
+   "Then, in February 2010, a student named Julia Gaffield opened a bound volume in Britain’s National Archives. There it was.",
+   "A British agent had carried it to Jamaica in 1804, and the governor sent it on to London. Another empire’s filing had saved a nation’s first page."
+  ],
+  "q": "What part of your own family’s story might be sitting in someone else’s files?",
+  "s": "Duke University; Julia Gaffield, Island Luminous, Florida International University; NPR.",
+  "links": [
+   [
+    "Duke University, document origins",
+    "https://today.duke.edu/showcase/haitideclaration/documentorigins.html"
+   ],
+   [
+    "Duke University, the discovery",
+    "https://www.today.duke.edu/showcase/haitideclaration/juliasdiscovery.html"
+   ],
+   [
+    "Island Luminous, FIU",
+    "https://islandluminous.fiu.edu/part02-slide15.html"
+   ],
+   [
+    "NPR",
+    "https://www.npr.org/sections/thetwo-way/2010/04/haitis_longmissing_independenc.html"
+   ]
+  ],
+  "f": [
+   [
+    0.47,
+    0.8,
+    1.7
+   ],
+   [
+    0.75,
+    0.35,
+    1.4
+   ],
+   [
+    0.2,
+    0.8,
+    1.7
+   ],
+   [
+    0.45,
+    0.75,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/haiti-pamphlet.jpg",
+  "w": 1526,
+  "h2": 1100,
+  "deep": "#302e2c",
+  "au": "voice/haiti-pamphlet.mp3",
+  "cue": [
+   0,
+   11.86,
+   19.95,
+   27.99,
+   36.19
+  ]
+ },
+ {
+  "id": "idrisi-map",
+  "k": "History",
+  "who": "Al-Idrisi, Sicily, 1154",
+  "h": "The great world map with south at the top",
+  "art": "The Arab Sage, German painter, date unknown. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In the 1100s King Roger the Second of Sicily wanted a true picture of the world. He gave the job to a Muslim scholar, al-Idrisi.",
+   "They interviewed travellers and compared their reports. Where the accounts agreed, they kept them. Where they clashed, they threw them out.",
+   "The result, finished in 1154, was a world map in 70 sections, with a book to explain it. One version was made on a great silver disc.",
+   "To modern eyes it looks upside down. South is at the top, as was common on Islamic maps of the time.",
+   "Nothing in space says north is up. Al-Idrisi’s map was among the best of its age, and it shows that “up” is only a habit."
+  ],
+  "q": "What else feels like a fact to you but is really a habit?",
+  "s": "Library of Congress, Worlds Revealed blog, 2022, and Library of Congress Blog, 2021.",
+  "links": [
+   [
+    "Library of Congress, 2022",
+    "https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/"
+   ],
+   [
+    "Library of Congress, 2021",
+    "https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/"
+   ]
+  ],
+  "f": [
+   [
+    0.45,
+    0.2,
+    1.7
+   ],
+   [
+    0.75,
+    0.45,
+    1.5
+   ],
+   [
+    0.45,
+    0.63,
+    1.8
+   ],
+   [
+    0.5,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/idrisi-map.jpg",
+  "w": 1150,
+  "h2": 1457,
+  "deep": "#301d12",
+  "au": "voice/idrisi-map.mp3",
+  "cue": [
+   0,
+   11.22,
+   18.54,
+   27.89,
+   34.29
+  ]
+ },
+ {
+  "id": "zhang-dragons",
+  "k": "History",
+  "who": "Zhang Heng, China, AD 132",
+  "h": "A bronze dragon noticed the quake the court missed",
+  "art": "Vase with dragon amid clouds, artist unknown, China, mid-1700s. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In the year 132 the Chinese astronomer Zhang Heng built a strange bronze vessel. It was meant to detect earthquakes.",
+   "Eight dragon heads ringed the top, each with a ball in its mouth. Below them sat eight toads with open mouths, waiting.",
+   "One day in 138 a ball dropped with a clang. But nobody at court had felt a thing, and people began to doubt the machine.",
+   "Days later a messenger arrived. An earthquake had struck far away in the west, hundreds of kilometres from the capital.",
+   "Later historians doubted it was possible, and scholars have tried to rebuild it. Its lesson is simple: not feeling something doesn’t mean it isn’t happening."
+  ],
+  "q": "What warning have you ignored because you couldn’t feel it yet?",
+  "s": "Encyclopedia.com, Chang Heng; MacTutor History of Mathematics, University of St Andrews.",
+  "links": [
+   [
+    "Encyclopedia.com",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/heng-chang"
+   ],
+   [
+    "MacTutor, University of St Andrews",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Zhang_Heng/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.15,
+    1.6
+   ],
+   [
+    0.55,
+    0.55,
+    1.8
+   ],
+   [
+    0.4,
+    0.75,
+    1.7
+   ],
+   [
+    0.65,
+    0.6,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/zhang-dragons.jpg",
+  "w": 1150,
+  "h2": 1354,
+  "deep": "#2b3028",
+  "au": "voice/zhang-dragons.mp3",
+  "cue": [
+   0,
+   11.67,
+   18.84,
+   27.18,
+   34.57
+  ]
+ },
+ {
+  "id": "khipu-knots",
+  "k": "History",
+  "who": "The Inka Empire, Peru, 1400s and 1500s",
+  "h": "An empire that kept its records in knots",
+  "art": "Tunic, Inca artist, 1400–1535. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "The Inka ran a huge empire in the Andes. Their officials kept its records on bundles of knotted string, called khipu.",
+   "The knots could hold a census, the taxes owed, or what was in a storehouse. The position of a knot told you if it meant ones, tens or hundreds.",
+   "Three knots in the tens place meant thirty. For zero, they left a gap on the string.",
+   "In 1912 an American, Leland Locke, showed how to read the numbers. But some khipu may hold more than numbers, perhaps names or stories.",
+   "More than 1,300 khipu survive, and nobody can fully read them. A record only lasts as long as someone remembers how to read it."
+  ],
+  "q": "Which of your own records will still make sense in 100 years?",
+  "s": "Penn Museum, 2025; Plus Magazine, University of Cambridge.",
+  "links": [
+   [
+    "Penn Museum",
+    "https://www.penn.museum/blog/?p=1427"
+   ],
+   [
+    "Plus Magazine",
+    "https://plus.maths.org/content/not-just-knots-secrets-khipu"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.15,
+    1.6
+   ],
+   [
+    0.3,
+    0.4,
+    1.7
+   ],
+   [
+    0.7,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.35,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/khipu-knots.jpg",
+  "w": 1150,
+  "h2": 1461,
+  "deep": "#30201d",
+  "au": "voice/khipu-knots.mp3",
+  "cue": [
+   0,
+   10.43,
+   18.71,
+   23.85,
+   32.54
+  ]
+ },
+ {
   "id": "heaven-dog",
   "k": "Great books",
   "who": "The Mahabharata, ancient India",
