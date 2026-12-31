@@ -1,5 +1,348 @@
 [
  {
+  "id": "n-0101-cabinet",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "who": "Australia’s 2006 cabinet papers, 1 January 2027",
+  "h": "He ran the money, and says he wasn’t asked",
+  "b": [
+   "Each New Year, Australia opens cabinet papers that have been locked away for 20 years. This year it’s the turn of 2006.",
+   "That May, Treasurer Peter Costello’s budget made super payouts tax-free from age 60. The papers show cabinet signed off months later.",
+   "Nick Minchin was finance minister. He says the plan was never discussed in cabinet, or with him, though it would cut tax revenue.",
+   "John Howard, then prime minister, says nothing was irregular. Tax measures were handled that way, and he had talked it through with Costello.",
+   "Papers record what was decided. People remember how it felt. To understand a decision, you need both, and they won’t always match."
+  ],
+  "q": "Which decision in your life would look different if you read the notes from the day?",
+  "s": "ABC News, 1 January 2027; AAP in The New Daily, 1 January 2027. Papers released by the National Archives of Australia.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444"
+   ],
+   [
+    "The New Daily",
+    "https://www.thenewdaily.com.au/news/politics/australian-politics/2027/01/01/cabinet-papers-2006"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-cabinet.jpg",
+  "f": [
+   [
+    0.18,
+    0.9,
+    1.8
+   ],
+   [
+    0.8,
+    0.74,
+    1.7
+   ],
+   [
+    0.55,
+    0.22,
+    1.7
+   ],
+   [
+    0.72,
+    0.3,
+    1.4
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Hermann von Wedigh III, Hans Holbein the Younger, 1532. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1496,
+  "deep": "#243030",
+  "au": "voice/n-0101-cabinet.mp3",
+  "cue": [
+   0,
+   11.01,
+   19.61,
+   27.27,
+   35.14
+  ]
+ },
+ {
+  "id": "n-0101-smokefree",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "who": "United Kingdom, from 1 January 2027",
+  "h": "A birthday that will never be old enough",
+  "b": [
+   "From today, shops in the UK can’t sell tobacco to anyone born on or after 1 January 2009. Not now, and not when they turn 18, 30 or 60.",
+   "Smoking itself isn’t banned. Anyone born earlier can still buy. But each year, the group allowed to buy gets a little older.",
+   "Supporters, including Cancer Research UK, say most smokers start young. They want a generation that never begins, and is spared the harm.",
+   "Critics say adults should make their own choices. Nigel Farage, who leads Reform UK, calls the law puritanical and has promised to repeal it.",
+   "Most age limits are a gate you grow through. This one moves along with you. It asks how far a law should go to protect people from a choice."
+  ],
+  "q": "When should a rule protect people from their own choices?",
+  "s": "Cancer Research UK, 28 December 2026; Nacionale, 25 December 2026; Wikipedia on the Tobacco and Vapes Act 2026, for the debate and critics.",
+  "links": [
+   [
+    "Cancer Research UK",
+    "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/"
+   ],
+   [
+    "Nacionale",
+    "https://www.nacionale.com/en/articles/does-smoking-ban-start-1-january-2027-uk-scotland-born-after-2009-who-can-buy-cigarettes"
+   ],
+   [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Bill"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-smokefree.jpg",
+  "f": [
+   [
+    0.37,
+    0.24,
+    1.8
+   ],
+   [
+    0.72,
+    0.28,
+    1.8
+   ],
+   [
+    0.2,
+    0.36,
+    1.7
+   ],
+   [
+    0.88,
+    0.14,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Smokers, Adriaen Brouwer, about 1636. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1437,
+  "deep": "#301f13",
+  "au": "voice/n-0101-smokefree.mp3",
+  "cue": [
+   0,
+   13.57,
+   21.36,
+   30.0,
+   38.98
+  ]
+ },
+ {
+  "id": "n-0101-agoa",
+  "k": "Politics",
+  "when": "2026-12-30",
+  "who": "United States, Rwanda and South Africa, 30 December 2026",
+  "h": "A trade door closes for two countries",
+  "b": [
+   "A US programme called AGOA lets many African countries sell goods to America without paying import tax. It’s a favour, with conditions.",
+   "On 30 December, President Trump signed an order removing Rwanda and South Africa from 1 January. He said they no longer meet the conditions.",
+   "The US review pointed to trade barriers and security concerns. Washington has also accused Rwanda of backing rebels in Congo.",
+   "Rwanda denies supporting the rebels. South Africa rejects US claims about its policies, and says talks on trade are still open.",
+   "Both can still sell to America, but without the discount. A benefit given by one side can be taken back by one side. A treaty is harder to undo."
+  ],
+  "q": "Would you rather have a generous favour or a smaller promise?",
+  "s": "Nile Post, 31 December 2026; The National (South Africa), 31 December 2026.",
+  "links": [
+   [
+    "Nile Post",
+    "https://nilepost.co.ug/news/397588/trump-removes-rwanda-south-africa-from-agoa-trade-deal"
+   ],
+   [
+    "The National",
+    "https://thenational.co.za/news/2026-12-31-trump-pulls-plug-on-south-africa-s-agoa-trade-benefits-putting-thousands-of-jobs-at-risk/"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-agoa.jpg",
+  "f": [
+   [
+    0.6,
+    0.5,
+    1.8
+   ],
+   [
+    0.17,
+    0.65,
+    1.7
+   ],
+   [
+    0.35,
+    0.72,
+    1.7
+   ],
+   [
+    0.88,
+    0.68,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "View of Bordeaux, from the Quai des Chartrons, Eugène Boudin, 1874. Cleveland Museum of Art, open access.",
+  "w": 1825,
+  "h2": 1100,
+  "deep": "#302f2c",
+  "au": "voice/n-0101-agoa.mp3",
+  "cue": [
+   0,
+   11.82,
+   21.1,
+   29.25,
+   37.47
+  ]
+ },
+ {
+  "id": "n-0101-greece",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "who": "Greece, from 1 January 2027",
+  "h": "In Greece, a parent’s yes no longer counts",
+  "b": [
+   "From today, children under 15 in Greece can’t have social media accounts. It’s the first European Union country to enforce a ban like this.",
+   "Age goes by birth year, so in 2027 it covers anyone born in 2013 or later. Old accounts count too, and parents can’t give permission.",
+   "The platforms have to do the checking, not the families. Fines can reach 6% of a company’s worldwide sales.",
+   "The government says it will protect sleep and mental health. Digital rights groups worry adults will have to prove who they are, and lose privacy.",
+   "You can’t check one person’s age without asking everyone. Protecting a few often puts a small cost on all. The debate is whether it’s worth it."
+  ],
+  "q": "What would you be willing to prove about yourself to keep children safer?",
+  "s": "Greek City Times, 29 December 2026; Greek Reporter, 27 December 2026; Euronews, 30 December 2026.",
+  "links": [
+   [
+    "Greek City Times",
+    "https://greekcitytimes.com/2026/12/29/greece-social-media-ban-under-15s-1-january/"
+   ],
+   [
+    "Greek Reporter",
+    "https://greekreporter.com/2026/12/27/greece-social-media-ban/"
+   ],
+   [
+    "Euronews",
+    "https://euronews.com/2026/12/30/social-media-bans-children-european-countries-restrictions-2027"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-greece.jpg",
+  "f": [
+   [
+    0.27,
+    0.28,
+    1.8
+   ],
+   [
+    0.53,
+    0.4,
+    1.8
+   ],
+   [
+    0.8,
+    0.86,
+    1.7
+   ],
+   [
+    0.83,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Drummond Children, Sir Henry Raeburn, about 1808–9. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1794,
+  "deep": "#302419",
+  "au": "voice/n-0101-greece.mp3",
+  "cue": [
+   0,
+   11.67,
+   21.5,
+   28.4,
+   36.59
+  ]
+ },
+ {
+  "id": "n-0101-messages",
+  "k": "Politics",
+  "when": "2026-12-31",
+  "who": "Australia, 31 December 2026",
+  "h": "One country, two New Year messages",
+  "b": [
+   "On New Year’s Eve, Australia’s prime minister and opposition leader each posted a video about the year ahead. Same country, same day.",
+   "Anthony Albanese was upbeat. He said the nation’s greatest asset is its people, and that Australia would rise to challenges and opportunities together.",
+   "Angus Taylor spoke of a difficult year and hard economic times. He said there’s been “too much government” in people’s lives, and promised a plan.",
+   "Those are the usual jobs. A government tends to point to what’s holding up. An opposition tends to point to what needs fixing.",
+   "So with any political speech, ask two things. What did they say? And what would the other side have mentioned that they left out?"
+  ],
+  "q": "If you had one minute to describe this past year, what would you leave out?",
+  "s": "SBS News, 31 December 2026; ABC News, 31 December 2026.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/anthony-albanese-and-angus-taylor-new-year-messages/utp0qmpqf"
+   ],
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-messages.jpg",
+  "f": [
+   [
+    0.43,
+    0.25,
+    1.8
+   ],
+   [
+    0.8,
+    0.3,
+    1.7
+   ],
+   [
+    0.2,
+    0.65,
+    1.7
+   ],
+   [
+    0.25,
+    0.15,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Polyhymnia, Muse of Eloquence, Charles Meynier, 1800. Cleveland Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1826,
+  "deep": "#302119",
+  "au": "voice/n-0101-messages.mp3",
+  "cue": [
+   0,
+   11.13,
+   20.44,
+   29.06,
+   36.66
+  ]
+ },
+ {
   "id": "federation-west",
   "k": "History",
   "who": "Australian Federation, 1 January 1901",
