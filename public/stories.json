@@ -1,5 +1,335 @@
 [
  {
+  "id": "heaven-dog",
+  "k": "Great books",
+  "who": "The Mahabharata, ancient India",
+  "h": "He would not enter heaven without the dog",
+  "art": "Dog Walker, artist unknown, India, early 1830s. Cleveland Museum of Art, open access.",
+  "b": [
+   "Near the end of the Mahabharata, the great Indian epic, King Yudhishthira is on his last journey. Only a dog is still walking beside him.",
+   "The god Indra arrives to carry him up to heaven. There is one condition: leave the dog behind. There is nothing cruel in it, says Indra.",
+   "The king refuses. To abandon someone devoted to you is a terrible wrong, he says, and he will not do it to win his own happiness.",
+   "Then the dog changes shape. It is Dharma, the god of righteousness, who has been testing him. He praises the king’s compassion for all creatures.",
+   "The last test of a great king was not a battle. It was how he treated someone who could give him nothing in return."
+  ],
+  "q": "Who has stayed beside you, and would you give something up for them?",
+  "s": "The Mahabharata, Book 17, section 3, translated by Kisari Mohan Ganguli.",
+  "links": [
+   [
+    "The Mahabharata, Book 17 (Sacred Texts)",
+    "https://sacred-texts.com/hin/m17/m17003.htm"
+   ]
+  ],
+  "f": [
+   [
+    0.55,
+    0.6,
+    1.5
+   ],
+   [
+    0.5,
+    0.2,
+    1.4
+   ],
+   [
+    0.58,
+    0.47,
+    1.8
+   ],
+   [
+    0.22,
+    0.76,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/heaven-dog.jpg",
+  "w": 1150,
+  "h2": 1626,
+  "deep": "#302e25",
+  "au": "voice/heaven-dog.mp3",
+  "cue": [
+   0,
+   11.18,
+   19.24,
+   27.1,
+   35.87
+  ]
+ },
+ {
+  "id": "equiano-book",
+  "k": "Great books",
+  "who": "Olaudah Equiano, Interesting Narrative, 1789",
+  "h": "He held a book to his ear and waited for it to talk",
+  "art": "Vanitas Still Life, Edwaert Collier, 1662. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "As an enslaved boy, Olaudah Equiano often saw his master and his young friend Dick reading. He thought they were talking to the books.",
+   "So when he was alone, he picked up a book, spoke to it, and put his ear against it. He hoped it would answer. It stayed silent, and that worried him.",
+   "Other Black writers of the 1700s told a similar story about a book that would not speak to them. Scholars call it the talking book.",
+   "Equiano kept at it. Friends and shipmates taught him to read and write, and in 1789 he published the story of his own life.",
+   "The book that would not speak to him became a book in which he spoke to everyone."
+  ],
+  "q": "What once seemed closed to you that you can now do with ease?",
+  "s": "Olaudah Equiano, The Interesting Narrative, 1789, chapters 3 and 4; Harvard course project on Equiano’s literary context.",
+  "links": [
+   [
+    "Interesting Narrative, chapter 3",
+    "https://pressbooks.library.torontomu.ca/lifeofolaudahequia/?p=33"
+   ],
+   [
+    "Interesting Narrative, chapter 4",
+    "https://pressbooks.library.torontomu.ca/lifeofolaudahequia/?p=34"
+   ],
+   [
+    "Modeling Equiano, Harvard",
+    "https://hist1993-15.omeka.fas.harvard.edu/exhibits/show/modeling-equiano/historical-context--equiano-an/literary-contexts--tropes-and-"
+   ]
+  ],
+  "f": [
+   [
+    0.8,
+    0.45,
+    1.6
+   ],
+   [
+    0.75,
+    0.55,
+    1.8
+   ],
+   [
+    0.55,
+    0.85,
+    1.7
+   ],
+   [
+    0.55,
+    0.3,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/equiano-book.jpg",
+  "w": 1331,
+  "h2": 1100,
+  "deep": "#302012",
+  "au": "voice/equiano-book.mp3",
+  "cue": [
+   0,
+   11.2,
+   19.46,
+   27.72,
+   36.12
+  ]
+ },
+ {
+  "id": "kafka-gate",
+  "k": "Great books",
+  "who": "Franz Kafka, Before the Law, 1915",
+  "h": "He waited all his life at a gate meant for him",
+  "art": "The Monastery of San Pedro (Our Lady of the Snows), Frederic Edwin Church, 1879. Cleveland Museum of Art, open access.",
+  "b": [
+   "In a tiny story by Franz Kafka, a man from the country comes to the gate of the law. A gatekeeper tells him he can’t go in just now.",
+   "The gate stands open. But the gatekeeper warns that he is powerful, so the man decides to wait. He is given a stool.",
+   "He waits for years. He begs, and gives away everything he owns in bribes. The gatekeeper takes it all, and still says not yet.",
+   "Old and dying, he asks why nobody else ever came. This entrance was only for you, says the gatekeeper. Now I am going to close it.",
+   "Readers have argued about it for a century. One warning is hard to miss: you can spend a life waiting for a permission that never comes."
+  ],
+  "q": "What are you waiting for permission to do?",
+  "s": "Franz Kafka, Before the Law, translated by Ian Johnston; first printed in 1915 and later part of The Trial.",
+  "links": [
+   [
+    "Before the Law, translated by Ian Johnston",
+    "https://web.viu.ca/johnstoi/kafka/beforethelaw.htm"
+   ],
+   [
+    "Wikipedia, publication history",
+    "https://en.wikipedia.org/wiki/Before_the_Law"
+   ]
+  ],
+  "f": [
+   [
+    0.63,
+    0.27,
+    1.8
+   ],
+   [
+    0.3,
+    0.8,
+    1.6
+   ],
+   [
+    0.2,
+    0.4,
+    1.5
+   ],
+   [
+    0.65,
+    0.25,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/kafka-gate.jpg",
+  "w": 1709,
+  "h2": 1100,
+  "deep": "#30241b",
+  "au": "voice/kafka-gate.mp3",
+  "cue": [
+   0,
+   11.5,
+   18.67,
+   26.31,
+   34.29
+  ]
+ },
+ {
+  "id": "unaipon-tales",
+  "k": "Great books",
+  "who": "David Unaipon, Legendary Tales",
+  "h": "His book came out under another man’s name",
+  "art": "Young Gum Trees, David Little, 1908–48. Cleveland Museum of Art, open access.",
+  "b": [
+   "In the 1920s David Unaipon, a Ngarrindjeri man from South Australia, travelled widely, gathering Aboriginal stories for a book.",
+   "His publisher, Angus and Robertson, went quiet. Then it sold his whole manuscript to William Ramsay Smith, a doctor and anthropologist.",
+   "In 1930 the stories came out in London under Smith’s name. He mentioned an unnamed narrator, but never told readers about Unaipon.",
+   "The manuscript survived in Sydney’s Mitchell Library. In 2001 it was published at last by two scholars, with Unaipon’s title and Unaipon’s name.",
+   "By then his face was already on Australia’s fifty-dollar note. It is worth asking who a story came from, and not only whose name is on it."
+  ],
+  "q": "Whose work have you enjoyed without knowing who really did it?",
+  "s": "State Library of New South Wales; Billy Griffiths, Reading Australia.",
+  "links": [
+   [
+    "State Library of New South Wales",
+    "https://www.sl.nsw.gov.au/stories/david-unaipon"
+   ],
+   [
+    "Reading Australia",
+    "https://readingaustralia.com.au/essays/legendary-tales-australian-aborigines/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.2,
+    1.5
+   ],
+   [
+    0.7,
+    0.45,
+    1.7
+   ],
+   [
+    0.35,
+    0.5,
+    1.6
+   ],
+   [
+    0.5,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/unaipon-tales.jpg",
+  "w": 1150,
+  "h2": 1650,
+  "deep": "#302d29",
+  "au": "voice/unaipon-tales.mp3",
+  "cue": [
+   0,
+   11.77,
+   20.22,
+   28.93,
+   38.79
+  ]
+ },
+ {
+  "id": "dickens-endings",
+  "k": "Great books",
+  "who": "Charles Dickens, Great Expectations, 1861",
+  "h": "A friend talked Dickens out of his sad ending",
+  "art": "Schloss Milkel in Moonlight, Carl Gustav Carus, about 1833–35. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "Charles Dickens first ended Great Expectations sadly. Pip meets Estella by chance in a London street. She has married again, and they part.",
+   "Before it was printed, he showed it to a friend, the novelist Edward Bulwer-Lytton, who persuaded him to change it.",
+   "In the new version they meet again at the site of Miss Havisham’s old house, and Pip sees “the shadow of no parting from her”.",
+   "Dickens told his friend John Forster that he had made it as pretty as he could. Forster later printed the first ending, and readers still argue over the two.",
+   "Even a classic was once a draft. An ending can feel certain on the page, and still have been a choice."
+  ],
+  "q": "Would you rather a true sad ending or a hopeful one?",
+  "s": "Stanford University, Discovering Dickens; The Victorian Web.",
+  "links": [
+   [
+    "Discovering Dickens, Stanford",
+    "https://dickens.stanford.edu/dickens/archive/great/great_issue18gloss.html"
+   ],
+   [
+    "The Victorian Web",
+    "https://victorianweb.org/authors/dickens/ge/ending.html"
+   ]
+  ],
+  "f": [
+   [
+    0.7,
+    0.45,
+    1.7
+   ],
+   [
+    0.45,
+    0.25,
+    1.6
+   ],
+   [
+    0.72,
+    0.5,
+    1.8
+   ],
+   [
+    0.3,
+    0.75,
+    1.4
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/dickens-endings.jpg",
+  "w": 1150,
+  "h2": 1471,
+  "deep": "#30221d",
+  "au": "voice/dickens-endings.mp3",
+  "cue": [
+   0,
+   11.52,
+   18.2,
+   25.05,
+   33.82
+  ]
+ },
+ {
   "id": "porcupine-winter",
   "k": "Philosophy",
   "who": "Arthur Schopenhauer, 1851",
