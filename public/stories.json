@@ -1,5 +1,339 @@
 [
  {
+  "id": "porcupine-winter",
+  "k": "Philosophy",
+  "who": "Arthur Schopenhauer, 1851",
+  "h": "Why porcupines make good neighbours",
+  "art": "Maine Coast, Rockwell Kent, 1907. Cleveland Museum of Art, open access.",
+  "b": [
+   "It is a freezing day, says the German philosopher Arthur Schopenhauer. A group of porcupines huddle together to keep warm.",
+   "Then they feel each other’s quills, and spring apart. The cold drives them close again. The quills drive them apart again.",
+   "Back and forth they go, until they find a middle distance: near enough for a little warmth, far enough not to get hurt.",
+   "People are the same, he says. Loneliness pulls us together, and our prickly habits push us away. The distance we settle on is called good manners.",
+   "Politeness can look cold. Schopenhauer saw it as the gap that lets prickly creatures share some warmth."
+  ],
+  "q": "Who do you get along with best when you keep a little distance?",
+  "s": "Arthur Schopenhauer, Parerga and Paralipomena, volume 2, 1851, quoted in Philosophy Now and The Marginalian.",
+  "links": [
+   [
+    "Philosophy Now",
+    "https://philosophynow.org/issues/173/The_Hedgehogs_Dilemma_A_Metaphor_About_the_Challenges_of_Human_Intimacy"
+   ],
+   [
+    "The Marginalian",
+    "https://www.themarginalian.org/2023/08/03/porcupine-dilemma/"
+   ]
+  ],
+  "f": [
+   [
+    0.3,
+    0.35,
+    1.5
+   ],
+   [
+    0.4,
+    0.6,
+    1.8
+   ],
+   [
+    0.6,
+    0.4,
+    1.6
+   ],
+   [
+    0.85,
+    0.45,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/porcupine-winter.jpg",
+  "w": 1436,
+  "h2": 1100,
+  "deep": "#262a30",
+  "au": "voice/porcupine-winter.mp3",
+  "cue": [
+   0,
+   10.26,
+   17.26,
+   24.09,
+   32.65
+  ]
+ },
+ {
+  "id": "gyges-ring",
+  "k": "Philosophy",
+  "who": "Plato, the Republic, ancient Greece",
+  "h": "What would you do if nobody could see you?",
+  "art": "Roman Landscape with a Shepherd and Sheep, Giovanni Benedetto Castiglione, late 1640s. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In Plato’s Republic, Glaucon tells an old story. A storm and an earthquake split the ground open near a shepherd and his flock.",
+   "He climbs down and finds a hollow bronze horse. Inside is a dead body wearing a gold ring. He takes the ring and leaves.",
+   "Later he turns the ring on his finger, and vanishes. He uses it to get into the palace, kill the king and take the throne.",
+   "Now give one ring to a good person and one to a bad person, says Glaucon. He bets that both would soon behave the same way.",
+   "Plato’s Socrates spends the rest of the book arguing back. The test still works: what you do unseen shows what you really value."
+  ],
+  "q": "What do you do well even when nobody will ever know?",
+  "s": "Plato, Republic, Book 2, translated by Benjamin Jowett, Internet Classics Archive, MIT.",
+  "links": [
+   [
+    "Plato, Republic, Book 2 (MIT Classics)",
+    "https://classics.mit.edu/Plato/republic.3.ii.html"
+   ]
+  ],
+  "f": [
+   [
+    0.3,
+    0.3,
+    1.5
+   ],
+   [
+    0.4,
+    0.15,
+    1.7
+   ],
+   [
+    0.9,
+    0.5,
+    1.8
+   ],
+   [
+    0.55,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/gyges-ring.jpg",
+  "w": 1150,
+  "h2": 1267,
+  "deep": "#30281d",
+  "au": "voice/gyges-ring.mp3",
+  "cue": [
+   0,
+   10.37,
+   17.98,
+   25.05,
+   32.5
+  ]
+ },
+ {
+  "id": "arendt-beginning",
+  "k": "Philosophy",
+  "who": "Hannah Arendt, The Human Condition, 1958",
+  "h": "She built her politics on birth, not death",
+  "art": "First Steps, after Millet, Vincent van Gogh, 1890. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "Many philosophers have looked at human life through the fact that we die. Hannah Arendt looked at the other end: we are born.",
+   "She had reason to think about starting again. Born in Germany, she was forced out in 1933, and moved to the United States in 1941.",
+   "In The Human Condition she used the word natality. Each birth brings someone new into the world, and with them something new.",
+   "For Arendt, that is what freedom means: the power to begin something nobody could have predicted. We keep that power all our lives.",
+   "So a fresh start is not only for the first of January. In Arendt’s view, being a beginner is part of being human."
+  ],
+  "q": "What could you begin that nobody would expect of you?",
+  "s": "Stanford Encyclopedia of Philosophy, Hannah Arendt; passages from The Human Condition, 1958, quoted by L. M. Sacasas.",
+  "links": [
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/ENTRIES/arendt/"
+   ],
+   [
+    "The Frailest Thing",
+    "https://thefrailestthing.com/2017/01/02/the-miracle-that-saves-the-world/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.3,
+    1.5
+   ],
+   [
+    0.25,
+    0.65,
+    1.7
+   ],
+   [
+    0.73,
+    0.6,
+    1.8
+   ],
+   [
+    0.45,
+    0.65,
+    1.4
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/arendt-beginning.jpg",
+  "w": 1390,
+  "h2": 1100,
+  "deep": "#283022",
+  "au": "voice/arendt-beginning.mp3",
+  "cue": [
+   0,
+   9.83,
+   18.94,
+   26.14,
+   33.73
+  ]
+ },
+ {
+  "id": "xunzi-wood",
+  "k": "Philosophy",
+  "who": "Xunzi, ancient China, 200s BC",
+  "h": "He thought goodness had to be made, like a chair",
+  "art": "Carpenter Making a Chair, Tomb of Rekhmire, copy by Nina de Garis Davies, original about 1479–1396 BC. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "Are people born good? In ancient China, the thinker Mencius said yes: we all start with the makings of goodness in us.",
+   "Xunzi, another follower of Confucius, disagreed. Human nature is bad, he wrote, and whatever is good in us comes from deliberate effort.",
+   "He compared us to crooked wood. It has to be steamed, bent and pressed before it will be straight.",
+   "That sounds gloomy, but it isn’t. The steam and the press are learning, good teachers and shared rituals, and he urged people never to stop learning.",
+   "If goodness is made and not born, then nobody is stuck with who they are today. Character is something you can work on."
+  ],
+  "q": "Which of your good habits did you have to be bent into?",
+  "s": "Stanford Encyclopedia of Philosophy, Xunzi; Will Buckingham, quoting Eric Hutton’s translation, Princeton, 2014.",
+  "links": [
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/xunzi/"
+   ],
+   [
+    "Will Buckingham on Xunzi",
+    "https://www.willbuckingham.com/xunzi/"
+   ],
+   [
+    "Notre Dame Philosophical Reviews",
+    "https://ndpr.nd.edu/reviews/xunzi-the-complete-text/"
+   ]
+  ],
+  "f": [
+   [
+    0.35,
+    0.22,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1.5
+   ],
+   [
+    0.7,
+    0.6,
+    1.7
+   ],
+   [
+    0.85,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/xunzi-wood.jpg",
+  "w": 1467,
+  "h2": 1100,
+  "deep": "#30251c",
+  "au": "voice/xunzi-wood.mp3",
+  "cue": [
+   0,
+   10.05,
+   18.56,
+   24.17,
+   32.82
+  ]
+ },
+ {
+  "id": "buridan-donkey",
+  "k": "Philosophy",
+  "who": "John Buridan, Paris, 1300s",
+  "h": "The famous donkey that its owner never mentioned",
+  "art": "The Fable of the Miller, His Son, and the Donkey No. 1, Elihu Vedder, about 1867–68. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "A hungry donkey stands exactly halfway between two identical piles of hay. It has no reason to pick one over the other, so it starves.",
+   "The puzzle is called Buridan’s ass, after John Buridan, a star teacher at the University of Paris in the 1300s.",
+   "But the donkey appears nowhere in his surviving writings. It may have been invented later, to make fun of his ideas about free choice.",
+   "The puzzle itself is much older. Aristotle wrote of a man equally hungry and thirsty, stuck halfway between food and drink.",
+   "When two options really are equal, more thinking won’t help. The one mistake is to stand there until you starve."
+  ],
+  "q": "Which choice have you been stuck on that is really a coin toss?",
+  "s": "Stanford Encyclopedia of Philosophy, John Buridan; Aristotle, On the Heavens, translated by J. L. Stocks; ProofWiki.",
+  "links": [
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/archives/sum2026/entries/buridan/"
+   ],
+   [
+    "Aristotle, On the Heavens (Elpenor)",
+    "https://www.ellopos.net/elpenor/greek-texts/ancient-Greece/aristotle/heavens.asp?pg=57"
+   ],
+   [
+    "ProofWiki",
+    "https://www.proofwiki.org/wiki/Buridan%27s_Ass/Historical_Note"
+   ]
+  ],
+  "f": [
+   [
+    0.68,
+    0.7,
+    1.8
+   ],
+   [
+    0.35,
+    0.3,
+    1.7
+   ],
+   [
+    0.45,
+    0.62,
+    1.7
+   ],
+   [
+    0.55,
+    0.4,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/buridan-donkey.jpg",
+  "w": 1687,
+  "h2": 1100,
+  "deep": "#302218",
+  "au": "voice/buridan-donkey.mp3",
+  "cue": [
+   0,
+   11.48,
+   19.09,
+   27.29,
+   35.21
+  ]
+ },
+ {
   "id": "n-1231-publicdomain",
   "k": "Current affairs",
   "when": "2026-12-29",
