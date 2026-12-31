@@ -1,5 +1,348 @@
 [
  {
+  "id": "n-0101-dutchfireworks",
+  "k": "Current affairs",
+  "when": "2026-12-31",
+  "who": "The Netherlands, 31 December 2026",
+  "h": "A loud tradition meets its first lasting ban",
+  "b": [
+   "In the Netherlands, New Year’s Eve has long meant families setting off fireworks in the street. This is the first under a lasting national ban.",
+   "Sparklers and small fountains are still fine. Rockets and bangers are for professionals, or for local groups with a special permit.",
+   "At least 69 of those permits were approved, mostly in the north. More than 280 councils gave none.",
+   "The country’s New Year police chief said something is being taken away from people, and that often brings a backlash.",
+   "Before the night, complaints fell in Utrecht and rose in Haarlem. A law can change in one day. A habit takes longer, and doesn’t change evenly."
+  ],
+  "q": "Which of your traditions would be hardest to give up, and why?",
+  "s": "DutchNews, 31 December 2026; NL Times, 30 December 2026; IamExpat, 11 November 2026.",
+  "links": [
+   [
+    "DutchNews",
+    "https://www.dutchnews.nl/2026/12/police-brace-for-first-new-years-eve-under-fireworks-ban/"
+   ],
+   [
+    "NL Times",
+    "https://nltimes.nl/2026/12/30/70-municipalities-issued-exemptions-fireworks-ban"
+   ],
+   [
+    "IamExpat",
+    "https://www.iamexpat.nl/expat-info/dutch-news/first-new-years-eve-under-dutch-fireworks-ban-what-expect"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-dutchfireworks.jpg",
+  "f": [
+   [
+    0.25,
+    0.55,
+    1.7
+   ],
+   [
+    0.55,
+    0.45,
+    1.8
+   ],
+   [
+    0.35,
+    0.22,
+    1.7
+   ],
+   [
+    0.87,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Lady Holding a Sparkler, artist unknown, India, about 1800. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1580,
+  "deep": "#302925",
+  "au": "voice/n-0101-dutchfireworks.mp3",
+  "cue": [
+   0,
+   11.73,
+   19.67,
+   27.03,
+   33.93
+  ]
+ },
+ {
+  "id": "n-0101-harbourshow",
+  "k": "Current affairs",
+  "when": "2026-12-31",
+  "who": "Sydney, 31 December 2026",
+  "h": "Fifteen months of work for twelve minutes",
+  "b": [
+   "Sydney welcomed 2027 with what was billed as its biggest fireworks show yet. At midnight, it ran for 12 minutes.",
+   "Planning took more than 15 months. The plan used more than nine tonnes of fireworks and over 40,000 effects.",
+   "They were set up on the Harbour Bridge, the Opera House, eight barges and six city rooftops. Around a million people were expected.",
+   "Most of the people who made it happen weren’t on show. When a big event goes smoothly, the work behind it is almost invisible.",
+   "We remember the twelve minutes. But nearly anything that looks effortless has a long, quiet stretch of getting ready behind it."
+  ],
+  "q": "What did you enjoy this year that someone spent months preparing?",
+  "s": "ABC News, 31 December 2026; Al Jazeera with news agencies, 31 December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-harbourshow.jpg",
+  "f": [
+   [
+    0.7,
+    0.25,
+    1.6
+   ],
+   [
+    0.1,
+    0.6,
+    1.8
+   ],
+   [
+    0.3,
+    0.72,
+    1.8
+   ],
+   [
+    0.8,
+    0.65,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Building of Westminster Bridge, Samuel Scott, 1700s. The Metropolitan Museum of Art, open access.",
+  "w": 2005,
+  "h2": 1100,
+  "deep": "#2b3029",
+  "au": "voice/n-0101-harbourshow.mp3",
+  "cue": [
+   0,
+   10.79,
+   17.54,
+   25.3,
+   32.75
+  ]
+ },
+ {
+  "id": "n-0101-culturecapital",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "who": "Latvia and Portugal, from January 2027",
+  "h": "For one year, two smaller cities are capitals",
+  "b": [
+   "Every year, the European Union names a few cities as Capitals of Culture. In 2027 it’s Liepāja in Latvia and Évora in Portugal.",
+   "Neither is its country’s capital. That’s part of the charm: for a year, people look somewhere they might have passed by.",
+   "Liepāja’s opening lasts three days from 22 January, shared with two other towns. More than 500 events are planned over the year.",
+   "Its theme is unrest, written with the “un” in brackets, so you can read it as rest too. One project is set in a former steelworks.",
+   "Culture isn’t only kept in the biggest cities. Sometimes a place doesn’t need to become interesting. It just needs its turn to be looked at."
+  ],
+  "q": "If your town had one year in the spotlight, what would you show people?",
+  "s": "Euronews, 23 December 2026; Liepāja 2027 Foundation, 30 November 2026.",
+  "links": [
+   [
+    "Euronews",
+    "https://www.euronews.com/2026/12/23/january-2027-travel-guide-europes-best-places-to-visit-and-things-to-do"
+   ],
+   [
+    "Liepāja 2027",
+    "https://liepaja2027.lv/en/news/liepaja-symbolically-receives-european-capital-of-culture-baton-from-trencin-and-oulu/"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-culturecapital.jpg",
+  "f": [
+   [
+    0.38,
+    0.72,
+    1.8
+   ],
+   [
+    0.12,
+    0.75,
+    1.8
+   ],
+   [
+    0.58,
+    0.75,
+    1.8
+   ],
+   [
+    0.6,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Village Festival, David Teniers, about 1646–50. Cleveland Museum of Art, open access.",
+  "w": 2098,
+  "h2": 1100,
+  "deep": "#30281a",
+  "au": "voice/n-0101-culturecapital.mp3",
+  "cue": [
+   0,
+   12.54,
+   19.48,
+   28.33,
+   35.93
+  ]
+ },
+ {
+  "id": "n-0101-airfares",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "who": "India, from 1 January 2027",
+  "h": "The price you see should be the price you pay",
+  "b": [
+   "You find a cheap flight. Then come the taxes, the fees and the charges, and by the last page it isn’t so cheap.",
+   "From today, airlines flying to, from or within India must show the full amount up front, with every part of it listed.",
+   "They must also say what it costs to cancel, and when you’d get a refund. The new rules replace ones that date from 1937.",
+   "It isn’t a price cap. Airlines still choose their own fares, though the government can step in when something extraordinary happens.",
+   "A low first number sticks in your mind, even after the extras arrive. An honest total doesn’t make things cheaper. It makes them comparable."
+  ],
+  "q": "When did you last keep going with a purchase only because you’d already started?",
+  "s": "DNA India, 2 November 2026; Indian Eagle, 3 November 2026. Rules in force from 1 January 2027.",
+  "links": [
+   [
+    "DNA India",
+    "https://www.dnaindia.com/india/report-new-aviation-rule-ahead-of-diwali-chhath-airlines-must-show-breakdown-of-ticket-fare-taxes-fees-and-cancellation-charges-3223440"
+   ],
+   [
+    "Indian Eagle",
+    "https://www.indianeagle.com/traveldiary/new-airfare-rules-india-2027-dgca-rules"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-airfares.jpg",
+  "f": [
+   [
+    0.17,
+    0.45,
+    1.8
+   ],
+   [
+    0.45,
+    0.48,
+    1.7
+   ],
+   [
+    0.88,
+    0.38,
+    1.8
+   ],
+   [
+    0.4,
+    0.18,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Merchant Mansur Departs on a Sea Voyage, from a Tuti-nama (detail), India, about 1560. Cleveland Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1158,
+  "deep": "#302521",
+  "au": "voice/n-0101-airfares.mp3",
+  "cue": [
+   0,
+   9.66,
+   16.81,
+   24.92,
+   32.35
+  ]
+ },
+ {
+  "id": "n-0101-sheeptags",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "who": "Queensland, from 1 January 2027",
+  "h": "No sheep leaves home without its own number",
+  "b": [
+   "From today in Queensland, every sheep and goat needs an electronic ear tag before it leaves a property.",
+   "Animals born since 2025 already needed one. Now the older ones do too, even if they’re already wearing an ordinary tag.",
+   "It’s part of a national plan to trace each animal, not just the mob it travelled with. The meat industry council backs tracking every move.",
+   "The farm group AgForce says older animals can already be traced as a mob. It says tagging them again adds cost and work for no gain.",
+   "Tracing always has a price, and it’s paid before anything goes wrong. The question is how much detail you’d want on the day it does."
+  ],
+  "q": "What record do you keep that you hope you’ll never need?",
+  "s": "AgForce via The National Tribune, 31 December 2026; SBS News, 29 December 2026; Department of Agriculture, Fisheries and Forestry, May 2025.",
+  "links": [
+   [
+    "The National Tribune",
+    "https://www.nationaltribune.com.au/sheep-wool-and-goat-producers-let-down-as-lnp-state-government-enacts-labor-s-redundant-and-costly-double-tagging-rule"
+   ],
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "Department of Agriculture",
+    "https://www.agriculture.gov.au/biosecurity-trade/policy/partnerships/nbc/sheep-and-goat-traceability-task-force/implementation-plan"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-sheeptags.jpg",
+  "f": [
+   [
+    0.8,
+    0.62,
+    1.8
+   ],
+   [
+    0.28,
+    0.6,
+    1.8
+   ],
+   [
+    0.18,
+    0.5,
+    1.7
+   ],
+   [
+    0.38,
+    0.28,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Shepherdess with Sheep, Charles-Émile Jacque, about 1876. Cleveland Museum of Art, open access.",
+  "w": 1609,
+  "h2": 1100,
+  "deep": "#2d301b",
+  "au": "voice/n-0101-sheeptags.mp3",
+  "cue": [
+   0,
+   9.06,
+   17.49,
+   25.71,
+   33.69
+  ]
+ },
+ {
   "id": "n-0101-resolutions",
   "k": "Science",
   "when": "2026-12-30",
