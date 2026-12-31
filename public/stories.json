@@ -1,5 +1,325 @@
 [
  {
+  "id": "n-0101-resolutions",
+  "k": "Science",
+  "when": "2026-12-30",
+  "who": "A year-long study in Sweden, reported December 2026",
+  "h": "Resolutions last longer than the jokes say",
+  "b": [
+   "Everyone knows New Year’s resolutions are gone by February. Researchers in Sweden followed hundreds of people for a year to see.",
+   "By their own ratings, 81% were still keeping theirs, fully or partly, at the end of January. By December it was about 59%.",
+   "The team also tested advice, such as setting clear goals or asking a friend for support. None of it clearly beat getting no advice at all.",
+   "There’s a catch. People marked themselves, and some dropped out along the way. Being asked every month may have helped too.",
+   "Starting something new did slightly better than giving something up, 61% to 56%. The joke says everybody quits. Most people here didn’t."
+  ],
+  "q": "What would you like to start, rather than stop?",
+  "s": "Neuroscience News, 28 December 2026; ScienceDaily (Stockholm University), 30 December 2026. Study in PLOS One, December 2026.",
+  "links": [
+   [
+    "Neuroscience News",
+    "https://neurosciencenews.com/new-years-resolutions-persistence-psychology-32517/"
+   ],
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-resolutions.jpg",
+  "f": [
+   [
+    0.35,
+    0.42,
+    1.7
+   ],
+   [
+    0.68,
+    0.38,
+    1.8
+   ],
+   [
+    0.9,
+    0.47,
+    1.7
+   ],
+   [
+    0.42,
+    0.18,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Dance Class, Edgar Degas, 1874. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 1247,
+  "deep": "#302c1f",
+  "au": "voice/n-0101-resolutions.mp3",
+  "cue": [
+   0,
+   10.58,
+   19.39,
+   27.86,
+   34.5
+  ]
+ },
+ {
+  "id": "n-0101-wormdna",
+  "k": "Science",
+  "when": "2026-12-30",
+  "who": "The roundworm Auanema rhodense, December 2026",
+  "h": "The worm that throws away most of its DNA",
+  "b": [
+   "Nearly every cell in your body carries the same full set of DNA. A tiny roundworm does something very different.",
+   "When it’s still a ball of about a dozen cells, it starts cutting its DNA at 28 exact places. About 61% is thrown away.",
+   "Only two cells keep everything. Scientists think they go on to make eggs and sperm, so the next generation starts with the full set.",
+   "Most of what goes is repeated code. Only about 3% of its genes are in the lost pieces. Why it does this, nobody knows yet.",
+   "The worm keeps one complete copy safe and works from a lighter one. Not everything worth passing on is needed for the job today."
+  ],
+  "q": "What do you keep safe but rarely use?",
+  "s": "SciTechDaily (University of Warwick), 30 December 2026; News of Bahrain, 22 December 2026. Study in PNAS, December 2026.",
+  "links": [
+   [
+    "SciTechDaily",
+    "https://scitechdaily.com/this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-dont-know-why/"
+   ],
+   [
+    "News of Bahrain",
+    "https://www.newsofbahrain.com/en/article/microscopic-worm-erases-61-of-its-dna"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/n-0101-wormdna.jpg",
+  "f": [
+   [
+    0.2,
+    0.55,
+    1.7
+   ],
+   [
+    0.25,
+    0.75,
+    1.8
+   ],
+   [
+    0.83,
+    0.65,
+    1.8
+   ],
+   [
+    0.82,
+    0.86,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Harvesters, Pieter Bruegel the Elder, 1565. The Metropolitan Museum of Art, open access.",
+  "w": 1496,
+  "h2": 1100,
+  "deep": "#302215",
+  "au": "voice/n-0101-wormdna.mp3",
+  "cue": [
+   0,
+   9.83,
+   18.54,
+   26.56,
+   34.84
+  ]
+ },
+ {
+  "id": "earth-perihelion",
+  "k": "Science",
+  "who": "Earth’s orbit, early January",
+  "h": "This week, Earth is at its closest to the Sun",
+  "b": [
+   "Earth’s path around the Sun isn’t a perfect circle. Every year, in early January, we pass the closest point. In 2027 it’s on 3 January.",
+   "We’ll be about 147 million kilometres away. That’s around 5 million kilometres closer than in July.",
+   "So is that why it’s summer in Australia? No. In Europe it’s the middle of winter, and Europe is just as close.",
+   "The seasons come from Earth’s tilt. In January the southern half leans towards the Sun, so its light lands more directly and warms us more.",
+   "Closer means hotter is a good guess, and it’s wrong here. When an explanation feels obvious, check whether it works on the other side of the world."
+  ],
+  "q": "What else feels obvious only because of where you’re standing?",
+  "s": "EarthSky, updated 31 December 2026.",
+  "links": [
+   [
+    "EarthSky",
+    "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/earth-perihelion.jpg",
+  "f": [
+   [
+    0.2,
+    0.2,
+    1.7
+   ],
+   [
+    0.28,
+    0.77,
+    1.8
+   ],
+   [
+    0.77,
+    0.76,
+    1.8
+   ],
+   [
+    0.65,
+    0.35,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Haystacks, Morning, Éragny, Camille Pissarro, 1899. The Metropolitan Museum of Art, open access.",
+  "w": 1379,
+  "h2": 1100,
+  "deep": "#2a301e",
+  "au": "voice/earth-perihelion.mp3",
+  "cue": [
+   0,
+   12.78,
+   20.31,
+   27.05,
+   35.46
+  ]
+ },
+ {
+  "id": "cicada-primes",
+  "k": "Science",
+  "who": "Periodical cicadas, eastern North America",
+  "h": "The insects that count to 17",
+  "b": [
+   "Some North American cicadas live underground for years, then all come up at once. They don’t come yearly. It’s every 13 years, or every 17.",
+   "Coming up in huge numbers helps. Birds eat their fill and still leave plenty. A small group could be eaten to nothing.",
+   "But why 13 and 17? Both are prime numbers. They divide only by one and themselves, so they rarely line up with other cycles.",
+   "A 13-year group and a 17-year group come up together only once in 221 years. That leaves little chance to mix and lose their timing.",
+   "It’s a leading idea, tested in computer models, not a settled fact. But it shows how a pattern in pure maths could help something stay alive."
+  ],
+  "q": "Where else might numbers be quietly shaping living things?",
+  "s": "Tanaka and others, Proceedings of the National Academy of Sciences, 2009.",
+  "links": [
+   [
+    "PNAS study (PubMed Central)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690011"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/cicada-primes.jpg",
+  "f": [
+   [
+    0.54,
+    0.65,
+    1.8
+   ],
+   [
+    0.4,
+    0.27,
+    1.7
+   ],
+   [
+    0.55,
+    0.1,
+    1.7
+   ],
+   [
+    0.5,
+    0.9,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Cicada on a Grapevine, Bokurin Guan, late 1300s to early 1400s. The Metropolitan Museum of Art, open access.",
+  "w": 1150,
+  "h2": 2397,
+  "deep": "#30251d",
+  "au": "voice/cicada-primes.mp3",
+  "cue": [
+   0,
+   11.71,
+   19.12,
+   27.27,
+   36.89
+  ]
+ },
+ {
+  "id": "zebra-coats",
+  "k": "Science",
+  "who": "Tim Caro and Martin How, Britain, 2019",
+  "h": "They dressed horses up as zebras",
+  "b": [
+   "Why do zebras have stripes? People have argued about it for more than a century. In 2019, one team tried an answer on a horse farm.",
+   "They filmed biting flies around zebras and horses. From a distance, the flies came just as often to both. Up close, it changed.",
+   "Near a zebra, flies often flew straight past, or bumped into it. They didn’t seem able to slow down and land.",
+   "Then came the clever part. The horses wore coats: black, then white, then striped. Hardly any flies landed on the stripes.",
+   "A zebra differs from a horse in many ways. A coat changes only one. To find a cause, change one thing and keep the rest the same."
+  ],
+  "q": "What could you test by changing just one thing?",
+  "s": "University of California, Davis, 20 February 2019. Study in PLOS ONE, 2019.",
+  "links": [
+   [
+    "UC Davis",
+    "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns"
+   ]
+  ],
+  "added": "2027-01-01",
+  "img": "img/zebra-coats.jpg",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.7
+   ],
+   [
+    0.15,
+    0.55,
+    1.7
+   ],
+   [
+    0.35,
+    0.55,
+    1.7
+   ],
+   [
+    0.72,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Horse Fair, Rosa Bonheur, 1852–55. The Metropolitan Museum of Art, open access.",
+  "w": 2312,
+  "h2": 1100,
+  "deep": "#30271e",
+  "au": "voice/zebra-coats.mp3",
+  "cue": [
+   0,
+   10.69,
+   18.99,
+   25.6,
+   33.05
+  ]
+ },
+ {
   "id": "n-0101-cabinet",
   "k": "Politics",
   "when": "2027-01-01",
