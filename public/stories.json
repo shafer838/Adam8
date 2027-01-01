@@ -1,5 +1,343 @@
 [
  {
+  "id": "gluckel-birds",
+  "k": "Great books",
+  "who": "Glückel of Hameln, Memoirs, begun 1691",
+  "h": "The father bird who wanted an honest answer",
+  "art": "Peafowl and Phoenixes (detail), Tosa Mitsuyoshi, late 1500s. Cleveland Museum of Art, open access.",
+  "b": [
+   "Unable to sleep after her husband died, a Jewish businesswoman named Glückel began to write for her children in 1691. She opens with a fable.",
+   "A father bird must carry three chicks over a stormy sea, one at a time. Halfway, he asks the first: will you look after me when I am old?",
+   "Of course, says the chick. Liar, says the father, and drops it into the sea. The second chick makes the same promise and meets the same end.",
+   "The third says: I can’t promise that. But I will do for my own children what you have done for me. The father carries this one safely to shore.",
+   "It is a harsh little tale with a gentle point. Much of what we owe our parents, we repay to those who come next."
+  ],
+  "q": "What were you given that you can only repay by passing it on?",
+  "s": "Glückel of Hameln, Memoirs, extract at Jewish Heritage Online Magazine; Jewish Women’s Archive.",
+  "links": [
+   [
+    "The bird fable (Jewish Heritage Online)",
+    "https://www.jhom.com/personalities/gluckel/birds.htm"
+   ],
+   [
+    "Glueckel of Hameln, Jewish Women’s Archive",
+    "https://jwa.org/encyclopedia/article/glueckel-of-hameln"
+   ]
+  ],
+  "f": [
+   [
+    0.13,
+    0.6,
+    1.7
+   ],
+   [
+    0.45,
+    0.4,
+    1.7
+   ],
+   [
+    0.3,
+    0.65,
+    1.7
+   ],
+   [
+    0.55,
+    0.55,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/gluckel-birds.jpg",
+  "w": 2415,
+  "h2": 1100,
+  "deep": "#302616",
+  "au": "voice/gluckel-birds.mp3",
+  "cue": [
+   0,
+   12.44,
+   20.65,
+   28.65,
+   36.78
+  ]
+ },
+ {
+  "id": "animals-court",
+  "k": "Great books",
+  "who": "The Brethren of Purity, Iraq, 900s",
+  "h": "The day the animals took humans to court",
+  "art": "Layla and Majnun in the Wilderness with Animals, Sanwalah, about 1590–1600. Cleveland Museum of Art, open access.",
+  "b": [
+   "More than 1,000 years ago, a circle of Muslim thinkers in Basra, Iraq, wrote a story in which animals take humanity to court.",
+   "Shipwrecked people land on an island and put its animals to work. The animals complain to the island’s ruler, the King of the Jinn.",
+   "The humans say they are cleverer and more civilised. But the ox, the camel and the mule tell how they have suffered, and the bee and the parrot speak up too.",
+   "In the end the court sides with the humans. One scholar says this turns on the saints and prophets found among them, and gives no licence for cruelty.",
+   "It is a clever trick for a storyteller: make people sit quietly and hear the case against themselves."
+  ],
+  "q": "If the animals you know could speak in court, what would they say about you?",
+  "s": "Richard McGregor, paper for Harvard Law School; Institute of Ismaili Studies.",
+  "links": [
+   [
+    "Animal Accusers, Richard McGregor (Harvard)",
+    "https://pil.law.harvard.edu/wp-content/uploads/2016/04/Animal-Accusers-and-the-Rhetoric-of-Suffering-McGregor.pdf"
+   ],
+   [
+    "Institute of Ismaili Studies",
+    "https://www.iis.ac.uk/publications-listing/the-case-of-the-animals-versus-man-before-the-king-of-the-jinn/"
+   ]
+  ],
+  "f": [
+   [
+    0.15,
+    0.5,
+    1.7
+   ],
+   [
+    0.55,
+    0.57,
+    1.7
+   ],
+   [
+    0.35,
+    0.78,
+    1.7
+   ],
+   [
+    0.8,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/animals-court.jpg",
+  "w": 1150,
+  "h2": 1686,
+  "deep": "#30281e",
+  "au": "voice/animals-court.mp3",
+  "cue": [
+   0,
+   11.03,
+   18.62,
+   27.16,
+   35.93
+  ]
+ },
+ {
+  "id": "magic-pudding",
+  "k": "Great books",
+  "who": "Norman Lindsay, The Magic Pudding, 1918",
+  "h": "He argued that children prefer food to fairies",
+  "art": "Still Life with Cake, Raphaelle Peale, 1818. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "The artist Norman Lindsay and his friend Bertram Stevens were arguing about children’s books. Stevens said that children loved fairies most.",
+   "Lindsay said no: what children really love is food. The publisher George Robertson is said to have offered Stevens five pounds if he could get Lindsay to write it.",
+   "The First World War was on, and Lindsay was drawing grim war posters. Writing nonsense was a way to take his mind off it.",
+   "The Magic Pudding came out in October 1918. It stars Albert, a bad-tempered pudding who can be eaten again and again and never runs out.",
+   "Lindsay called it a little bundle of piffle. It has never been out of print. Work done lightly can last longest."
+  ],
+  "q": "What have you made just for fun that turned out to matter?",
+  "s": "State Library of New South Wales; Christopher Kelen, Journal of the Association for the Study of Australian Literature, 2007.",
+  "links": [
+   [
+    "State Library of NSW, The Magic Pudding",
+    "https://www.sl.nsw.gov.au/stories/magic-pudding"
+   ],
+   [
+    "Christopher Kelen, JASAL",
+    "https://openjournals.library.sydney.edu.au/JASAL/article/view/10225/10124"
+   ],
+   [
+    "City of Canada Bay Heritage Society",
+    "https://canadabayheritage.asn.au/the-magic-pudding/"
+   ]
+  ],
+  "f": [
+   [
+    0.25,
+    0.55,
+    1.7
+   ],
+   [
+    0.55,
+    0.6,
+    1.8
+   ],
+   [
+    0.75,
+    0.25,
+    1.4
+   ],
+   [
+    0.45,
+    0.65,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/magic-pudding.jpg",
+  "w": 1568,
+  "h2": 1100,
+  "deep": "#302215",
+  "au": "voice/magic-pudding.mp3",
+  "cue": [
+   0,
+   11.54,
+   20.91,
+   28.57,
+   37.4
+  ]
+ },
+ {
+  "id": "whale-epilogue",
+  "k": "Great books",
+  "who": "Herman Melville, Moby-Dick, 1851",
+  "h": "London printed Moby-Dick without its ending",
+  "art": "Shipwreck off Nantucket, William Bradford, about 1860–61. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "Moby-Dick first came out in London in October 1851, as The Whale. One short page was missing, and it mattered a great deal.",
+   "It was the Epilogue, where Ishmael explains how he alone survived the wreck. A scholar says it was left out by accident.",
+   "So the ship went down with no word of how its narrator lived. The Spectator said a writer must not report what miners said if they all perished.",
+   "The American edition, out in November, had the Epilogue. Yet the unkind London reviews helped to shape what American critics wrote.",
+   "Before you judge a story, check that you have been given all of it."
+  ],
+  "q": "When did you last judge something without seeing the whole of it?",
+  "s": "Library of America; Christopher Ohge, School of Advanced Study, University of London; The Spectator, 25 October 1851.",
+  "links": [
+   [
+    "Library of America",
+    "https://blog.loa.org/2010/10/october-18-1851-melvilles-moby-dick-is.html"
+   ],
+   [
+    "Christopher Ohge, University of London",
+    "https://talkinghumanities.blogs.sas.ac.uk/2021/02/12/so-youve-read-moby-dick-which-one/"
+   ],
+   [
+    "The Spectator, 25 October 1851",
+    "https://archive.spectator.co.uk/article/25th-october-1851/18/herman-melvilles-whale"
+   ]
+  ],
+  "f": [
+   [
+    0.4,
+    0.5,
+    1.6
+   ],
+   [
+    0.57,
+    0.82,
+    1.8
+   ],
+   [
+    0.35,
+    0.6,
+    1.8
+   ],
+   [
+    0.8,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/whale-epilogue.jpg",
+  "w": 1772,
+  "h2": 1100,
+  "deep": "#28302a",
+  "au": "voice/whale-epilogue.mp3",
+  "cue": [
+   0,
+   11.54,
+   18.65,
+   26.88,
+   35.04
+  ]
+ },
+ {
+  "id": "ngugi-paper",
+  "k": "Great books",
+  "who": "Ngũgĩ wa Thiong’o, Devil on the Cross, Kenya",
+  "h": "He wrote a novel on prison toilet paper",
+  "art": "The Collector of Prints, Edgar Degas, 1866. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In 1977 a Kenyan writer helped create a play in Gikuyu, his mother tongue, and local villagers performed it. The government stopped the play and arrested him.",
+   "He had made his name writing in English. In prison, he decided to write his next novel in Gikuyu.",
+   "The only paper he had was toilet paper. It was hard and rough, and he said it was meant to punish prisoners. But it was very good to write on.",
+   "The guards spoke Gikuyu too, and would debate the meanings of words with him. He said they became his language teachers.",
+   "The novel was Devil on the Cross, his first in his own language. What was meant to silence him helped him find his voice."
+  ],
+  "q": "Is there something you can only say in the language you grew up with?",
+  "s": "University of California, Irvine, School of Humanities, 2021; NPR, 2020.",
+  "links": [
+   [
+    "UC Irvine, The power of language",
+    "https://www.humanities.uci.edu/news/power-language"
+   ],
+   [
+    "NPR interview",
+    "https://www.npr.org/2020/10/10/922393253/ng-g-wa-thiongo-says-prison-formed-him-as-a-writer"
+   ]
+  ],
+  "f": [
+   [
+    0.42,
+    0.35,
+    1.7
+   ],
+   [
+    0.45,
+    0.55,
+    1.6
+   ],
+   [
+    0.3,
+    0.82,
+    1.8
+   ],
+   [
+    0.8,
+    0.4,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/ngugi-paper.jpg",
+  "w": 1150,
+  "h2": 1508,
+  "deep": "#30251a",
+  "au": "voice/ngugi-paper.mp3",
+  "cue": [
+   0,
+   13.14,
+   19.48,
+   27.99,
+   35.04
+  ]
+ },
+ {
   "id": "apelles-sponge",
   "k": "Philosophy",
   "who": "Sextus Empiricus, ancient sceptic",
