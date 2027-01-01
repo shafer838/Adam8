@@ -1,5 +1,327 @@
 [
  {
+  "id": "apelles-sponge",
+  "k": "Philosophy",
+  "who": "Sextus Empiricus, ancient sceptic",
+  "h": "He gave up, threw a sponge, and got it right",
+  "art": "The Third Duke of Dorset’s Hunter with a Groom and a Dog, George Stubbs, 1768. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "Apelles was painting a horse, the story goes, and he wanted to show the foam around its mouth. Every attempt failed.",
+   "In the end he gave up and threw his sponge at the picture. The mark it left looked exactly like foam.",
+   "The philosopher Sextus Empiricus told this story about his own group, the sceptics. They wanted peace of mind, and hoped to get it by settling every question.",
+   "They couldn’t. The arguments on each side seemed equally strong, so they stopped judging. Then calm arrived by itself, as a shadow follows a body.",
+   "Some things, like peace of mind, may come only after you stop forcing them."
+  ],
+  "q": "What are you trying so hard to settle that you could leave open for now?",
+  "s": "Sextus Empiricus, Outlines of Pyrrhonism, Book 1, translated by Benson Mates, in a City University of New York textbook.",
+  "links": [
+   [
+    "Sextus Empiricus, Outlines of Pyrrhonism (CUNY)",
+    "https://pressbooks.cuny.edu/philosophyashorthistory3/chapter/__unknown__-14/"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.7,
+    1.7
+   ],
+   [
+    0.33,
+    0.68,
+    1.8
+   ],
+   [
+    0.12,
+    0.78,
+    1.8
+   ],
+   [
+    0.6,
+    0.3,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/apelles-sponge.jpg",
+  "w": 1368,
+  "h2": 1100,
+  "deep": "#302a1d",
+  "au": "voice/apelles-sponge.mp3",
+  "cue": [
+   0,
+   9.98,
+   15.96,
+   25.37,
+   34.08
+  ]
+ },
+ {
+  "id": "raft-head",
+  "k": "Philosophy",
+  "who": "The Buddha, Alagaddupama Sutta, ancient India",
+  "h": "Would you carry a raft on your head?",
+  "art": "Radha Crosses a River to Interview a Hindu Sage, Chokha, about 1820. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "The Buddha asks his monks to picture a traveller stuck on a dangerous river bank. The far side is safe, but there is no bridge and no ferry.",
+   "So he ties grass, twigs, branches and leaves into a raft. Paddling with his hands and feet, he gets across.",
+   "The raft has been so useful that he wonders whether to lift it onto his head and take it with him. Should he?",
+   "No, say the monks. He should leave it on dry land, or let it sink, and walk on.",
+   "The Buddha says his own teaching is like that raft. It is there for crossing over, not for holding on to."
+  ],
+  "q": "What once helped you across that you are still carrying?",
+  "s": "Alagaddupama Sutta, Majjhima Nikaya 22, translated by Thanissaro Bhikkhu, Access to Insight.",
+  "links": [
+   [
+    "Alagaddupama Sutta (Access to Insight)",
+    "https://accesstoinsight.org/tipitaka/mn/mn.022.than"
+   ]
+  ],
+  "f": [
+   [
+    0.15,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.65,
+    1.7
+   ],
+   [
+    0.55,
+    0.35,
+    1.7
+   ],
+   [
+    0.82,
+    0.5,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/raft-head.jpg",
+  "w": 1522,
+  "h2": 1100,
+  "deep": "#302925",
+  "au": "voice/raft-head.mp3",
+  "cue": [
+   0,
+   10.77,
+   17.28,
+   23.45,
+   28.36
+  ]
+ },
+ {
+  "id": "pond-coat",
+  "k": "Philosophy",
+  "who": "Peter Singer, born in Melbourne, 1972",
+  "h": "Is a child far away like a child in a pond?",
+  "art": "Pond at Ville-d’Avray, Jean-Baptiste-Camille Corot, late 1860s. Cleveland Museum of Art, open access.",
+  "b": [
+   "You are walking past a shallow pond and see a child drowning. You should wade in, says Peter Singer, even if it means muddy clothes.",
+   "Almost everyone agrees. Then he makes his move. If you can stop something very bad at small cost, he says, you ought to do it.",
+   "He wrote this in November 1971, when millions of refugees from East Bengal needed food, shelter and medical care.",
+   "Distance makes no moral difference, he argued. Nor does the fact that millions of other people could help too.",
+   "Critics reply that aid is less certain than a rescue, and that poverty needs action by everyone together. But his question stays: does distance change what we owe?"
+  ],
+  "q": "What do you owe to a stranger you will never meet?",
+  "s": "Peter Singer, Famine, Affluence, and Morality, 1972, University of Central Arkansas copy; The Ethics Centre, Sydney.",
+  "links": [
+   [
+    "Singer, Famine, Affluence, and Morality",
+    "https://faculty.uca.edu/rnovy/Singer--FamineAffluence&Morality.htm"
+   ],
+   [
+    "The Ethics Centre, Peter Singer",
+    "https://ethics.org.au/big-thinker-peter-singer/"
+   ]
+  ],
+  "f": [
+   [
+    0.72,
+    0.8,
+    1.8
+   ],
+   [
+    0.3,
+    0.8,
+    1.7
+   ],
+   [
+    0.85,
+    0.55,
+    1.6
+   ],
+   [
+    0.3,
+    0.35,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/pond-coat.jpg",
+  "w": 1864,
+  "h2": 1100,
+  "deep": "#2f302b",
+  "au": "voice/pond-coat.mp3",
+  "cue": [
+   0,
+   10.77,
+   18.05,
+   26.12,
+   32.33
+  ]
+ },
+ {
+  "id": "weil-geometry",
+  "k": "Philosophy",
+  "who": "Simone Weil, France, 1942",
+  "h": "The hour you failed at geometry wasn’t wasted",
+  "art": "Art Students, Louis Lang, about 1871. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "You spend an hour on a geometry problem and get nowhere. Simone Weil, a philosopher who had taught in schools, said you had still made progress.",
+   "What grows in that hour, she thought, is your power of attention. It may show up later, in something that has nothing to do with geometry.",
+   "She didn’t mean frowning and holding your breath. That is only muscle. Real attention is more like waiting, with the mind open and ready.",
+   "Weil was writing about prayer, but she saw the same skill in love for others. Loving someone means being able to ask, “What are you going through?”",
+   "So a hard problem can train more than your maths. It can train you to give another person your full attention."
+  ],
+  "q": "Who could use twenty minutes of your full attention?",
+  "s": "Simone Weil, Reflections on the Right Use of School Studies, translated by Emma Craufurd, Eighth Day Institute; Robert Zaretsky in Literary Hub.",
+  "links": [
+   [
+    "Weil, Right Use of School Studies",
+    "https://www.eighthdayinstitute.org/reflections-on-the-right-use-of-school-studies-with-a-view-to-the-love-of-god"
+   ],
+   [
+    "Literary Hub, Weil on attention",
+    "https://lithub.com/simone-weils-radical-conception-of-attention"
+   ]
+  ],
+  "f": [
+   [
+    0.62,
+    0.82,
+    1.7
+   ],
+   [
+    0.4,
+    0.65,
+    1.7
+   ],
+   [
+    0.68,
+    0.62,
+    1.7
+   ],
+   [
+    0.25,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/weil-geometry.jpg",
+  "w": 1150,
+  "h2": 1329,
+  "deep": "#302012",
+  "au": "voice/weil-geometry.mp3",
+  "cue": [
+   0,
+   11.52,
+   19.52,
+   27.52,
+   35.42
+  ]
+ },
+ {
+  "id": "beetle-box",
+  "k": "Philosophy",
+  "who": "Ludwig Wittgenstein, Philosophical Investigations",
+  "h": "Everyone has a beetle in a box. Or do they?",
+  "art": "Still Life with Poppy, Insects, and Reptiles, Otto Marseus van Schrieck, about 1670. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "Imagine everyone owns a small box. Each person says there is a beetle inside, but nobody can ever look into anyone else’s box.",
+   "You know what a beetle is only from looking at your own. Your neighbour’s box could hold something quite different. It could even be empty.",
+   "Yet people chat about beetles all day without trouble. So the word can’t get its meaning from what is hidden in the box, says Ludwig Wittgenstein.",
+   "He was thinking about words like “pain”. We often assume such a word is just a label for a private thing that only its owner can see.",
+   "Scholars still argue over what he meant to prove. One lesson: we learn words for our inner lives out in the open, with other people."
+  ],
+  "q": "How do you know that your sadness feels like anyone else’s?",
+  "s": "Ludwig Wittgenstein, Philosophical Investigations, section 293, Stanford University page; Private Language, Stanford Encyclopedia of Philosophy.",
+  "links": [
+   [
+    "Philosophical Investigations, section 293",
+    "https://web.stanford.edu/~paulsko/Wittgenstein293.html"
+   ],
+   [
+    "Private Language, Stanford Encyclopedia",
+    "https://plato.stanford.edu/ENTRIES/private-language/"
+   ]
+  ],
+  "f": [
+   [
+    0.6,
+    0.13,
+    1.7
+   ],
+   [
+    0.25,
+    0.25,
+    1.8
+   ],
+   [
+    0.7,
+    0.52,
+    1.7
+   ],
+   [
+    0.6,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/beetle-box.jpg",
+  "w": 1150,
+  "h2": 1474,
+  "deep": "#302617",
+  "au": "voice/beetle-box.mp3",
+  "cue": [
+   0,
+   11.41,
+   18.99,
+   27.33,
+   34.91
+  ]
+ },
+ {
   "id": "n-0101-dutchfireworks",
   "k": "Current affairs",
   "when": "2026-12-31",
