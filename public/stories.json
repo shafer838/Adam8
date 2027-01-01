@@ -1,5 +1,352 @@
 [
  {
+  "id": "n-0102-nuclearlists",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "who": "India and Pakistan, 1 January 2027",
+  "h": "Two rivals swap the same list every New Year’s Day",
+  "b": [
+   "India and Pakistan have fought wars and still disagree about plenty. But every New Year’s Day, each hands the other a list of its nuclear sites.",
+   "On 1 January 2027 they did it again, at the same time in New Delhi and Islamabad. India says it was the 36th time in a row.",
+   "It comes from a deal signed in 1988. Each side promised not to attack the other’s nuclear sites. You can’t avoid a place you don’t know about.",
+   "The swap went on even after four days of fighting in May 2025. Relations are still close to frozen, but the lists still change hands.",
+   "Trust isn’t always where peace begins. Sometimes it starts with one small, dull promise that both sides keep, even when they’re angry."
+  ],
+  "q": "What small promise could two people keep, even while they disagree?",
+  "s": "ETV Bharat, 1 January 2027; Dawn, 1 January 2027.",
+  "links": [
+   [
+    "ETV Bharat",
+    "https://www.etvbharat.com/en/bharat/india-and-pakistan-exchange-list-of-nuclear-installations-enn27010103267"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo"
+   ]
+  ],
+  "art": "A Ruler Presents a Document to Visiting Nobles, artist unknown, India, about 1700–1720. Cleveland Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-nuclearlists.jpg",
+  "f": [
+   [
+    0.35,
+    0.45,
+    1.7
+   ],
+   [
+    0.7,
+    0.45,
+    1.7
+   ],
+   [
+    0.45,
+    0.65,
+    1.8
+   ],
+   [
+    0.87,
+    0.62,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1594,
+  "h2": 1100,
+  "deep": "#302a1e",
+  "au": "voice/n-0102-nuclearlists.mp3",
+  "cue": [
+   0,
+   12.35,
+   22.17,
+   31.21,
+   40.18
+  ]
+ },
+ {
+  "id": "n-0102-russianlng",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "who": "European Union, from 1 January 2027",
+  "h": "Europe shuts its ports to Russian gas",
+  "b": [
+   "From 1 January, the European Union bans all Russian gas that arrives by ship, even when it was promised in contracts signed years ago.",
+   "Europe had still been buying plenty. One estimate says it paid about 10.3 billion euros for gas from Russia’s Yamal plant in the first 11 months of 2026.",
+   "The EU wants to stop relying on energy from a country that invaded Ukraine. Russia’s deputy prime minister called the ban “a kind of energy suicide”.",
+   "Hungary and Slovakia voted against the law and are fighting it in court. They get Russian gas by pipeline, which is allowed until late 2027.",
+   "It’s easy to slide into depending on someone, and slow to climb back out. This took years of planning, and the last part still isn’t done."
+  ],
+  "q": "What do you depend on that would be hard to replace quickly?",
+  "s": "LB.ua (from a DW report), 1 January 2027; EU Insider, 1 January 2027.",
+  "links": [
+   [
+    "LB.ua",
+    "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"
+   ],
+   [
+    "EU Insider",
+    "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+   ]
+  ],
+  "art": "Entrance to a Dutch Port, Willem van de Velde II, about 1665. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-russianlng.jpg",
+  "f": [
+   [
+    0.7,
+    0.75,
+    1.8
+   ],
+   [
+    0.22,
+    0.72,
+    1.7
+   ],
+   [
+    0.5,
+    0.3,
+    1.6
+   ],
+   [
+    0.88,
+    0.78,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1298,
+  "h2": 1100,
+  "deep": "#302f2a",
+  "au": "voice/n-0102-russianlng.mp3",
+  "cue": [
+   0,
+   11.77,
+   22.4,
+   31.51,
+   40.9
+  ]
+ },
+ {
+  "id": "n-0102-scriptprice",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "who": "Australia, from 1 January 2027",
+  "h": "The medicine price that plans to stand still",
+  "b": [
+   "In Australia, the government helps pay for many prescription medicines. What you pay is usually capped at $25. With a concession card, it’s $7.70.",
+   "Those caps would normally rise with prices each January. This year they didn’t, and the plan is to hold them until the end of the decade.",
+   "The government says it’s relief for households. Without its changes over recent years, it says, a script could now cost more than $50.",
+   "But a freeze doesn’t make a medicine cheaper to produce. If its cost goes up and your share doesn’t, taxpayers cover the difference.",
+   "A frozen price isn’t quite still, either. As everything else rises, it shrinks a little each year. The cost hasn’t vanished. It has moved."
+  ],
+  "q": "When something feels cheap, do you ever ask who is paying the rest?",
+  "s": "Prime Minister of Australia, 31 December 2026; Australian Pharmacist, 23 December 2026; SBS News, 31 December 2026.",
+  "links": [
+   [
+    "Prime Minister of Australia",
+    "https://www.pm.gov.au/media/cheaper-medicines-permanent-free-tafe-and-small-business-support-1-january"
+   ],
+   [
+    "Australian Pharmacist",
+    "https://www.australianpharmacist.com.au/whats-changing-for-pharmacists-in-january/"
+   ],
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+   ]
+  ],
+  "art": "Dr. Leclenché, Claude Monet, 1864. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-scriptprice.jpg",
+  "f": [
+   [
+    0.5,
+    0.22,
+    1.7
+   ],
+   [
+    0.58,
+    0.28,
+    1.8
+   ],
+   [
+    0.28,
+    0.45,
+    1.7
+   ],
+   [
+    0.45,
+    0.7,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1150,
+  "h2": 1616,
+  "deep": "#301e15",
+  "au": "voice/n-0102-scriptprice.mp3",
+  "cue": [
+   0,
+   13.74,
+   21.85,
+   30.19,
+   37.49
+  ]
+ },
+ {
+  "id": "n-0102-robertsreport",
+  "k": "Politics",
+  "when": "2026-12-31",
+  "who": "John Roberts, United States, 31 December 2026",
+  "h": "The president lost in court, and obeyed",
+  "b": [
+   "In 1952, President Truman took over America’s steel mills over a strike in wartime. The Supreme Court said he couldn’t. He disliked the ruling, but he obeyed it.",
+   "Chief Justice John Roberts retold that story on New Year’s Eve, in his yearly report on the courts. His theme was respect between the branches.",
+   "He said judges must be willing to listen to criticism. But he drew a line between a strong argument, which is useful, and a threat, which is dangerous.",
+   "President Trump has sharply criticised justices after losing cases. Some Democrats want fixed terms and firmer ethics rules. Roberts took on neither directly.",
+   "A court has no army. Its rulings work because the people who lose still follow them. That’s a habit, and habits need looking after."
+  ],
+  "q": "When did you last accept a decision you thought was wrong?",
+  "s": "Bloomberg Law, 31 December 2026; Nacionale (citing Reuters and NBC), 31 December 2026; US Courts, 31 December 2026.",
+  "links": [
+   [
+    "Bloomberg Law",
+    "https://news.bloomberglaw.com/us-law-week/roberts-nods-to-court-criticisms-calls-for-interbranch-respect"
+   ],
+   [
+    "Nacionale",
+    "https://www.nacionale.com/en/articles/what-did-john-roberts-say-2026-year-end-report-mutual-respect-supreme-court"
+   ],
+   [
+    "US Courts",
+    "https://www.uscourts.gov/data-news/judiciary-news/2026/12/31/chief-justice-roberts-issues-2026-year-end-report"
+   ]
+  ],
+  "art": "Pierrot in Criminal Court, Thomas Couture, about 1864–70. Cleveland Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-robertsreport.jpg",
+  "f": [
+   [
+    0.43,
+    0.45,
+    1.7
+   ],
+   [
+    0.15,
+    0.28,
+    1.8
+   ],
+   [
+    0.66,
+    0.36,
+    1.7
+   ],
+   [
+    0.55,
+    0.85,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1348,
+  "h2": 1100,
+  "deep": "#302417",
+  "au": "voice/n-0102-robertsreport.mp3",
+  "cue": [
+   0,
+   12.97,
+   21.72,
+   30.77,
+   41.03
+  ]
+ },
+ {
+  "id": "n-0102-chinaailaw",
+  "k": "Politics",
+  "when": "2026-12-31",
+  "who": "China, 31 December 2026",
+  "h": "China drafts one big law for artificial intelligence",
+  "b": [
+   "On 31 December, China published a draft law covering artificial intelligence as a whole. It has 81 articles, and the public can comment.",
+   "One line says AI must stay under human control at all times. Another says a deal your AI agent makes for you generally counts as your own.",
+   "Companies would have to guard against extreme risks, like AI slipping out of control. In the worst cases, officials could order it shut down or destroyed.",
+   "The draft also promises support for AI businesses. None of it is final. It still has more readings ahead, and there’s no start date yet.",
+   "The hard part isn’t only telling a machine what to do. It’s deciding which person has to answer when the machine gets it wrong."
+  ],
+  "q": "If a helper acts in your name, how much of it is on you?",
+  "s": "Associated Press via ClickOnDetroit, 1 January 2027; MLQ.ai, 1 January 2027; an unofficial English translation of the draft, China Fact Check, December 2026.",
+  "links": [
+   [
+    "Associated Press",
+    "https://www.clickondetroit.com/business/2027/01/01/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/"
+   ],
+   [
+    "MLQ.ai",
+    "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+   ],
+   [
+    "China Fact Check",
+    "https://chinafactcheck.substack.com/p/china-releases-its-draft-ai-law-full"
+   ]
+  ],
+  "art": "Puppeteer with Puppet (detail), Tsukioka Sessai, Japan, Edo period. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-chinaailaw.jpg",
+  "f": [
+   [
+    0.3,
+    0.2,
+    1.7
+   ],
+   [
+    0.82,
+    0.25,
+    1.8
+   ],
+   [
+    0.55,
+    0.35,
+    1.7
+   ],
+   [
+    0.38,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 650,
+  "h2": 1045,
+  "deep": "#302113",
+  "au": "voice/n-0102-chinaailaw.mp3",
+  "cue": [
+   0,
+   13.27,
+   21.95,
+   31.41,
+   40.18
+  ]
+ },
+ {
   "id": "ragusa-thirty",
   "k": "History",
   "who": "Ragusa, now Dubrovnik, 27 July 1377",
