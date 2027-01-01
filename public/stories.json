@@ -1,5 +1,355 @@
 [
  {
+  "id": "ragusa-thirty",
+  "k": "History",
+  "who": "Ragusa, now Dubrovnik, 27 July 1377",
+  "h": "The word “quarantine” has a number hiding in it",
+  "art": "The Outer Harbor of Brest, Henri Joseph van Blarenberghe, 1773 (a French port). The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In July 1377 the port of Ragusa, now Dubrovnik in Croatia, made a new rule. Anyone coming from a place with plague had to wait before entering.",
+   "They had to spend a month apart from everyone else. It applied to Ragusa’s own citizens as well as to visitors.",
+   "The clever part was who it covered: people who might seem perfectly healthy, but could be carrying the disease without knowing it.",
+   "Over the following decades the wait grew from 30 days to 40. The Italian for forty is quaranta, and that gave us the word quarantine.",
+   "Why 40? Perhaps it worked better, or perhaps it echoed the 40-day stories in the Bible. Either way, a town stayed open by learning to wait."
+  ],
+  "q": "When has waiting been the wisest thing you could do?",
+  "s": "Emerging Infectious Diseases, 2013; Gordan Ravančić, University of Zagreb journal Radovi, 2021.",
+  "links": [
+   [
+    "Etymologia: Quarantine",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3559069/"
+   ],
+   [
+    "Gordan Ravančić, Dubrovnik’s Invention of the Quarantine",
+    "https://hrcak.srce.hr/file/398280"
+   ]
+  ],
+  "f": [
+   [
+    0.3,
+    0.75,
+    1.7
+   ],
+   [
+    0.8,
+    0.8,
+    1.8
+   ],
+   [
+    0.72,
+    0.88,
+    1.8
+   ],
+   [
+    0.45,
+    0.93,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/ragusa-thirty.jpg",
+  "w": 1570,
+  "h2": 1100,
+  "deep": "#30261e",
+  "au": "voice/ragusa-thirty.mp3",
+  "cue": [
+   0,
+   13.74,
+   20.44,
+   27.74,
+   36.25
+  ]
+ },
+ {
+  "id": "bryant-leaves",
+  "k": "History",
+  "who": "Mary Bryant, Sydney to Timor, 1791",
+  "h": "She fled Sydney by boat, with leaves for tea",
+  "art": "Boys in a Dory, Winslow Homer, 1873 (an American scene). The Metropolitan Museum of Art, open access.",
+  "b": [
+   "On the night of 28 March 1791, the convicts Mary and William Bryant stole the governor’s boat in Sydney. With them were two small children and seven other convicts.",
+   "They sailed and rowed nearly 5,000 kilometres to Timor. There they said they were shipwreck survivors, until the truth came out.",
+   "They were arrested and sent back towards England. William and both children died on the way. Mary lived, and was locked up in Newgate prison.",
+   "The writer James Boswell took up her cause. She was pardoned in 1793, and he gave her ten pounds a year.",
+   "She had carried leaves for sweet tea from Sydney, and some ended up with Boswell. Two are now in the State Library of New South Wales. Small things can outlast us."
+  ],
+  "q": "What small object would tell the story of your hardest journey?",
+  "s": "State Library of New South Wales; Museums of History New South Wales.",
+  "links": [
+   [
+    "State Library of NSW, 100 objects",
+    "https://www2.sl.nsw.gov.au/events/exhibitions/2010/onehundred/100-objects/Exhibit-018.htm"
+   ],
+   [
+    "State Library of NSW, On the Run guide",
+    "https://www2.sl.nsw.gov.au/archive/events/exhibitions/2006/ontherun/docs/ontherun_guide.pdf"
+   ],
+   [
+    "Museums of History NSW, Mary Bryant",
+    "https://mhnsw.au/stories/first-fleet-ships/mary-bryant-convict/"
+   ],
+   [
+    "Museums of History NSW, Escapee tea",
+    "https://blogs.mhnsw.au/cook/escapee-tea/index.html"
+   ]
+  ],
+  "f": [
+   [
+    0.5,
+    0.6,
+    1.6
+   ],
+   [
+    0.37,
+    0.4,
+    1.7
+   ],
+   [
+    0.15,
+    0.5,
+    1.7
+   ],
+   [
+    0.83,
+    0.45,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/bryant-leaves.jpg",
+  "w": 1557,
+  "h2": 1100,
+  "deep": "#302e29",
+  "au": "voice/bryant-leaves.mp3",
+  "cue": [
+   0,
+   13.8,
+   21.33,
+   29.57,
+   36.76
+  ]
+ },
+ {
+  "id": "sword-buddha",
+  "k": "History",
+  "who": "Toyotomi Hideyoshi, Japan, 1588",
+  "h": "Hand in your sword. It will help build a Buddha.",
+  "art": "The Battle of Yashima, from The Tale of the Heike, Tosa School, 1600s (an earlier war). The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In 1588 Japan’s ruler, Hideyoshi, ordered farmers across the country to hand over their swords, bows, spears and guns.",
+   "The metal would not be wasted, said his order. It would become nails and bolts for a Great Buddha, so giving it up would help people in this life and the next.",
+   "The same order gave another reason. Farmers with weapons made taxes hard to collect, and were more likely to rise up.",
+   "Hideyoshi himself was said to be a foot soldier’s son who had climbed to the top. His laws now made it much harder for others to follow him.",
+   "The Buddha was destroyed in an earthquake in 1596. When an order comes with a beautiful reason, look for the plain one beside it."
+  ],
+  "q": "When were you last given a noble reason for a practical rule?",
+  "s": "Hideyoshi’s edict of 1588, University of Delaware; Kawai Atsushi, Nippon.com; Japan Tourism Agency on Hokoji temple.",
+  "links": [
+   [
+    "The 1588 edict, University of Delaware",
+    "https://www1.udel.edu/History-old/figal/Hist138/Text/er/hideyoshi.pdf"
+   ],
+   [
+    "Nippon.com, Hideyoshi’s Japan",
+    "https://www.nippon.com/en/japan-topics/b06906/"
+   ],
+   [
+    "Japan Tourism Agency, Hokoji",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01720.html"
+   ]
+  ],
+  "f": [
+   [
+    0.42,
+    0.62,
+    1.8
+   ],
+   [
+    0.32,
+    0.28,
+    1.7
+   ],
+   [
+    0.68,
+    0.3,
+    1.7
+   ],
+   [
+    0.85,
+    0.55,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/sword-buddha.jpg",
+  "w": 1896,
+  "h2": 925,
+  "deep": "#302412",
+  "au": "voice/sword-buddha.mp3",
+  "cue": [
+   0,
+   11.26,
+   20.03,
+   27.29,
+   35.65
+  ]
+ },
+ {
+  "id": "coffee-mecca",
+  "k": "History",
+  "who": "Khair Beg, Mecca, 1511",
+  "h": "Mecca once banned coffee, and the coffee won",
+  "art": "Cafe House, Cairo (Casting Bullets), Jean-Léon Gérôme, 1884 or earlier. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In 1511 the man who inspected Mecca’s markets was worried by a new habit. People were meeting to drink coffee.",
+   "He called scholars together to judge it. Opponents said coffee harmed the body and clouded the mind. Yet only two years before, a leading judge had allowed it.",
+   "What seemed to bother him most was the company. People gathered over coffee, he complained, as if they were in a tavern.",
+   "Coffee houses were shut and beans were burned. The sultan in Cairo backed limits too, though accounts differ on how far his ban went.",
+   "It didn’t last. By the end of the century the argument was almost over. A drink that brings people together is hard to ban."
+  ],
+  "q": "Is it the coffee you love, or the people you drink it with?",
+  "s": "Medievalists.net, on research by Reda Asaad Sharif; Popular Science.",
+  "links": [
+   [
+    "Medievalists.net",
+    "https://www.medievalists.net/2025/09/brewing-controversy-how-coffee-sparked-fierce-debate-in-the-16th-century/"
+   ],
+   [
+    "Popular Science",
+    "https://www.popsci.com/health/coffee-ban-history/"
+   ]
+  ],
+  "f": [
+   [
+    0.42,
+    0.5,
+    1.7
+   ],
+   [
+    0.38,
+    0.35,
+    1.8
+   ],
+   [
+    0.78,
+    0.58,
+    1.7
+   ],
+   [
+    0.15,
+    0.65,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/coffee-mecca.jpg",
+  "w": 1321,
+  "h2": 1100,
+  "deep": "#302115",
+  "au": "voice/coffee-mecca.mp3",
+  "cue": [
+   0,
+   10.28,
+   19.76,
+   26.5,
+   34.4
+  ]
+ },
+ {
+  "id": "afonso-letters",
+  "k": "History",
+  "who": "King Afonso of Kongo, 1526",
+  "h": "An African king wrote to stop a trade in people",
+  "art": "The Adoration of the Magi, Gerard David, about 1520. The Metropolitan Museum of Art, open access.",
+  "b": [
+   "In 1526 King Afonso of Kongo, a Christian ruler in central Africa, wrote to the king of Portugal. Portuguese traders were tearing his country apart.",
+   "They were seizing free people, he wrote, even the sons of nobles, and selling them. Whole areas were being emptied.",
+   "Send priests, teachers and doctors, he asked, not merchants. He said he wanted no trade in slaves in his kingdom.",
+   "Later that year he tried a check instead. Buyers had to tell three of his officials, who would make sure that no free person was being sold.",
+   "The trade kept growing, and historians say Afonso took part in it himself. His letters still show that people objected at the time, and said so."
+  ],
+  "q": "Whose objections do we leave out when we say “everyone accepted it back then”?",
+  "s": "Afonso’s letters of 1526, World History Commons and Macmillan; Encyclopedia of World Biography; EBSCO.",
+  "links": [
+   [
+    "World History Commons",
+    "https://worldhistorycommons.org/node/2382"
+   ],
+   [
+    "Macmillan, Afonso’s letters of 1526",
+    "https://digfir-published.macmillanusa.com/rap2016/rap2016_ch2_2.html"
+   ],
+   [
+    "Encyclopedia of World Biography",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/affonso-i"
+   ],
+   [
+    "EBSCO, Afonso I",
+    "https://ebsco.com/research-starters/history/afonso-i-kongo"
+   ]
+  ],
+  "f": [
+   [
+    0.8,
+    0.45,
+    1.8
+   ],
+   [
+    0.68,
+    0.45,
+    1.7
+   ],
+   [
+    0.35,
+    0.6,
+    1.7
+   ],
+   [
+    0.35,
+    0.25,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "added": "2027-01-02",
+  "img": "img/afonso-letters.jpg",
+  "w": 1145,
+  "h2": 1100,
+  "deep": "#302317",
+  "au": "voice/afonso-letters.mp3",
+  "cue": [
+   0,
+   13.52,
+   20.22,
+   27.14,
+   35.25
+  ]
+ },
+ {
   "id": "gluckel-birds",
   "k": "Great books",
   "who": "Glückel of Hameln, Memoirs, begun 1691",
