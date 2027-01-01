@@ -1,5 +1,338 @@
 [
  {
+  "id": "n-0102-vikingsword",
+  "k": "Science",
+  "when": "2026-12-31",
+  "who": "A Viking Age sword from Finland, December 2026",
+  "h": "A fake sword, given away by its spelling",
+  "b": [
+   "A thousand years ago, one of the great names in swords was Ulfberht. It was written into the blade, a bit like a brand.",
+   "One sword, found in a grave in Finland, seems to have the name spelled wrong. So researchers at the University of Helsinki tested its metal.",
+   "They compared it with other Ulfberht swords. Its mix was clearly different, high in nickel and zinc, and low in manganese and cobalt.",
+   "That fits the idea that it was a copy. Where it was made, nobody can say for sure. It could have been Finland.",
+   "People only bother to copy what others already want. In its own way, a fake is proof that the real thing had a good name."
+  ],
+  "q": "What have you chosen mostly because of the name on it?",
+  "s": "Medievalists.net, 27 December 2026; SciTechDaily (University of Helsinki), 31 December 2026. Study in Fennoscandia Archaeologica, December 2026.",
+  "links": [
+   [
+    "Medievalists.net",
+    "https://www.medievalists.net/2026/12/viking-age-sword-found-in-finland-identified-as-a-counterfeit/"
+   ],
+   [
+    "SciTechDaily",
+    "https://scitechdaily.com/a-1000-year-old-viking-sword-may-be-a-medieval-counterfeit/"
+   ]
+  ],
+  "art": "Blacksmiths, Émile Jacque, after 1887. Cleveland Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-vikingsword.jpg",
+  "f": [
+   [
+    0.48,
+    0.68,
+    1.8
+   ],
+   [
+    0.22,
+    0.48,
+    1.8
+   ],
+   [
+    0.45,
+    0.75,
+    1.7
+   ],
+   [
+    0.87,
+    0.66,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1150,
+  "h2": 1500,
+  "deep": "#30291d",
+  "au": "voice/n-0102-vikingsword.mp3",
+  "cue": [
+   0,
+   9.7,
+   18.45,
+   26.31,
+   33.01
+  ]
+ },
+ {
+  "id": "n-0102-arcticplants",
+  "k": "Science",
+  "when": "2026-12-28",
+  "who": "574 Arctic plants, December 2026",
+  "h": "The plants can move, just not fast enough",
+  "b": [
+   "Plants can’t walk, but over generations they do move. Seeds land somewhere new, and a species slowly shifts to where the climate suits it.",
+   "The Arctic has warmed three to four times faster than the world average over 50 years. So scientists in China asked if its plants can keep up.",
+   "They modelled 574 kinds of seed plant. In their projections, not one could spread fast enough to follow the places that suit it.",
+   "How bad it gets depends on how much we emit. Between about 5% and 58% of species could become endangered or vanish there. It’s a model, not a certainty.",
+   "Being able to change isn’t enough by itself. What counts is whether you can do it as fast as the world around you."
+  ],
+  "q": "Where in your life is the change coming faster than you can adjust?",
+  "s": "EurekAlert (Chinese Academy of Sciences), 28 December 2026; Mirage News, 30 December 2026. Study in Current Biology, December 2026.",
+  "links": [
+   [
+    "EurekAlert",
+    "https://www.eurekalert.org/news-releases/1157591"
+   ],
+   [
+    "Mirage News",
+    "https://www.miragenews.com/arctic-plants-may-not-keep-pace-with-rapid-1800773/"
+   ]
+  ],
+  "art": "Haystacks (Effect of Snow and Sun), Claude Monet, 1891 (a French scene). The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-arcticplants.jpg",
+  "f": [
+   [
+    0.37,
+    0.5,
+    1.7
+   ],
+   [
+    0.62,
+    0.55,
+    1.8
+   ],
+   [
+    0.37,
+    0.85,
+    1.7
+   ],
+   [
+    0.8,
+    0.25,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1547,
+  "h2": 1100,
+  "deep": "#302d2d",
+  "au": "voice/n-0102-arcticplants.mp3",
+  "cue": [
+   0,
+   11.22,
+   20.33,
+   29.27,
+   39.92
+  ]
+ },
+ {
+  "id": "n-0102-blindsnake",
+  "k": "Science",
+  "when": "2026-12-31",
+  "who": "Siphonops maria, Brazil, December 2026",
+  "h": "It sat in a museum for years under the wrong name",
+  "b": [
+   "It looks like a worm or a snake, but it’s neither. It’s an amphibian with no legs, a distant cousin of frogs, and it lives hidden in the soil.",
+   "In Brazil, scientists have now described a new species. As far as they know, it lives only in the state of Rio de Janeiro.",
+   "One of them had been collected back in 1902. It was kept in a museum for more than a century, taken for a different animal.",
+   "Its rings and teeth didn’t quite match. Gene tests and skull scans settled it. It’s named after Maria, an enslaved woman who helped replant Rio’s forest.",
+   "A discovery doesn’t always need a new place to look. Sometimes it needs someone to look again at what was put away long ago."
+  ],
+  "q": "What have you already labelled that might deserve a second look?",
+  "s": "ScienceDaily, 31 December 2026; Mongabay, 8 December 2026. Study in the Zoological Journal of the Linnean Society, 2026.",
+  "links": [
+   [
+    "ScienceDaily",
+    "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
+   ],
+   [
+    "Mongabay",
+    "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/"
+   ]
+  ],
+  "art": "A Brazilian Landscape, Frans Post, 1650. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-blindsnake.jpg",
+  "f": [
+   [
+    0.3,
+    0.88,
+    1.8
+   ],
+   [
+    0.85,
+    0.4,
+    1.7
+   ],
+   [
+    0.45,
+    0.65,
+    1.7
+   ],
+   [
+    0.25,
+    0.88,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1680,
+  "h2": 1100,
+  "deep": "#2c3028",
+  "au": "voice/n-0102-blindsnake.mp3",
+  "cue": [
+   0,
+   11.35,
+   19.09,
+   26.65,
+   36.25
+  ]
+ },
+ {
+  "id": "frigatebird-naps",
+  "k": "Science",
+  "who": "Great frigatebirds, Galápagos Islands, 2014",
+  "h": "The bird that naps eleven seconds at a time",
+  "b": [
+   "Frigatebirds hunt over the open ocean and can stay in the air for days. So when do they sleep?",
+   "In the Galápagos, scientists fitted 14 of them with small recorders that measured brain activity. Some of the trips lasted ten days.",
+   "The birds did sleep, mostly at night, while circling on rising warm air. Each nap was about 11 seconds long, and a whole day’s sleep was around 42 minutes.",
+   "Often only half the brain slept, while the other half seemed to watch the way ahead. Back on land, they slept for more than 12 hours a day.",
+   "How they manage on so little is still a mystery. But even something as basic as sleep can bend a long way when it has to."
+  ],
+  "q": "What do you think you can’t do without, and have you ever tested it?",
+  "s": "Niels Rattenborg and colleagues, Nature Communications, August 2016; Max Planck Society, 3 August 2016.",
+  "links": [
+   [
+    "Nature Communications",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976198"
+   ],
+   [
+    "Max Planck Society",
+    "https://www.mpg.de/10673637/frigatebirds-sleep"
+   ]
+  ],
+  "art": "Crow Flying in the Snow, Kawanabe Kyōsai, about 1887. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/frigatebird-naps.jpg",
+  "f": [
+   [
+    0.15,
+    0.55,
+    1.7
+   ],
+   [
+    0.55,
+    0.45,
+    1.7
+   ],
+   [
+    0.68,
+    0.2,
+    1.7
+   ],
+   [
+    0.13,
+    0.55,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1150,
+  "h2": 1529,
+  "deep": "#302925",
+  "au": "voice/frigatebird-naps.mp3",
+  "cue": [
+   0,
+   8.83,
+   17.34,
+   27.46,
+   35.31
+  ]
+ },
+ {
+  "id": "eel-sargasso",
+  "k": "Science",
+  "who": "The European eel, from Aristotle to 2022",
+  "h": "An old mystery: where do eels come from?",
+  "b": [
+   "For more than 2,000 years, people have wondered where eels begin. Aristotle puzzled over it, and so, much later, did Sigmund Freud.",
+   "About a century ago, Johannes Schmidt searched the Atlantic. The smallest young eels were in the Sargasso Sea, so he decided that’s where they start.",
+   "It was a strong clue, but no adult had ever been followed there. So in 2018 and 2019, scientists put satellite tags on 26 eels in the Azores.",
+   "A few were tracked all the way to the Sargasso Sea, a first. Yet when the study came out in 2022, nobody had ever found eggs there.",
+   "Schmidt read the answer in the tiniest clues, long before anyone could follow the journey. A good guess can wait 100 years for its proof."
+  ],
+  "q": "What do you believe from good clues, without ever having seen it?",
+  "s": "Righton and colleagues, Scientific Reports, October 2022; UK Environment Agency, October 2022.",
+  "links": [
+   [
+    "Scientific Reports",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562336"
+   ],
+   [
+    "UK Environment Agency",
+    "https://www.gov.uk/government/news/ancient-mystery-of-european-eel-migration-unravelled-to-help-combat-decline-of-critically-endangered-species"
+   ]
+  ],
+  "art": "Ocean Life, James M. Sommerville, mid-1800s. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/eel-sargasso.jpg",
+  "f": [
+   [
+    0.82,
+    0.07,
+    1.8
+   ],
+   [
+    0.2,
+    0.22,
+    1.7
+   ],
+   [
+    0.55,
+    0.6,
+    1.8
+   ],
+   [
+    0.82,
+    0.1,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1588,
+  "h2": 1100,
+  "deep": "#30291f",
+  "au": "voice/eel-sargasso.mp3",
+  "cue": [
+   0,
+   11.26,
+   20.01,
+   30.13,
+   38.64
+  ]
+ },
+ {
   "id": "n-0102-nuclearlists",
   "k": "Politics",
   "when": "2027-01-01",
