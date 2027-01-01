@@ -1,5 +1,352 @@
 [
  {
+  "id": "n-0102-passports",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "who": "Australia, from 1 January 2027",
+  "h": "The passport price that climbs each January",
+  "b": [
+   "From 1 January, a ten-year Australian passport costs about $439. Before that it was $422. The fee rises every year, in line with inflation.",
+   "It’s often called the most expensive in the world. One news comparison put New Zealand’s at about $168 and America’s at about $234.",
+   "The government says the fee pays for a secure passport that other countries trust. Australians can visit more than 180 places without a visa.",
+   "Critics point to covers that curl and bend from the start. The passport office says normal wear and tear shouldn’t be a problem.",
+   "In 2023, the same passport was $325. A rise that happens by itself is easy to miss, so now and then it helps to check where a price began."
+  ],
+  "q": "Which of your regular costs has been creeping up without you noticing?",
+  "s": "SBS News, 29 December 2026; Karryon, 23 December 2026; Yahoo News Australia, 23 December 2026.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "Karryon",
+    "https://karryon.com.au/industry-news/need-to-know/australian-passport-prices-to-rise/"
+   ],
+   [
+    "Yahoo News Australia",
+    "https://au.news.yahoo.com/major-flaw-with-worlds-most-expensive-passport-as-price-jumps-again-on-january-1-211622676.html"
+   ]
+  ],
+  "art": "Man Weighing Gold, Adriaen Isenbrant, about 1515–20. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-passports.jpg",
+  "f": [
+   [
+    0.45,
+    0.27,
+    1.7
+   ],
+   [
+    0.38,
+    0.95,
+    1.8
+   ],
+   [
+    0.4,
+    0.6,
+    1.7
+   ],
+   [
+    0.25,
+    0.75,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1150,
+  "h2": 1908,
+  "deep": "#301c0f",
+  "au": "voice/n-0102-passports.mp3",
+  "cue": [
+   0,
+   15.59,
+   26.58,
+   35.97,
+   43.16
+  ]
+ },
+ {
+  "id": "n-0102-blitzchess",
+  "k": "Current affairs",
+  "when": "2026-12-30",
+  "who": "World Blitz Championship, Istanbul, 30 December 2026",
+  "h": "He was the 18-year-old once",
+  "b": [
+   "Blitz is chess in a hurry. Each player gets only a few minutes for the whole game, so there’s hardly time to be sure of anything.",
+   "On 30 December in Istanbul, Magnus Carlsen of Norway won the world blitz title for the tenth time. He’s 36.",
+   "In the final he beat Ediz Gurel of Turkey, who is 18. That’s how old Carlsen was when he won his first, 17 years ago.",
+   "It wasn’t smooth. He had already lost his world rapid title at the same event, and his semi-final came down to one last deciding game.",
+   "Afterwards he said this one “did not come easy”. Experience doesn’t keep you out of trouble. It helps you stay calm when you’re in it."
+  ],
+  "q": "What do you handle calmly now that would have rattled you at 18?",
+  "s": "Reuters via SRN News, 30 December 2026; ChessBase, 31 December 2026.",
+  "links": [
+   [
+    "Reuters via SRN News",
+    "https://srnnews.com/chess-norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel/"
+   ],
+   [
+    "ChessBase",
+    "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5"
+   ]
+  ],
+  "art": "Card Game at “le Père Martin” (detail), Adolphe-Félix Cals, 1859. Cleveland Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-blitzchess.jpg",
+  "f": [
+   [
+    0.5,
+    0.52,
+    1.8
+   ],
+   [
+    0.78,
+    0.28,
+    1.7
+   ],
+   [
+    0.22,
+    0.25,
+    1.7
+   ],
+   [
+    0.45,
+    0.55,
+    1.8
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1207,
+  "h2": 1100,
+  "deep": "#301912",
+  "au": "voice/n-0102-blitzchess.mp3",
+  "cue": [
+   0,
+   9.96,
+   18.07,
+   26.07,
+   34.33
+  ]
+ },
+ {
+  "id": "n-0102-viennaconcert",
+  "k": "Current affairs",
+  "when": "2026-12-31",
+  "who": "Vienna, 31 December 2026",
+  "h": "Can a waltz stay out of a war?",
+  "b": [
+   "Vienna’s New Year concert sends waltzes to TV screens around the world. This time, the argument started before the music did.",
+   "The orchestra had chosen Tugan Sokhiev to conduct. He’s Russian, and he quit Moscow’s Bolshoi Theatre in 2022, after Russia invaded Ukraine.",
+   "Ukraine’s ambassador called the choice a mockery of the victims. Public broadcasters in Ukraine and the Baltic states said they wouldn’t show it.",
+   "The orchestra stood by him. Sokhiev said that music heals, that musicians can’t want war, and that artists shouldn’t answer for what others do.",
+   "Some say music should rise above politics. Others say no stage is ever neutral. Underneath is one question: what do we owe people who are suffering?"
+  ],
+  "q": "Can you enjoy a work of art apart from where it comes from?",
+  "s": "SRF (Switzerland), 31 December 2026; ORF (Austria), 29 and 31 December 2026 and 1 January 2027.",
+  "links": [
+   [
+    "SRF",
+    "https://www.srf.ch/kultur/musik/kontroverse-um-dirigenten-misstoene-vor-dem-wiener-neujahrskonzert-das-steckt-dahinter"
+   ],
+   [
+    "ORF Wien",
+    "https://wien.orf.at/stories/3385430/"
+   ],
+   [
+    "ORF",
+    "https://orf.at/stories/3452395/"
+   ]
+  ],
+  "art": "Portrait of a Family Playing Music, Pieter de Hooch, 1663. Cleveland Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-viennaconcert.jpg",
+  "f": [
+   [
+    0.47,
+    0.5,
+    1.8
+   ],
+   [
+    0.35,
+    0.65,
+    1.8
+   ],
+   [
+    0.66,
+    0.58,
+    1.7
+   ],
+   [
+    0.1,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1304,
+  "h2": 1100,
+  "deep": "#301b15",
+  "au": "voice/n-0102-viennaconcert.mp3",
+  "cue": [
+   0,
+   10.43,
+   20.08,
+   28.31,
+   36.64
+  ]
+ },
+ {
+  "id": "n-0102-honours",
+  "k": "Current affairs",
+  "when": "2026-12-30",
+  "who": "United Kingdom, 30 December 2026",
+  "h": "One honours list, from age 20 to age 102",
+  "b": [
+   "The UK has published its New Year honours for 2027. There are 1,171 names on the list.",
+   "The oldest person on it is 102, honoured for her work on Holocaust education. The youngest is 20, for her work in community cycling.",
+   "Famous names get the headlines, like Nick Park, who created Wallace and Gromit. But 1,030 of the awards are at the three lower levels.",
+   "You don’t need to know anyone important to put a name forward. Anyone can nominate someone, and it’s free.",
+   "That means somebody has to notice. Good work can go on quietly for years until one person decides to write it down."
+  ],
+  "q": "Whose quiet work would you write down?",
+  "s": "UK Government, 30 December 2026; UKPulse, 30 December 2026.",
+  "links": [
+   [
+    "UK Government",
+    "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
+   ],
+   [
+    "UKPulse",
+    "https://ukpulse.co.uk/news/new-year-honours-list-2027-recognises-1171-change-makers-across-the-uk"
+   ]
+  ],
+  "art": "Portrait of an Old Woman, Jacob Backer, 1600s. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-honours.jpg",
+  "f": [
+   [
+    0.52,
+    0.37,
+    1.8
+   ],
+   [
+    0.53,
+    0.52,
+    1.7
+   ],
+   [
+    0.52,
+    0.25,
+    1.6
+   ],
+   [
+    0.5,
+    0.87,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1150,
+  "h2": 1345,
+  "deep": "#30221a",
+  "au": "voice/n-0102-honours.mp3",
+  "cue": [
+   0,
+   11.75,
+   21.04,
+   29.96,
+   36.06
+  ]
+ },
+ {
+  "id": "n-0102-batteries",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "who": "Australia, from 1 January 2027",
+  "h": "The discount that was built to shrink",
+  "b": [
+   "Since July 2025, Australia’s government has helped pay for home batteries. They store solar power from the day, so you can use it at night.",
+   "On 1 January the discount fell by about 16%. For a smaller home battery, one guide puts that at around $400 less.",
+   "The drop was planned from early on. The help comes down in steps, because batteries themselves are expected to get cheaper.",
+   "It has been popular. More than 600,000 had gone in by November, one report says. Further cuts to the scheme are due in March and April.",
+   "Help that lasts forever can become something you lean on. Help that fades asks a harder question: can this stand on its own yet?"
+  ],
+  "q": "When has losing some support shown you that you were ready?",
+  "s": "SBS News, 29 December 2026; Energy Matters, 24 November 2026; Island Solar, 28 December 2026.",
+  "links": [
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "Energy Matters",
+    "https://www.energymatters.com.au/renewable-news/battery-rebate-ev-tax-deadlines-2027/"
+   ],
+   [
+    "Island Solar",
+    "https://www.islandsolar.com.au/blog/cheaper-home-batteries-program-changes-january-2027.html"
+   ]
+  ],
+  "art": "Stage Fort across Gloucester Harbor, Fitz Henry Lane, 1862. The Metropolitan Museum of Art, open access.",
+  "added": "2027-01-02",
+  "img": "img/n-0102-batteries.jpg",
+  "f": [
+   [
+    0.75,
+    0.4,
+    1.6
+   ],
+   [
+    0.26,
+    0.7,
+    1.8
+   ],
+   [
+    0.17,
+    0.9,
+    1.8
+   ],
+   [
+    0.65,
+    0.72,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "w": 1840,
+  "h2": 1100,
+  "deep": "#302317",
+  "au": "voice/n-0102-batteries.mp3",
+  "cue": [
+   0,
+   11.56,
+   20.63,
+   27.72,
+   36.61
+  ]
+ },
+ {
   "id": "n-0102-vikingsword",
   "k": "Science",
   "when": "2026-12-31",
