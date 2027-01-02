@@ -1,5 +1,331 @@
 [
  {
+  "id": "epicurus-cheese",
+  "k": "Philosophy",
+  "added": "2027-01-03",
+  "who": "Epicurus, ancient Athens",
+  "h": "The philosopher of pleasure asked for some cheese",
+  "b": [
+   "Epicurus taught in a garden in Athens about 2,300 years ago. He said pleasure was the goal of life, and people still call lovers of fine food epicureans.",
+   "But an ancient biographer says he was content with plain bread and water. He once wrote to ask for a little pot of cheese, so he could have a feast when he liked.",
+   "In a letter he explained that bread and water give the highest pleasure to a hungry person. Once the hunger is gone, plain food pleases as much as a banquet.",
+   "By pleasure he did not mean endless drinking and parties. He meant a body without pain and a mind without trouble.",
+   "If you need very little, a bit of cheese can be a party. Wanting less is one way to have more."
+  ],
+  "q": "What small thing still feels like a feast to you?",
+  "s": "Diogenes Laertius, Lives of the Eminent Philosophers, Book 10, translated by R. D. Hicks (University of Chicago’s LacusCurtius).",
+  "links": [
+   [
+    "Diogenes Laertius on Epicurus",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/10/Epicurus*.html"
+   ]
+  ],
+  "img": "img/epicurus-cheese.jpg",
+  "w": 1170,
+  "h2": 1100,
+  "deep": "#302418",
+  "f": [
+   [
+    0.55,
+    0.5,
+    1.1
+   ],
+   [
+    0.36,
+    0.7,
+    1.7
+   ],
+   [
+    0.68,
+    0.52,
+    1.6
+   ],
+   [
+    0.73,
+    0.8,
+    1.5
+   ],
+   [
+    0.5,
+    0.55,
+    1
+   ]
+  ],
+  "art": "Still Life with Cheese, Antoine Vollon, probably late 1870s. The Metropolitan Museum of Art, open access.",
+  "au": "voice/epicurus-cheese.mp3",
+  "cue": [
+   0,
+   13.4,
+   22.34,
+   31.47,
+   38.21
+  ]
+ },
+ {
+  "id": "stump-rabbit",
+  "k": "Philosophy",
+  "added": "2027-01-03",
+  "who": "Han Fei, ancient China, 200s BC",
+  "h": "He left his plough to wait for a second rabbit",
+  "b": [
+   "A farmer in the Chinese state of Song had a tree stump in his field. One day a running rabbit hit the stump, broke its neck and died.",
+   "It was a free dinner. So the farmer put down his plough and sat watching the stump, hoping for another rabbit.",
+   "No more rabbits came, and the whole state laughed at him. The story was told by Han Fei, a thinker who died in 233 BC.",
+   "His target was rulers who copied the wise kings of old. Those methods suited their own times, he argued, and times had changed.",
+   "What worked once may have been luck, or right only for that day. Before you repeat it, check that the world is still the same."
+  ],
+  "q": "Which stump are you still watching?",
+  "s": "Han Feizi, “The Five Vermin”, in English translation; Stanford Encyclopedia of Philosophy, “Legalism in Chinese Philosophy”.",
+  "links": [
+   [
+    "Han Feizi, The Five Vermin",
+    "https://vishvasa.github.io/notes/economics/state-level/government/legalism/articles/han-feizi-misc/07_THE_FIVE_VERMIN"
+   ],
+   [
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/Chinese-legalism/"
+   ]
+  ],
+  "img": "img/stump-rabbit.jpg",
+  "w": 1325,
+  "h2": 1100,
+  "deep": "#302615",
+  "f": [
+   [
+    0.65,
+    0.38,
+    1.6
+   ],
+   [
+    0.5,
+    0.7,
+    1.5
+   ],
+   [
+    0.8,
+    0.5,
+    1.5
+   ],
+   [
+    0.2,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Rabbits on a Log, Arthur Fitzwilliam Tait, 1897. The Metropolitan Museum of Art, open access.",
+  "au": "voice/stump-rabbit.mp3",
+  "cue": [
+   0,
+   10.81,
+   17.05,
+   25.6,
+   33.5
+  ]
+ },
+ {
+  "id": "gaunilo-island",
+  "k": "Philosophy",
+  "added": "2027-01-03",
+  "who": "Gaunilo and Anselm, 1000s",
+  "h": "A monk used a perfect island to test a proof of God",
+  "b": [
+   "In the 1000s a monk named Anselm offered a famous proof. God is the greatest being we can think of, and a being that truly exists is greater than one only imagined.",
+   "So, Anselm said, God must exist. Another monk, Gaunilo, believed in God too, but he thought the argument was broken.",
+   "Picture a lost island, he wrote, richer and better than any other land. Must it be real, just because the best island ought to exist?",
+   "If someone argued that way, Gaunilo said, he would not know who was the greater fool: the speaker, or himself for agreeing.",
+   "Anselm replied that his proof fits only God, not islands, and thinkers still debate it. You can share a belief and still question the argument for it."
+  ],
+  "q": "Could you point out a bad argument for something you believe?",
+  "s": "Gaunilo, In Behalf of the Fool, and Anselm’s reply (Fordham University sourcebook); Thomas Williams, Encyclopedia of Philosophy.",
+  "links": [
+   [
+    "Gaunilo and Anselm, the texts",
+    "https://sourcebooks.web.fordham.edu/basis/anselm-gaunilo.asp"
+   ],
+   [
+    "Gaunilo, Encyclopedia of Philosophy",
+    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gaunilo-fl-11th-century"
+   ]
+  ],
+  "img": "img/gaunilo-island.jpg",
+  "w": 1767,
+  "h2": 1100,
+  "deep": "#302720",
+  "f": [
+   [
+    0.55,
+    0.25,
+    1.5
+   ],
+   [
+    0.33,
+    0.6,
+    1.6
+   ],
+   [
+    0.58,
+    0.45,
+    1.2
+   ],
+   [
+    0.93,
+    0.68,
+    1.8
+   ],
+   [
+    0.55,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Capri, William Stanley Haseltine, 1869 (an Italian island). Cleveland Museum of Art, open access.",
+  "au": "voice/gaunilo-island.mp3",
+  "cue": [
+   0,
+   13.8,
+   21.42,
+   29.23,
+   36.44
+  ]
+ },
+ {
+  "id": "yacob-cave",
+  "k": "Philosophy",
+  "added": "2027-01-03",
+  "who": "The Hatata of Zera Yacob, Ethiopia",
+  "h": "A great philosopher, or a brilliant invention?",
+  "b": [
+   "A book from Ethiopia tells of Zera Yacob, born, it says, in 1599. In a time of religious conflict he hid in a remote cave and began to think for himself.",
+   "He decided that God had put the light of reason in every human heart. With it, anyone could test what the different faiths claimed to be true.",
+   "The manuscript came to light in 1852, through an Italian monk named Giusto da Urbino. In 1920 a scholar argued that the monk had written it himself.",
+   "Others defended it as truly Ethiopian, one of them by studying its style with statistics. Experts are still sharply divided.",
+   "The puzzle suits the book. It asks you not to trust a claim because of who made it, but to weigh it with your own mind."
+  ],
+  "q": "Would the ideas matter less if the author was invented?",
+  "s": "Oxford Centre for Intellectual History; Jonathan Egid, De Gruyter; Lea Cantor and Jonathan Egid, University of Cambridge repository.",
+  "links": [
+   [
+    "University of Oxford, In Search of Zera Yacob",
+    "https://intellectualhistory.web.ox.ac.uk/node/2477616"
+   ],
+   [
+    "De Gruyter, Jonathan Egid",
+    "https://blog.degruyter.com/the-enduring-influence-of-ethiopian-philosophys-most-enigmatic-texts/"
+   ],
+   [
+    "University of Cambridge repository",
+    "https://www.repository.cam.ac.uk/items/d5c5469f-1334-4aaa-95cd-c786a5b8cf03"
+   ]
+  ],
+  "img": "img/yacob-cave.jpg",
+  "w": 1150,
+  "h2": 1258,
+  "deep": "#301e14",
+  "f": [
+   [
+    0.63,
+    0.2,
+    1.6
+   ],
+   [
+    0.45,
+    0.25,
+    1.5
+   ],
+   [
+    0.25,
+    0.55,
+    1.6
+   ],
+   [
+    0.63,
+    0.45,
+    1.5
+   ],
+   [
+    0.55,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Arganonä Maryam (The Organ of Mary), Baselyos, late 1600s (detail of an unrelated Ethiopian prayer book). The Metropolitan Museum of Art, open access.",
+  "au": "voice/yacob-cave.mp3",
+  "cue": [
+   0,
+   13.82,
+   21.63,
+   32.05,
+   40.37
+  ]
+ },
+ {
+  "id": "experience-machine",
+  "k": "Philosophy",
+  "added": "2027-01-03",
+  "who": "Robert Nozick, American philosopher, 1974",
+  "h": "Would you plug into a machine of perfect dreams?",
+  "b": [
+   "Imagine a machine that can give you any experience you like. You could write a great poem or be deeply loved, and it would all feel completely real.",
+   "Once inside, you would forget it was a machine. Robert Nozick asked in 1974: would you plug in?",
+   "Most people say no. In one study 84 per cent were against it. That suggests we want more than good feelings: we want our lives to be real.",
+   "Then researchers turned it around. Suppose you are in the machine already. Would you leave? In one version, only 13 per cent chose reality.",
+   "So perhaps we love what is real, or perhaps we just prefer what we are used to. It is worth knowing which one is making your choices."
+  ],
+  "q": "If this were the machine, would you want to be told?",
+  "s": "Internet Encyclopedia of Philosophy, “The Experience Machine”, covering studies by Weijers (2014) and De Brigard (2010).",
+  "links": [
+   [
+    "Internet Encyclopedia of Philosophy",
+    "https://iep.utm.edu/experience-machine/"
+   ]
+  ],
+  "img": "img/experience-machine.jpg",
+  "w": 1150,
+  "h2": 1320,
+  "deep": "#301e17",
+  "f": [
+   [
+    0.24,
+    0.43,
+    1.7
+   ],
+   [
+    0.1,
+    0.75,
+    1.6
+   ],
+   [
+    0.5,
+    0.82,
+    1.5
+   ],
+   [
+    0.77,
+    0.3,
+    1.6
+   ],
+   [
+    0.45,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Maid Asleep, Johannes Vermeer, about 1656–57. The Metropolitan Museum of Art, open access.",
+  "au": "voice/experience-machine.mp3",
+  "cue": [
+   0,
+   11.22,
+   17.79,
+   26.73,
+   35.31
+  ]
+ },
+ {
   "id": "n-0102-passports",
   "k": "Current affairs",
   "when": "2027-01-01",
