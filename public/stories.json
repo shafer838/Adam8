@@ -1,5 +1,335 @@
 [
  {
+  "id": "vindolanda-birthday",
+  "k": "History",
+  "added": "2027-01-03",
+  "who": "Vindolanda, Roman Britain, about AD 100",
+  "h": "A birthday invitation that lasted 1,900 years",
+  "b": [
+   "About 1,900 years ago, at the northern edge of the Roman Empire, Claudia Severa invited a friend to her birthday on 11 September.",
+   "The friend was Sulpicia Lepidina, the wife of a commander at the fort of Vindolanda. It would be a better day, the letter says, if she came.",
+   "The ink is on thin slices of wood. They lasted because they lay in wet ground near the commander’s house.",
+   "Most of it is in another person’s writing. Then Severa adds her own few lines, calling Lepidina her sister and her dearest soul.",
+   "Experts say those lines are almost certainly the earliest known Latin in a woman’s own hand. Not a speech or a law: just, please come."
+  ],
+  "q": "Which of your messages would you want found in 1,900 years?",
+  "s": "Roman Inscriptions of Britain, Tab. Vindol. 291; Encyclopaedia Romana, University of Chicago.",
+  "links": [
+   [
+    "Roman Inscriptions of Britain, the letter",
+    "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291"
+   ],
+   [
+    "University of Chicago, Encyclopaedia Romana",
+    "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/Britannia/boudica/vindolanda.html"
+   ]
+  ],
+  "img": "img/vindolanda-birthday.jpg",
+  "w": 1150,
+  "h2": 1413,
+  "deep": "#302317",
+  "f": [
+   [
+    0.48,
+    0.58,
+    1.5
+   ],
+   [
+    0.13,
+    0.62,
+    1.7
+   ],
+   [
+    0.58,
+    0.64,
+    1.8
+   ],
+   [
+    0.63,
+    0.47,
+    1.7
+   ],
+   [
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "art": "The Letter, Pietro Longhi, 1746 (a much later scene). The Metropolitan Museum of Art, open access.",
+  "au": "voice/vindolanda-birthday.mp3",
+  "cue": [
+   0,
+   12.67,
+   20.76,
+   27.27,
+   35.1
+  ]
+ },
+ {
+  "id": "strasbourg-dance",
+  "k": "History",
+  "added": "2027-01-03",
+  "who": "Strasbourg, July 1518",
+  "h": "The city that tried to cure dancing with dancing",
+  "b": [
+   "In July 1518 a woman known as Frau Troffea began to dance in a Strasbourg street, and did not stop for days. Within a week, dozens had joined her.",
+   "The city asked its doctors. They said it was a natural illness caused by overheated blood, and that the dancers should dance it out.",
+   "So the council opened guild halls, put up stages and paid musicians. The crowd of dancers grew. One chronicle says it reached 400.",
+   "Then the council changed its mind. It pulled down the stages, banned most music and dancing, and sent the worst affected to a saint’s shrine.",
+   "Nobody is sure of the cause, though one historian blames fear of a saint’s curse. Even a cure the experts agree on needs watching."
+  ],
+  "q": "When has your fix made a problem bigger?",
+  "s": "Ned Pennant-Rea, The Public Domain Review, 2018; Medievalists.net on John Waller’s research; German History, Oxford University Press.",
+  "links": [
+   [
+    "The Public Domain Review",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+   ],
+   [
+    "Medievalists.net",
+    "https://www.medievalists.net/2012/02/12/in-a-spin-the-mysterious-dancing-epidemic-of-1518/"
+   ],
+   [
+    "German History, review of Waller",
+    "https://academic.oup.com/gh/article-abstract/27/2/286/643079"
+   ]
+  ],
+  "img": "img/strasbourg-dance.jpg",
+  "w": 1249,
+  "h2": 1100,
+  "deep": "#302218",
+  "f": [
+   [
+    0.4,
+    0.8,
+    1.8
+   ],
+   [
+    0.25,
+    0.82,
+    1.7
+   ],
+   [
+    0.6,
+    0.78,
+    1.7
+   ],
+   [
+    0.72,
+    0.4,
+    1.4
+   ],
+   [
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "art": "Peasants Dancing and Feasting, David Teniers the Younger, about 1660 (a village party). The Metropolitan Museum of Art, open access.",
+  "au": "voice/strasbourg-dance.mp3",
+  "cue": [
+   0,
+   12.54,
+   20.27,
+   28.68,
+   37.28
+  ]
+ },
+ {
+  "id": "ahmad-baba",
+  "k": "History",
+  "added": "2027-01-03",
+  "who": "Ahmad Baba of Timbuktu, 1590s",
+  "h": "He lost 1,600 books and said others had more",
+  "b": [
+   "In the 1500s Timbuktu, in today’s Mali, was a city of scholars. One of the best known was Ahmad Baba, an expert in Islamic law.",
+   "In 1591 an army from Morocco took the city. Ahmad Baba and other scholars would not accept the new rulers.",
+   "About two years later he was sent to Morocco with his family. Some 1,600 of his books were taken from him.",
+   "He is reported to have said that his library was one of the smaller ones among the city’s scholars.",
+   "He kept writing in exile, and went home after more than ten years. His books were taken, but what he had learned from them went with him."
+  ],
+  "q": "If you lost your shelves, what would you still carry?",
+  "s": "Tombouctou Manuscripts Project, University of Cape Town; Encyclopedia.com, “Religion and Philosophy: Ahmad Baba”.",
+  "links": [
+   [
+    "University of Cape Town, Timbuktu’s history",
+    "https://tombouctoumanuscripts.uct.ac.za/overview/timbuktus-history"
+   ],
+   [
+    "Encyclopedia.com, Ahmad Baba",
+    "https://encyclopedia.com/history/news-wires-white-papers-and-books/religion-and-philosophy-ahmad-baba"
+   ]
+  ],
+  "img": "img/ahmad-baba.jpg",
+  "w": 1150,
+  "h2": 1638,
+  "deep": "#30281d",
+  "f": [
+   [
+    0.83,
+    0.8,
+    1.6
+   ],
+   [
+    0.5,
+    0.12,
+    1.5
+   ],
+   [
+    0.15,
+    0.78,
+    1.7
+   ],
+   [
+    0.48,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.55,
+    1
+   ]
+  ],
+  "art": "At the Mosque Door, Osman Hamdi Bey, 1879 (a Turkish scene). The Metropolitan Museum of Art, open access.",
+  "au": "voice/ahmad-baba.mp3",
+  "cue": [
+   0,
+   12.86,
+   20.5,
+   27.72,
+   33.14
+  ]
+ },
+ {
+  "id": "ulugh-beg-stars",
+  "k": "History",
+  "added": "2027-01-03",
+  "who": "Ulugh Beg, Samarkand, 1400s",
+  "h": "The prince whose star list outlived his empire",
+  "b": [
+   "Ulugh Beg was a grandson of the conqueror Timur. In the early 1400s he built a great observatory in Samarkand, in today’s Uzbekistan.",
+   "Inside was a giant instrument for measuring the sky. Its curve had a radius of about 40 metres, because a bigger scale gave finer readings.",
+   "He and his team made a new catalogue of about a thousand stars. It has been called the first thorough one since Ptolemy, over 1,200 years earlier.",
+   "In 1447 he took over the empire from his father. Two years later he was dead, killed on the orders of his own son.",
+   "The observatory was later destroyed and buried, and part of it was found in 1908. The throne was his for two years. The stars he measured lasted far longer."
+  ],
+  "q": "Which of your jobs will people remember?",
+  "s": "Benno van Dalen, Biographical Encyclopedia of Astronomers; MacTutor, University of St Andrews.",
+  "links": [
+   [
+    "Biographical Encyclopedia of Astronomers",
+    "https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm"
+   ],
+   [
+    "MacTutor, University of St Andrews",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg/"
+   ]
+  ],
+  "img": "img/ulugh-beg-stars.jpg",
+  "w": 1150,
+  "h2": 1576,
+  "deep": "#30271d",
+  "f": [
+   [
+    0.62,
+    0.48,
+    1.5
+   ],
+   [
+    0.6,
+    0.15,
+    1.5
+   ],
+   [
+    0.25,
+    0.5,
+    1.6
+   ],
+   [
+    0.2,
+    0.78,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Book of the Images of the Fixed Stars, after al-Sufi, late 1400s (an earlier star book, in a later copy). The Metropolitan Museum of Art, open access.",
+  "au": "voice/ulugh-beg-stars.mp3",
+  "cue": [
+   0,
+   12.46,
+   21.29,
+   30.51,
+   38.77
+  ]
+ },
+ {
+  "id": "wave-hill-soil",
+  "k": "History",
+  "added": "2027-01-03",
+  "who": "Wave Hill, Northern Territory, 1966 to 1975",
+  "h": "A prime minister poured soil into his hand",
+  "b": [
+   "On 23 August 1966 about 200 Gurindji stockmen, house workers and their families walked off Wave Hill, a huge cattle station in the Northern Territory.",
+   "Aboriginal workers could be paid up to half less than Europeans in similar jobs, and a ruling to raise wages had been put off for three years.",
+   "In 1967 they camped at Daguragu and asked for some of their land back. Morally, they wrote, the land was theirs. The request was refused.",
+   "They stayed. In August 1975 Prime Minister Gough Whitlam came and poured soil into the hand of their leader, Vincent Lingiari, as a small part was returned.",
+   "A national land rights law for the Territory followed in 1976. Nine years of staying put had helped turn a strike into a change in the law."
+  ],
+  "q": "What would you be willing to wait nine years for?",
+  "s": "National Museum of Australia, Defining Moments: Wave Hill walk-off.",
+  "links": [
+   [
+    "National Museum of Australia",
+    "https://www.nma.gov.au/defining-moments/resources/wave-hill-walk-off"
+   ]
+  ],
+  "img": "img/wave-hill-soil.jpg",
+  "w": 1476,
+  "h2": 1100,
+  "deep": "#302921",
+  "f": [
+   [
+    0.5,
+    0.68,
+    1.5
+   ],
+   [
+    0.2,
+    0.72,
+    1.7
+   ],
+   [
+    0.72,
+    0.8,
+    1.7
+   ],
+   [
+    0.85,
+    0.67,
+    1.7
+   ],
+   [
+    0.5,
+    0.6,
+    1
+   ]
+  ],
+  "art": "Landscape with Cattle, Jacob van Strij, probably about 1800 (a Dutch scene). The Metropolitan Museum of Art, open access.",
+  "au": "voice/wave-hill-soil.mp3",
+  "cue": [
+   0,
+   14.1,
+   22.46,
+   31.51,
+   41.76
+  ]
+ },
+ {
   "id": "beowulf-fire",
   "k": "Great books",
   "added": "2027-01-03",
