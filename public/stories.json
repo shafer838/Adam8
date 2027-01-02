@@ -1,5 +1,351 @@
 [
  {
+  "id": "beowulf-fire",
+  "k": "Great books",
+  "added": "2027-01-03",
+  "who": "Beowulf, an Old English poem",
+  "h": "The only copy of Beowulf was nearly lost in a fire",
+  "b": [
+   "Beowulf, the Old English poem about a hero who fights monsters, comes to us from long ago in just one handwritten copy.",
+   "On 23 October 1731 the London house where it was stored caught fire. Rescuers carried out books and threw others from the windows.",
+   "The poem survived with burnt edges. But the scorched pages were brittle, and over the years they crumbled, taking letters with them.",
+   "Luckily, in 1787 a scholar named Thorkelin had begun work on two copies, one of them in his own hand. They saved about 2,000 letters that later vanished.",
+   "We can read those words today because someone took the trouble to copy them. A great book may hang on one careful person."
+  ],
+  "q": "What do you have only one copy of?",
+  "s": "Encyclopaedia Romana, University of Chicago; Electronic Beowulf, University of Kentucky; University of Notre Dame rare books.",
+  "links": [
+   [
+    "University of Chicago, Encyclopaedia Romana",
+    "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/Britannia/anglo-saxon/beowulf/vitellius.html"
+   ],
+   [
+    "Electronic Beowulf, University of Kentucky",
+    "https://ebeowulf.uky.edu/transcripts_collations.html"
+   ],
+   [
+    "University of Notre Dame",
+    "https://rarebooks.library.nd.edu/exhibits/fructus/old_english/1815beowulf.html"
+   ]
+  ],
+  "img": "img/beowulf-fire.jpg",
+  "w": 1414,
+  "h2": 1100,
+  "deep": "#302921",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.1
+   ],
+   [
+    0.25,
+    0.47,
+    1.7
+   ],
+   [
+    0.72,
+    0.4,
+    1.6
+   ],
+   [
+    0.5,
+    0.65,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Burning of the “Factories” in Canton, Chinese painter, 1800s (a different fire). The Metropolitan Museum of Art, open access.",
+  "au": "voice/beowulf-fire.mp3",
+  "cue": [
+   0,
+   10.9,
+   20.29,
+   28.12,
+   38.96
+  ]
+ },
+ {
+  "id": "shakuntala-ring",
+  "k": "Great books",
+  "added": "2027-01-03",
+  "who": "Kalidasa, Shakuntala, ancient India",
+  "h": "A king forgot his wife until a fish was cut open",
+  "b": [
+   "In Kalidasa’s famous play, a king marries Shakuntala in her forest home. He leaves her a ring with his name on it and goes back to his palace.",
+   "Lost in thoughts of him, she fails to greet a bad-tempered holy man. He curses her: the king will forget her until he sees the ring again.",
+   "On her way to the palace the ring slips off in the water. When she arrives, the king looks at his own wife and does not know her.",
+   "Later a fisherman cuts open a carp and finds the ring. He is arrested as a thief, but when the king sees it, his memory and his grief come flooding back.",
+   "In the end the family is reunited. The play knows how love can depend on small things, and how remembering can hurt as well as heal."
+  ],
+  "q": "Which small object brings a whole person back to you?",
+  "s": "Kalidasa, Sakoontala, or The Lost Ring, translated by Monier Monier-Williams (Project Gutenberg); EBSCO Research Starters.",
+  "links": [
+   [
+    "Project Gutenberg, the play in English",
+    "https://www.gutenberg.org/cache/epub/12169/pg12169.html"
+   ],
+   [
+    "EBSCO Research Starters",
+    "https://www.ebsco.com/research-starters/literature-and-writing/sakuntala-kalidasa"
+   ]
+  ],
+  "img": "img/shakuntala-ring.jpg",
+  "w": 1150,
+  "h2": 1764,
+  "deep": "#302c20",
+  "f": [
+   [
+    0.38,
+    0.5,
+    1.4
+   ],
+   [
+    0.77,
+    0.06,
+    1.6
+   ],
+   [
+    0.45,
+    0.42,
+    1.8
+   ],
+   [
+    0.85,
+    0.94,
+    1.7
+   ],
+   [
+    0.45,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Girl Worshipping the Rising Sun (detail), Chokha, about 1810. Cleveland Museum of Art, open access.",
+  "au": "voice/shakuntala-ring.mp3",
+  "cue": [
+   0,
+   12.16,
+   20.22,
+   27.48,
+   36.38
+  ]
+ },
+ {
+  "id": "golden-ass-roses",
+  "k": "Great books",
+  "added": "2027-01-03",
+  "who": "Apuleius of North Africa, The Golden Ass",
+  "h": "To be human again, the donkey had to eat a rose",
+  "b": [
+   "This is the only Latin novel to survive whole. Lucius wants to become a bird by magic, but the wrong ointment makes him a donkey with a human mind.",
+   "The cure sounds easy: eat some roses. He finds some in a stable, but a servant catches him climbing up to reach them.",
+   "Later, owned by robbers, he sees a whole garden of roses. He dares not eat. If a man suddenly appeared, they might kill him.",
+   "So he works as a beast, and sees what a gentleman might never notice: a mill where the slaves are in rags and scarred by beatings.",
+   "At last a priest of the goddess Isis holds out a garland of roses, and he is a man again. To see how a society really works, look at it from below."
+  ],
+  "q": "What might you notice if nobody knew you were listening?",
+  "s": "Apuleius, The Golden Asse, translated by William Adlington, 1566 (Project Gutenberg); EBSCO Research Starters; Pomona College.",
+  "links": [
+   [
+    "Project Gutenberg, the novel in English",
+    "https://www.gutenberg.org/cache/epub/1666/pg1666.txt"
+   ],
+   [
+    "EBSCO Research Starters",
+    "https://www.ebsco.com/research-starters/literature-and-writing/golden-ass-lucius-apuleius"
+   ],
+   [
+    "Pomona College, Book 11",
+    "https://pages.pomona.edu/~cmc24747/sources/apuleius/ga_11.htm"
+   ]
+  ],
+  "img": "img/golden-ass-roses.jpg",
+  "w": 1150,
+  "h2": 1452,
+  "deep": "#273023",
+  "f": [
+   [
+    0.5,
+    0.45,
+    1.1
+   ],
+   [
+    0.38,
+    0.2,
+    1.7
+   ],
+   [
+    0.72,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.85,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Roses, Vincent van Gogh, 1890. The Metropolitan Museum of Art, open access.",
+  "au": "voice/golden-ass-roses.mp3",
+  "cue": [
+   0,
+   12.18,
+   19.35,
+   26.95,
+   34.76
+  ]
+ },
+ {
+  "id": "hansom-cab",
+  "k": "Great books",
+  "added": "2027-01-03",
+  "who": "Fergus Hume, The Mystery of a Hansom Cab",
+  "h": "He sold a Melbourne bestseller for just £50",
+  "b": [
+   "In 1886 a young law clerk in Melbourne, Fergus Hume, wrote a detective novel. It begins with a man murdered in a horse-drawn cab.",
+   "Publishers turned him away. Hume said they would not even look, because they believed no colonial could write anything worth reading.",
+   "So he had 5,000 copies printed himself. By his account they sold out in three weeks, a year before Sherlock Holmes first appeared in print.",
+   "Then he sold his rights for £50. The book went on to sell hundreds of thousands of copies in London, and he got nothing more from it.",
+   "The experts were wrong about the book, and its author was wrong about its value. It is hard to price a thing before the world has seen it."
+  ],
+  "q": "What have you given away too cheaply?",
+  "s": "State Library of New South Wales; Australian Dictionary of Biography; Inside Story.",
+  "links": [
+   [
+    "State Library of New South Wales",
+    "https://www.sl.nsw.gov.au/stories/catching-cab"
+   ],
+   [
+    "Australian Dictionary of Biography",
+    "https://adb.anu.edu.au/biography/davidson-sir-alfred-charles-5895/hume-fergusson-wright-fergus-3817"
+   ],
+   [
+    "Inside Story",
+    "https://insidestory.org.au/?p=33276"
+   ]
+  ],
+  "img": "img/hansom-cab.jpg",
+  "w": 1609,
+  "h2": 1100,
+  "deep": "#2e302a",
+  "f": [
+   [
+    0.65,
+    0.38,
+    1.5
+   ],
+   [
+    0.2,
+    0.5,
+    1.6
+   ],
+   [
+    0.64,
+    0.62,
+    1.8
+   ],
+   [
+    0.84,
+    0.35,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Hansom Cab #3904, Brewster & Co., 1884 (an American design). The Metropolitan Museum of Art, open access.",
+  "au": "voice/hansom-cab.mp3",
+  "cue": [
+   0,
+   12.12,
+   19.5,
+   28.16,
+   36.14
+  ]
+ },
+ {
+  "id": "sholem-laughter",
+  "k": "Great books",
+  "added": "2027-01-03",
+  "who": "Sholem Aleichem, Yiddish writer, 1916",
+  "h": "His will asked his family to read a funny story",
+  "b": [
+   "Sholem Aleichem wrote in Yiddish about ordinary Jewish life, and created Tevye the milkman. His pen name is a greeting: peace be with you.",
+   "He died in New York in May 1916, and huge crowds followed his funeral. His will asked that he be buried among working people, not the great and noble.",
+   "It also told his family what to do each year on the day he died: read the will aloud, then choose one of his stories, one of the very merry ones.",
+   "He wanted his name “recalled with laughter”, or not at all. In 2003 nearly 200 people gathered in New York to do just that, 87 years on.",
+   "He could not stop people being sad. But he could leave them a good reason to meet, and something to laugh at when they did."
+  ],
+  "q": "Which funny story would you want told about you?",
+  "s": "Sholem Aleichem’s will (sholemaleichem.org); National Library of Israel; The Forward, 2003; Yiddish Book Center.",
+  "links": [
+   [
+    "Sholem Aleichem’s will",
+    "https://sholemaleichem.org/community/ethical-will/index.html"
+   ],
+   [
+    "National Library of Israel",
+    "https://blog.nli.org.il/en/sholem_aleichem/"
+   ],
+   [
+    "The Forward",
+    "https://forward.com/news/8841/sholom-aleichem-the-next-generation/"
+   ]
+  ],
+  "img": "img/sholem-laughter.jpg",
+  "w": 1150,
+  "h2": 1533,
+  "deep": "#30291f",
+  "f": [
+   [
+    0.42,
+    0.36,
+    1.7
+   ],
+   [
+    0.1,
+    0.1,
+    1.6
+   ],
+   [
+    0.64,
+    0.5,
+    1.8
+   ],
+   [
+    0.93,
+    0.58,
+    1.7
+   ],
+   [
+    0.45,
+    0.45,
+    1
+   ]
+  ],
+  "art": "Young Man and Woman in an Inn, Frans Hals, 1623. The Metropolitan Museum of Art, open access.",
+  "au": "voice/sholem-laughter.mp3",
+  "cue": [
+   0,
+   11.82,
+   21.44,
+   29.89,
+   39.96
+  ]
+ },
+ {
   "id": "epicurus-cheese",
   "k": "Philosophy",
   "added": "2027-01-03",
