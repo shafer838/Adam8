@@ -1,5 +1,348 @@
 [
  {
+  "id": "n-0103-oyster",
+  "k": "Current affairs",
+  "when": "2027-01-02",
+  "added": "2027-01-03",
+  "who": "Queensland, January 2027",
+  "h": "A new oyster that was there all along",
+  "b": [
+   "Queensland is trying out a local oyster that farmers hardly know. Genetic tests picked it out as its own species only in 2019.",
+   "It is called the Queensland sunshine oyster. The usual choice, the Sydney rock oyster, is struggling there with warmer water and a parasite known as QX.",
+   "There’s no evidence QX harms people, but it can starve the oyster within 40 days. On a badly hit bank, up to 95% can die.",
+   "About four million baby sunshine oysters have been raised for farm-scale trials. They need around three years to grow, so this won’t be a quick answer.",
+   "Sometimes the thing that suits a place best is already living there. First, someone has to notice that it’s different."
+  ],
+  "q": "What useful thing near you might be hiding under the wrong name?",
+  "s": "ABC News, 2 January 2027; Business Queensland, page updated 4 August 2025 (on the QX parasite).",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2027-01-02/qld-sunshine-oyster-launched-for-queensland/107551262"
+   ],
+   [
+    "Business Queensland",
+    "https://business.qld.gov.au/industries/farms-fishing-forestry/fisheries/aquaculture/species/rock-oyster"
+   ]
+  ],
+  "img": "img/n-0103-oyster.jpg",
+  "w": 1415,
+  "h2": 1100,
+  "deep": "#30271b",
+  "f": [
+   [
+    0.62,
+    0.78,
+    1.6
+   ],
+   [
+    0.55,
+    0.55,
+    1.4
+   ],
+   [
+    0.68,
+    0.82,
+    1.8
+   ],
+   [
+    0.25,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Still-Life with Crayfish, Oysters, and Fruit, Cornelis de Heem, late 1600s or early 1700s. Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-oyster.mp3",
+  "cue": [
+   0,
+   11.22,
+   20.63,
+   29.89,
+   38.81
+  ]
+ },
+ {
+  "id": "n-0103-crossings",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "France, 1 January 2027",
+  "h": "France clears the last five metres",
+  "b": [
+   "In France, drivers can no longer park in the five metres just before a pedestrian crossing. The rule took effect on 1 January.",
+   "The reason is simple. A tall parked car can hide someone who is about to step out, and hide the traffic from them.",
+   "The law was passed in 2019. Towns were given until the end of 2026 to remove the parking spaces that break it.",
+   "Not every town may have finished. In some streets, drivers might find a space still painted on the road where parking is now banned.",
+   "No new lights or cameras. Just an empty gap, so two people can see each other in time. Safety is sometimes what you take away."
+  ],
+  "q": "What could you remove to make something safer?",
+  "s": "Caradisiac, 30 December 2026; France Mag, January 2027.",
+  "links": [
+   [
+    "Caradisiac",
+    "https://www.caradisiac.com/des-le-1er-janvier-2027-vous-n-aurez-plus-le-droit-de-vous-garer-trop-pres-des-passages-pietons-meme-sans-les-franchir-225756.htm"
+   ],
+   [
+    "France Mag",
+    "https://www.francemag.fr/article/4602/gaz-timbres-sante-stationnement-change-1er-janvier-2027"
+   ]
+  ],
+  "img": "img/n-0103-crossings.jpg",
+  "w": 1150,
+  "h2": 1378,
+  "deep": "#301d15",
+  "f": [
+   [
+    0.5,
+    0.35,
+    1.2
+   ],
+   [
+    0.25,
+    0.25,
+    1.7
+   ],
+   [
+    0.5,
+    0.25,
+    1.7
+   ],
+   [
+    0.3,
+    0.85,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Young Husband: First Marketing, Lilly Martin Spencer, 1854 (an American scene). The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-0103-crossings.mp3",
+  "cue": [
+   0,
+   11.11,
+   17.56,
+   25.45,
+   32.82
+  ]
+ },
+ {
+  "id": "n-0103-varnish",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "Reserve Bank of India, 1 January 2027",
+  "h": "India gives its banknotes a coat of varnish",
+  "b": [
+   "A banknote has a hard life. It gets folded, dropped, sweated on and passed along. India wants one of its notes to last longer.",
+   "On 1 January, its central bank said new 100-rupee notes will get a clear varnish on top. The design stays the same, but they will look a little glossy.",
+   "The 10 and 20-rupee notes will change too, with slightly thicker paper, a clearer watermark and security fibres that glow in three colours.",
+   "Nobody has to swap anything. All the older notes still count as money, and can be used next to the new ones.",
+   "A note that lasts longer doesn’t have to be replaced so soon. Looking after a thing can beat making another one."
+  ],
+  "q": "What do you own that would last years longer with a little care?",
+  "s": "Reserve Bank of India, 1 January 2027; DD India, 2 January 2027; Dainik Jagran English, 1 January 2027.",
+  "links": [
+   [
+    "Reserve Bank of India",
+    "https://www.rbi.org.in/press-releases/rbi-issue-rs-100-denomination-banknote-over-print-varnish-645743"
+   ],
+   [
+    "DD India",
+    "https://ddindia.co.in/2027/01/rbi-to-issue-enhanced-security-rs-10-and-rs-20-notes-introduce-varnished-rs-100-banknotes-launches-four-digital-initiatives/"
+   ],
+   [
+    "Dainik Jagran English",
+    "https://english.dainikjagranmpcg.com/business/new-%E2%82%B910-%E2%82%B920-and-%E2%82%B9100-notes-rbi-announces-changes/article-55898"
+   ]
+  ],
+  "img": "img/n-0103-varnish.jpg",
+  "w": 1150,
+  "h2": 1462,
+  "deep": "#302114",
+  "f": [
+   [
+    0.5,
+    0.45,
+    1.2
+   ],
+   [
+    0.3,
+    0.35,
+    1.8
+   ],
+   [
+    0.45,
+    0.28,
+    1.7
+   ],
+   [
+    0.1,
+    0.65,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "A Painter, Ernest Meissonier, 1855. Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-varnish.mp3",
+  "cue": [
+   0,
+   11.2,
+   21.16,
+   29.61,
+   36.14
+  ]
+ },
+ {
+  "id": "n-0103-roseparade",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "Pasadena, California, January 2027",
+  "h": "After 138 years, the parade gave way to rain",
+  "b": [
+   "The Rose Parade in California is a New Year’s Day habit. This year, for the first time in its 138-year history, bad weather made it move.",
+   "A powerful storm was heading for southern California. Organisers announced the day before that going ahead was “not a safe or viable option”.",
+   "They didn’t call it off. They moved it by one day, to Saturday 2 January.",
+   "The parade had been cancelled before, in wartime and in the pandemic. But it had never been shifted to another day because of weather.",
+   "A tradition can feel like it lives in its date. This one could give up the date and keep the parade."
+  ],
+  "q": "Which of your traditions could move without breaking?",
+  "s": "The Weather Channel, 1 January 2027; TODAY, via NBC New York, 2 January 2027.",
+  "links": [
+   [
+    "The Weather Channel",
+    "https://weather.com/2027/01/01/news/weather/rose-parade-postponed-moved-to-saturday"
+   ],
+   [
+    "TODAY, via NBC New York",
+    "https://www.nbcnewyork.com/news/national-international/how-to-watch-the-2027-rose-parade/6590702/"
+   ]
+  ],
+  "img": "img/n-0103-roseparade.jpg",
+  "w": 1150,
+  "h2": 1575,
+  "deep": "#302920",
+  "f": [
+   [
+    0.5,
+    0.45,
+    1.2
+   ],
+   [
+    0.68,
+    0.25,
+    1.7
+   ],
+   [
+    0.35,
+    0.45,
+    1.8
+   ],
+   [
+    0.78,
+    0.75,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Royal Lovers Watching Rain Clouds, from a Barahmasa, artist unknown, India, about 1790. Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-roseparade.mp3",
+  "cue": [
+   0,
+   14.1,
+   22.76,
+   27.82,
+   35.38
+  ]
+ },
+ {
+  "id": "n-0103-solarswap",
+  "k": "Current affairs",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "The Netherlands, 1 January 2027",
+  "h": "The Dutch end a one-for-one solar swap",
+  "b": [
+   "Until New Year, Dutch homes with solar panels had a neat deal. Power they sent out on a sunny day cancelled out power they used later.",
+   "It was as if the grid were a free battery. On 1 January, that swap stopped, all in one step.",
+   "Homes still get paid for the power they send out. Until 2030 it must be at least half the basic price, before tax. But suppliers can charge a fee for taking it.",
+   "So power used at home is now worth more than power sent away. Running the washing machine at midday starts to make sense.",
+   "Electricity isn’t worth the same at every hour. When many roofs make it at once, the clever part is using it at the right time."
+  ],
+  "q": "What could you do at a different hour, for a better result?",
+  "s": "Dutch government, 28 December 2026; Radar, AVROTROS, 1 January 2027; Zerofy, November 2026.",
+  "links": [
+   [
+    "Dutch government (in Dutch)",
+    "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling"
+   ],
+   [
+    "Radar, AVROTROS (in Dutch)",
+    "https://radar.avrotros.nl/artikel/salderingsregeling-stopt-en-eigen-risico-omhoog-dit-merk-je-vanaf-1-januari-2027-in-je-portemonnee-63280"
+   ],
+   [
+    "Zerofy",
+    "https://www.zerofy.net/regulation/netherlands.html"
+   ]
+  ],
+  "img": "img/n-0103-solarswap.jpg",
+  "w": 1721,
+  "h2": 1100,
+  "deep": "#302c26",
+  "f": [
+   [
+    0.4,
+    0.4,
+    1.15
+   ],
+   [
+    0.2,
+    0.35,
+    1.6
+   ],
+   [
+    0.55,
+    0.68,
+    1.8
+   ],
+   [
+    0.7,
+    0.3,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Travelers in Hilly Countryside, Aelbert Cuyp, about 1650. Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-solarswap.mp3",
+  "cue": [
+   0,
+   10.62,
+   16.81,
+   27.69,
+   34.76
+  ]
+ },
+ {
   "id": "n-0103-falselife",
   "k": "Science",
   "when": "2027-01-01",
