@@ -1,5 +1,352 @@
 [
  {
+  "id": "n-0103-cartariff",
+  "k": "Politics",
+  "when": "2026-12-31",
+  "added": "2027-01-03",
+  "who": "US and Canada, 31 December 2026",
+  "h": "How do you tax a car built in two countries?",
+  "b": [
+   "On New Year’s Eve, US President Donald Trump raised the tariff on Canadian cars and car parts from 25% to 35%. It starts within a week of a formal notice.",
+   "But many Canadian cars are full of American parts. So for cars that qualify under the North American trade deal, only the non-American share is taxed.",
+   "The White House says the rise answers Canada’s own tariffs on American cars, and that Canada turned down a generous deal.",
+   "Canada’s Prime Minister, Mark Carney, calls it “entirely unjustified” and says it breaks the trade deal. He says Canada is ready to respond.",
+   "A tariff sounds like a fence between two countries. When they build things together, the fence runs through the middle of the car."
+  ],
+  "q": "Which things you own were really made in just one country?",
+  "s": "Al Jazeera, 1 January 2027; Fox Business, 31 December 2026.",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war"
+   ],
+   [
+    "Fox Business",
+    "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+   ]
+  ],
+  "img": "img/n-0103-cartariff.jpg",
+  "w": 1500,
+  "h2": 1100,
+  "deep": "#302b23",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.15
+   ],
+   [
+    0.8,
+    0.62,
+    1.7
+   ],
+   [
+    0.25,
+    0.45,
+    1.6
+   ],
+   [
+    0.75,
+    0.3,
+    1.5
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Portrait of a Gentleman in a Carriage, artist unknown, about 1850–60. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-0103-cartariff.mp3",
+  "cue": [
+   0,
+   14.38,
+   23.68,
+   31.0,
+   39.81
+  ]
+ },
+ {
+  "id": "n-0103-nigeriarule",
+  "k": "Politics",
+  "when": "2027-01-02",
+  "added": "2027-01-03",
+  "who": "Nigeria, election due 16 January 2027",
+  "h": "In Nigeria, the most votes may not be enough",
+  "b": [
+   "Nigeria is due to choose a president on 16 January. To win, a candidate has to pass two tests, not one.",
+   "The first is familiar: get more votes than anyone else.",
+   "The second is about where the votes come from. A winner also needs at least a quarter of the vote in two-thirds of the states, counting the capital territory.",
+   "Nigeria has 36 states and many peoples and faiths. Piling up votes in one region can’t win it alone. If nobody passes both tests, there is a run-off.",
+   "Some voting rules ask only how many people chose you. This one also asks how widely you were chosen."
+  ],
+  "q": "Should a leader need support everywhere, or just the most support?",
+  "s": "Channels Television, 2 January 2027; Pulse Nigeria, 21 December 2026; Legit.ng, 10 December 2026.",
+  "links": [
+   [
+    "Channels Television",
+    "https://www.channelstv.com/2027/01/02/fifteen-days-to-the-ballot/"
+   ],
+   [
+    "Pulse Nigeria",
+    "https://www.pulse.ng/story/what-is-a-run-off-election-and-could-nigeria-have-one-in-2027-2026122110122605652"
+   ],
+   [
+    "Legit.ng",
+    "https://www.legit.ng/politics/1746014-2027-how-a-winner-emerge-nigerias-presidential-election/"
+   ]
+  ],
+  "img": "img/n-0103-nigeriarule.jpg",
+  "w": 1150,
+  "h2": 1590,
+  "deep": "#302416",
+  "f": [
+   [
+    0.5,
+    0.55,
+    1.2
+   ],
+   [
+    0.48,
+    0.42,
+    1.8
+   ],
+   [
+    0.35,
+    0.62,
+    1.7
+   ],
+   [
+    0.68,
+    0.7,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Krishna Lifting Mount Govardhan, artist unknown, India, 1700s. Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-nigeriarule.mp3",
+  "cue": [
+   0,
+   10.58,
+   14.12,
+   22.98,
+   32.9
+  ]
+ },
+ {
+  "id": "n-0103-speakerfirst",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "US House of Representatives, January 2027",
+  "h": "For a moment, the House has no members",
+  "b": [
+   "The new US Congress is due to open at noon on 3 January in Washington. At first, the House has no sworn members and no rules.",
+   "An official called the Clerk, left over from the last House, runs the room. The first big job is to elect a Speaker.",
+   "People who aren’t yet sworn in call out a name, one by one. The winner needs more than half of the votes cast for a candidate.",
+   "Democrats, who won the House, nominated Hakeem Jeffries. Republicans chose Jim Jordan as their leader. Only once there is a Speaker are all the members sworn in.",
+   "Every set of rules has to start somewhere. Here it starts with habit, and with people agreeing to act as if the rules were already there."
+  ],
+  "q": "What in your life runs on habit, with no written rule?",
+  "s": "The Daily Letter, 1 January 2027; Congressional Research Service, updated 10 December 2026; SmartNewsHQ, November 2026.",
+  "links": [
+   [
+    "The Daily Letter",
+    "https://dailyletter.us/story/house-elects-its-speaker-before-it-swears-in-its-members-on-january-3"
+   ],
+   [
+    "Congressional Research Service",
+    "https://www.everycrsreport.com/files/2026-12-10_RL30725_5530417575db9a31adeec451c44ecb0c67bf2309.html"
+   ],
+   [
+    "SmartNewsHQ",
+    "https://smartnewshq.com/news/congress-2027-swearing-in-dates/"
+   ]
+  ],
+  "img": "img/n-0103-speakerfirst.jpg",
+  "w": 1513,
+  "h2": 1100,
+  "deep": "#30271b",
+  "f": [
+   [
+    0.5,
+    0.4,
+    1.1
+   ],
+   [
+    0.42,
+    0.68,
+    1.8
+   ],
+   [
+    0.3,
+    0.85,
+    1.7
+   ],
+   [
+    0.75,
+    0.78,
+    1.7
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "Pope Pius VI Descending the Throne to Take Leave of the Doge (one of a pair), Francesco Guardi, about 1783 (a scene in Venice). Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-speakerfirst.mp3",
+  "cue": [
+   0,
+   11.3,
+   18.41,
+   25.52,
+   35.29
+  ]
+ },
+ {
+  "id": "n-0103-carbonborder",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "United Kingdom, 1 January 2027",
+  "h": "Britain starts charging for pollution made abroad",
+  "b": [
+   "From 1 January, Britain charges for the carbon pollution behind some imports: aluminium, cement, fertiliser, hydrogen, and iron and steel.",
+   "British factories already pay for carbon. The worry is that buyers simply switch to places where polluting costs less, and the pollution moves with them.",
+   "The importer pays, not the overseas factory. Goods from the European Union are to be exempt, and the two carbon markets are meant to join in 2028.",
+   "The government says joining could add billions of pounds to the economy. The Conservative leader, Kemi Badenoch, says it will push up energy prices.",
+   "Britain’s steel lobby has a different worry: its own exports to Europe may not be exempt until 2028. A carbon price is also a question of whose border it stops at."
+  ],
+  "q": "If you buy something made overseas, whose pollution is it?",
+  "s": "Xinhua, 1 January 2027; News Ghana, 1 January 2027.",
+  "links": [
+   [
+    "Xinhua",
+    "https://english.news.cn/20270101/a7f93e1781ad4e37b76c47776cf10c40/c.html"
+   ],
+   [
+    "News Ghana",
+    "https://newsghana.com.gh/uk-carbon-import-levy-takes-effect-for-five-industries/"
+   ]
+  ],
+  "img": "img/n-0103-carbonborder.jpg",
+  "w": 1703,
+  "h2": 1100,
+  "deep": "#30281b",
+  "f": [
+   [
+    0.5,
+    0.5,
+    1.15
+   ],
+   [
+    0.15,
+    0.45,
+    1.6
+   ],
+   [
+    0.5,
+    0.72,
+    1.8
+   ],
+   [
+    0.82,
+    0.45,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Custom House at Greenock, Scotland, Robert Salmon, 1828. The Metropolitan Museum of Art, open access.",
+  "au": "voice/n-0103-carbonborder.mp3",
+  "cue": [
+   0,
+   12.61,
+   21.27,
+   30.87,
+   39.71
+  ]
+ },
+ {
+  "id": "n-0103-indexation",
+  "k": "Politics",
+  "when": "2027-01-01",
+  "added": "2027-01-03",
+  "who": "Australia, 1 January 2027",
+  "h": "The pay rise that follows the price of things",
+  "b": [
+   "On 1 January, payments such as Youth Allowance, Austudy and Carer Allowance went up by 3.9%. More than a million Australians get a rise.",
+   "The size of it follows the Consumer Price Index, a measure of how much everyday prices have moved.",
+   "For a single person on Youth Allowance living away from home, the top rate goes from about $684 to about $711 a fortnight.",
+   "Carer Allowance rises by a little over $6 a fortnight. The idea is called indexation: when prices climb, the payment climbs after them.",
+   "Indexation tries to keep a payment’s buying power the same. It can’t tell you if the amount was right to begin with. That part stays political."
+  ],
+  "q": "What else should rise automatically when prices do?",
+  "s": "ABC News, 30 December 2026; SBS News, updated 31 December 2026; Money magazine, December 2026.",
+  "links": [
+   [
+    "ABC News",
+    "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830"
+   ],
+   [
+    "SBS News",
+    "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   ],
+   [
+    "Money magazine",
+    "https://www.moneymag.com.au/financial-changes-australia-2027"
+   ]
+  ],
+  "img": "img/n-0103-indexation.jpg",
+  "w": 1150,
+  "h2": 1781,
+  "deep": "#30231f",
+  "f": [
+   [
+    0.55,
+    0.6,
+    1.2
+   ],
+   [
+    0.55,
+    0.62,
+    1.8
+   ],
+   [
+    0.78,
+    0.6,
+    1.8
+   ],
+   [
+    0.25,
+    0.35,
+    1.6
+   ],
+   [
+    0.5,
+    0.5,
+    1
+   ]
+  ],
+  "art": "The Merchant’s Clerk Replaces the Sugar with Gravel, from a Tuti-nama (Tales of a Parrot), artist unknown, India, about 1560. Cleveland Museum of Art, open access.",
+  "au": "voice/n-0103-indexation.mp3",
+  "cue": [
+   0,
+   12.65,
+   18.8,
+   29.0,
+   38.41
+  ]
+ },
+ {
   "id": "vindolanda-birthday",
   "k": "History",
   "added": "2027-01-03",
